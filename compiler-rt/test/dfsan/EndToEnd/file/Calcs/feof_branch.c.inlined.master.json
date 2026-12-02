@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 7,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (ite (bvuge (_ bv8 64) file_size_0x714000000000) (_ bv1 32) (_ bv0 32)) (_ bv0 32)))\n(check-sat)\n",
+      "id": 1371958553165692940,
+      "line": 20,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/feof_branch.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

@@ -1,0 +1,363 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100 64)))\n(check-sat)\n",
+      "alloc_size": 100,
+      "base_addr": 105287631325776,
+      "col": 36,
+      "constraints": [
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= ?x17 (_ bv0 64)))))\n(check-sat)\n",
+          "id": 1481050533237096451,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv1 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv2 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv3 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv4 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv5 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv6 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv7 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv8 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv9 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv10 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv11 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv12 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv13 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv14 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv15 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv16 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv17 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv18 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv19 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv20 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv21 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv22 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv23 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv24 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv25 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv26 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv27 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv28 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv29 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv30 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv31 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv32 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv33 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv34 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv35 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv36 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x14 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (let ((?x17 (ite (bvult (bvudiv ?x14 (_ bv1 64)) (_ bv37 64)) (bvudiv ?x14 (_ bv1 64)) (_ bv37 64))))\n (= (_ bv37 64) ?x17))))\n(check-sat)\n",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1481050533237096490,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x98 (bvadd (bvadd (_ bv105287631325776 64) (bvmul (_ bv0 64) (_ bv100 64))) (bvmul ((_ zero_extend 56) **value_0_0x0_0x0_little) (_ bv1 64)))))\n (= __dfsan_top_level ?x98)))\n(check-sat)\n",
+      "is_write": true,
+      "line": 22,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

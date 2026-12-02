@@ -1,0 +1,21 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 124176094461952,
+      "constraints": [],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x31 (bvadd (bvadd (bvadd (_ bv0 32) ((_ zero_extend 24) **value_0_0x0_0x0_little)) (_ bv12 32)) ((_ zero_extend 24) **value_0_0x2_0x2_little))))\n (let ((?x32 ((_ zero_extend 32) ?x31)))\n (= __dfsan_top_level ?x32))))\n(check-sat)\n",
+      "id": 1671807146565566501,
+      "sink_type": "malloc",
+      "size": 227,
+      "stacktrace": [
+        "loop_overwriting_nothing_logged.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398367",
+        "loop_overwriting_nothing_logged.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_overwriting_nothing_logged.c@47:main+461566",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "loop_overwriting_nothing_logged.c.exe;<invalid>@0:_start+147156"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

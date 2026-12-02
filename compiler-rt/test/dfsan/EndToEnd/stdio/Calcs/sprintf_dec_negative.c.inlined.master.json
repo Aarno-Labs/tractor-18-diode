@@ -1,0 +1,25 @@
+{
+  "extra": [
+    {
+      "col": 15,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x24 (bvurem (bvudiv (bvadd ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv4294967096 32)) (_ bv100 32)) (_ bv10 32))))\n (let ((?x31 (ite (= ((_ extract 31 31) (bvadd ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv4294967096 32))) (_ bv1 1)) (_ bv45 8) (bvadd (_ bv48 8) ((_ extract 7 0) ?x24)))))\n (= ?x31 (_ bv45 8)))))\n(check-sat)\n",
+      "id": 1370770133835841553,
+      "line": 20,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sprintf_dec_negative.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 15,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x18 (bvadd ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv4294967096 32))))\n (let ((?x20 (bvneg ?x18)))\n (= (bvadd (_ bv48 8) ((_ extract 7 0) (bvurem (bvudiv ?x20 (_ bv100 32)) (_ bv10 32)))) (_ bv49 8)))))\n(check-sat)\n",
+      "id": 1370770133835841557,
+      "line": 28,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sprintf_dec_negative.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

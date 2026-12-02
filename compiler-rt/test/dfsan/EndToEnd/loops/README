@@ -1,0 +1,27 @@
+The tests containted herein are unfortunately convoluted, due to a combination
+of the need to outsmart llvm's optimizer, and the limitations on the dfsan
+system (no indirect taint for loop indicies. Yet.)
+
+Due to this, there are some wierd quirks, which will be chronicled here as they
+come up:
+
+- There are quite a few places in the code where something like X = bytes[m] + n
+  shows up. In those cases, bytes[m] = 0. The actual value that X will have is
+  just n. The bytes[m] is there to give X taint and trigger an fread, which is
+  necessary to actually get an expression for things that use X down the line
+
+- We read off the ends of buffers a lot. In these cases, we're interested in
+  looking at the expressions for the indexes into the buffer -- we don't care
+  about buffer contents at all.
+
+- We partially initialize some buffers -- since we don't care about the
+  contents, the initialization is only there as a sanity check for when
+  manually running the tests, to make sure that we're reading the bytes we
+  think we are
+
+- Note that there are a few buffers we do actually use the values out of, but
+  those are fully initialized and aren't accessed off the ends of
+
+- All the indexes in the loops that we want to test must be tainted, because we
+  don't have indirect tainting yet. This is why the loop functions generally
+  take passed-in values for their starts

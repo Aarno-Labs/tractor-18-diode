@@ -1,0 +1,41 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "node_60",
+      "id": 2212452542934155277,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sscanf_hex_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_18 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_29 () Bool (bvule node_18 (_ bv57 32)))",
+    "(define-fun node_28 () (_ BitVec 32) (bvsub node_18 (_ bv48 32)))",
+    "(define-fun node_26 () Bool (bvule node_18 (_ bv70 32)))",
+    "(define-fun node_25 () (_ BitVec 32) (bvsub node_18 (_ bv55 32)))",
+    "(define-fun node_24 () (_ BitVec 32) (bvsub node_18 (_ bv87 32)))",
+    "(define-fun node_27 () (_ BitVec 32) (ite node_26 node_25 node_24))",
+    "(define-fun node_30 () (_ BitVec 32) (ite node_29 node_28 node_27))",
+    "(define-fun node_32 () (_ BitVec 32) (bvmul node_30 (_ bv16 32)))",
+    "(define-fun node_33 () (_ BitVec 32) (bvadd (_ bv0 32) node_32))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(define-fun node_35 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x1_0x1_little))",
+    "(define-fun node_41 () Bool (bvule node_35 (_ bv57 32)))",
+    "(define-fun node_40 () (_ BitVec 32) (bvsub node_35 (_ bv48 32)))",
+    "(define-fun node_38 () Bool (bvule node_35 (_ bv70 32)))",
+    "(define-fun node_37 () (_ BitVec 32) (bvsub node_35 (_ bv55 32)))",
+    "(define-fun node_36 () (_ BitVec 32) (bvsub node_35 (_ bv87 32)))",
+    "(define-fun node_39 () (_ BitVec 32) (ite node_38 node_37 node_36))",
+    "(define-fun node_42 () (_ BitVec 32) (ite node_41 node_40 node_39))",
+    "(define-fun node_44 () (_ BitVec 32) (bvmul node_42 (_ bv1 32)))",
+    "(define-fun node_45 () (_ BitVec 32) (bvadd node_33 node_44))",
+    "(define-fun node_60 () Bool (= node_45 (_ bv171 32)))"
+  ]
+}

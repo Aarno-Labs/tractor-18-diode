@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun GVVar_TABLE () (_ BitVec 64))\n(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))\n(assert\n (= **value_0_0x0_0x7_little (bvadd GVVar_TABLE (bvmul (_ bv8 64) (_ bv1 64)))))\n(check-sat)\n",
+      "id": 2265746701266452489,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/GlobalValue/const_global_gep.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

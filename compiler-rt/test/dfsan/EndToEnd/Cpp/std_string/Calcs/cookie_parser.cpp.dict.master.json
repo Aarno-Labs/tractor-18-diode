@@ -1,0 +1,839 @@
+{
+  "extra": [
+    {
+      "col": 0,
+      "exit_dir": false,
+      "expression": "node_218",
+      "id": 1466629225715859594,
+      "line": 0,
+      "loop": "1466629225715859488",
+      "loop_depth": 1,
+      "loop_exiting": true,
+      "path": "<unknown>",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {
+    "**index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1137874807_1366908685946290533_4": {
+      "concrete_value": 123351460741145,
+      "needle": ";",
+      "start_expr": "node_150",
+      "string_name": "dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38"
+    },
+    "**index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1807635226_8592122598755560693_4": {
+      "concrete_value": 123351460741127,
+      "needle": "=",
+      "start_expr": "(_ bv123351460741120 64)",
+      "string_name": "dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38"
+    },
+    "**index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1901232029_1366908685946290533_4": {
+      "concrete_value": 0,
+      "needle": ";",
+      "start_expr": "node_197",
+      "string_name": "dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38"
+    },
+    "**index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_210943393_8592122598755560693_4": {
+      "concrete_value": 123351460741139,
+      "needle": "=",
+      "start_expr": "node_128",
+      "string_name": "dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38"
+    },
+    "**index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_2691598647_8592122598755560693_4": {
+      "concrete_value": 123351460741150,
+      "needle": "=",
+      "start_expr": "node_176",
+      "string_name": "dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38"
+    },
+    "**index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_3662386947_1366908685946290533_4": {
+      "concrete_value": 123351460741134,
+      "needle": ";",
+      "start_expr": "node_96",
+      "string_name": "dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38"
+    }
+  },
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv38 64)",
+      "alloc_size": 38,
+      "base_addr": 123351460741120,
+      "col": 7,
+      "constraints": [
+        {
+          "col": 15,
+          "expression": "node_27",
+          "id": 1466629225715859463,
+          "line": 624,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_29",
+          "id": 1466629225715859465,
+          "line": 227,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 22,
+          "expression": "node_30",
+          "id": 1466629225715859467,
+          "line": 143,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 27,
+          "expression": "node_32",
+          "id": 1466629225715859470,
+          "line": 134,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/new_allocator.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 6,
+          "expression": "node_17",
+          "id": 1466629225715859477,
+          "line": 427,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 37
+        }
+      ],
+      "id": 1466629225715859483,
+      "in_loop": false,
+      "index_expr": "node_36",
+      "is_write": true,
+      "line": 358,
+      "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/char_traits.h",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 93825002502288,
+      "col": 29,
+      "constraints": [
+        {
+          "col": 14,
+          "exit_dir": false,
+          "expression": "node_37",
+          "id": 1466629225715859488,
+          "line": 12,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 19,
+          "exit_dir": true,
+          "expression": "node_84",
+          "id": 1466629225715859498,
+          "line": 14,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_90",
+          "id": 1466629225715859509,
+          "line": 227,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 9,
+          "expression": "node_89",
+          "id": 1466629225715859528,
+          "line": 410,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 7
+        },
+        {
+          "col": 13,
+          "expression": "node_93",
+          "id": 1466629225715859537,
+          "line": 20,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_108",
+          "id": 1466629225715859548,
+          "line": 227,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 9,
+          "expression": "node_107",
+          "id": 1466629225715859567,
+          "line": 410,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 6
+        },
+        {
+          "col": 29,
+          "expression": "node_110",
+          "id": 1466629225715859579,
+          "line": 1221,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 1466629225715859603,
+      "in_loop": true,
+      "index_expr": "node_117",
+      "is_write": true,
+      "line": 31,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 93825002502288,
+      "col": 29,
+      "constraints": [
+        {
+          "col": 0,
+          "exit_dir": false,
+          "expression": "node_124",
+          "id": 1466629225715859594,
+          "line": 0,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "<unknown>",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 14,
+          "exit_dir": false,
+          "expression": "node_125",
+          "id": 1466629225715859488,
+          "line": 12,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 19,
+          "exit_dir": true,
+          "expression": "node_136",
+          "id": 1466629225715859498,
+          "line": 14,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_144",
+          "id": 1466629225715859509,
+          "line": 227,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 9,
+          "expression": "node_143",
+          "id": 1466629225715859528,
+          "line": 410,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 4
+        },
+        {
+          "col": 13,
+          "expression": "node_147",
+          "id": 1466629225715859537,
+          "line": 20,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_162",
+          "id": 1466629225715859548,
+          "line": 227,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 9,
+          "expression": "node_161",
+          "id": 1466629225715859567,
+          "line": 410,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 5
+        },
+        {
+          "col": 29,
+          "expression": "node_163",
+          "id": 1466629225715859579,
+          "line": 1221,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 1466629225715859603,
+      "in_loop": true,
+      "index_expr": "node_167",
+      "is_write": true,
+      "line": 31,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 93825002502288,
+      "col": 29,
+      "constraints": [
+        {
+          "col": 0,
+          "exit_dir": false,
+          "expression": "node_173",
+          "id": 1466629225715859594,
+          "line": 0,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "<unknown>",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 14,
+          "exit_dir": false,
+          "expression": "node_100",
+          "id": 1466629225715859488,
+          "line": 12,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 19,
+          "exit_dir": true,
+          "expression": "node_184",
+          "id": 1466629225715859498,
+          "line": 14,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": true,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_191",
+          "id": 1466629225715859509,
+          "line": 227,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 9,
+          "expression": "node_190",
+          "id": 1466629225715859528,
+          "line": 410,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 4
+        },
+        {
+          "col": 13,
+          "expression": "node_194",
+          "id": 1466629225715859537,
+          "line": 20,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_208",
+          "id": 1466629225715859548,
+          "line": 227,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 9,
+          "expression": "node_207",
+          "id": 1466629225715859567,
+          "line": 410,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 6
+        },
+        {
+          "col": 29,
+          "expression": "node_209",
+          "id": 1466629225715859579,
+          "line": 1221,
+          "loop": "1466629225715859488",
+          "loop_depth": 1,
+          "loop_exiting": false,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 1466629225715859603,
+      "in_loop": true,
+      "index_expr": "node_213",
+      "is_write": true,
+      "line": 31,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/cookie_parser.cpp",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {
+    "dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38": {
+      "address": 123351460741120,
+      "chars": [
+        {
+          "expr": "**value_0_0x0_0x0_little",
+          "offset": 0
+        },
+        {
+          "expr": "**value_0_0x1_0x1_little",
+          "offset": 1
+        },
+        {
+          "expr": "**value_0_0x2_0x2_little",
+          "offset": 2
+        },
+        {
+          "expr": "**value_0_0x3_0x3_little",
+          "offset": 3
+        },
+        {
+          "expr": "**value_0_0x4_0x4_little",
+          "offset": 4
+        },
+        {
+          "expr": "**value_0_0x5_0x5_little",
+          "offset": 5
+        },
+        {
+          "expr": "**value_0_0x6_0x6_little",
+          "offset": 6
+        },
+        {
+          "expr": "**value_0_0x7_0x7_little",
+          "offset": 7
+        },
+        {
+          "expr": "**value_0_0x8_0x8_little",
+          "offset": 8
+        },
+        {
+          "expr": "**value_0_0x9_0x9_little",
+          "offset": 9
+        },
+        {
+          "expr": "**value_0_0xa_0xa_little",
+          "offset": 10
+        },
+        {
+          "expr": "**value_0_0xb_0xb_little",
+          "offset": 11
+        },
+        {
+          "expr": "**value_0_0xc_0xc_little",
+          "offset": 12
+        },
+        {
+          "expr": "**value_0_0xd_0xd_little",
+          "offset": 13
+        },
+        {
+          "expr": "**value_0_0xe_0xe_little",
+          "offset": 14
+        },
+        {
+          "expr": "**value_0_0xf_0xf_little",
+          "offset": 15
+        },
+        {
+          "expr": "**value_0_0x10_0x10_little",
+          "offset": 16
+        },
+        {
+          "expr": "**value_0_0x11_0x11_little",
+          "offset": 17
+        },
+        {
+          "expr": "**value_0_0x12_0x12_little",
+          "offset": 18
+        },
+        {
+          "expr": "**value_0_0x13_0x13_little",
+          "offset": 19
+        },
+        {
+          "expr": "**value_0_0x14_0x14_little",
+          "offset": 20
+        },
+        {
+          "expr": "**value_0_0x15_0x15_little",
+          "offset": 21
+        },
+        {
+          "expr": "**value_0_0x16_0x16_little",
+          "offset": 22
+        },
+        {
+          "expr": "**value_0_0x17_0x17_little",
+          "offset": 23
+        },
+        {
+          "expr": "**value_0_0x18_0x18_little",
+          "offset": 24
+        },
+        {
+          "expr": "**value_0_0x19_0x19_little",
+          "offset": 25
+        },
+        {
+          "expr": "**value_0_0x1a_0x1a_little",
+          "offset": 26
+        },
+        {
+          "expr": "**value_0_0x1b_0x1b_little",
+          "offset": 27
+        },
+        {
+          "expr": "**value_0_0x1c_0x1c_little",
+          "offset": 28
+        },
+        {
+          "expr": "**value_0_0x1d_0x1d_little",
+          "offset": 29
+        },
+        {
+          "expr": "**value_0_0x1e_0x1e_little",
+          "offset": 30
+        },
+        {
+          "expr": "**value_0_0x1f_0x1f_little",
+          "offset": 31
+        },
+        {
+          "expr": "**value_0_0x20_0x20_little",
+          "offset": 32
+        },
+        {
+          "expr": "**value_0_0x21_0x21_little",
+          "offset": 33
+        },
+        {
+          "expr": "**value_0_0x22_0x22_little",
+          "offset": 34
+        },
+        {
+          "expr": "**value_0_0x23_0x23_little",
+          "offset": 35
+        },
+        {
+          "expr": "**value_0_0x24_0x24_little",
+          "offset": 36
+        }
+      ],
+      "length": 37
+    }
+  },
+  "z3_dictionary": [
+    "(declare-fun **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1807635226_8592122598755560693_4 () (_ BitVec 64))",
+    "(define-fun node_78 () (_ BitVec 64) (bvsub **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1807635226_8592122598755560693_4 (_ bv123351460741120 64)))",
+    "(define-fun node_92 () (_ BitVec 64) (bvadd node_78 (_ bv1 64)))",
+    "(define-fun node_95 () (_ BitVec 64) (bvmul node_92 (_ bv1 64)))",
+    "(define-fun node_96 () (_ BitVec 64) (bvadd (_ bv123351460741120 64) node_95))",
+    "(declare-fun **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_3662386947_1366908685946290533_4 () (_ BitVec 64))",
+    "(define-fun node_103 () Bool (= **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_3662386947_1366908685946290533_4 (_ bv0 64)))",
+    "(define-fun node_102 () (_ BitVec 64) (bvsub **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_3662386947_1366908685946290533_4 (_ bv123351460741120 64)))",
+    "(define-fun node_104 () (_ BitVec 64) (ite node_103 (_ bv18446744073709551615 64) node_102))",
+    "(define-fun node_120 () Bool (= node_104 (_ bv18446744073709551615 64)))",
+    "(define-fun node_122 () (_ BitVec 64) (bvadd node_104 (_ bv1 64)))",
+    "(define-fun node_123 () (_ BitVec 64) (ite node_120 node_92 node_122))",
+    "(define-fun node_127 () (_ BitVec 64) (bvmul node_123 (_ bv1 64)))",
+    "(define-fun node_128 () (_ BitVec 64) (bvadd (_ bv123351460741120 64) node_127))",
+    "(declare-fun **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_210943393_8592122598755560693_4 () (_ BitVec 64))",
+    "(define-fun node_131 () (_ BitVec 64) (bvsub **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_210943393_8592122598755560693_4 (_ bv123351460741120 64)))",
+    "(define-fun node_146 () (_ BitVec 64) (bvadd node_131 (_ bv1 64)))",
+    "(define-fun node_149 () (_ BitVec 64) (bvmul node_146 (_ bv1 64)))",
+    "(define-fun node_150 () (_ BitVec 64) (bvadd (_ bv123351460741120 64) node_149))",
+    "(declare-fun **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1137874807_1366908685946290533_4 () (_ BitVec 64))",
+    "(define-fun node_157 () Bool (= **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1137874807_1366908685946290533_4 (_ bv0 64)))",
+    "(define-fun node_156 () (_ BitVec 64) (bvsub **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1137874807_1366908685946290533_4 (_ bv123351460741120 64)))",
+    "(define-fun node_158 () (_ BitVec 64) (ite node_157 (_ bv18446744073709551615 64) node_156))",
+    "(define-fun node_169 () Bool (= node_158 (_ bv18446744073709551615 64)))",
+    "(define-fun node_171 () (_ BitVec 64) (bvadd node_158 (_ bv1 64)))",
+    "(define-fun node_172 () (_ BitVec 64) (ite node_169 node_146 node_171))",
+    "(define-fun node_175 () (_ BitVec 64) (bvmul node_172 (_ bv1 64)))",
+    "(define-fun node_176 () (_ BitVec 64) (bvadd (_ bv123351460741120 64) node_175))",
+    "(declare-fun **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_2691598647_8592122598755560693_4 () (_ BitVec 64))",
+    "(define-fun node_179 () (_ BitVec 64) (bvsub **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_2691598647_8592122598755560693_4 (_ bv123351460741120 64)))",
+    "(define-fun node_193 () (_ BitVec 64) (bvadd node_179 (_ bv1 64)))",
+    "(define-fun node_196 () (_ BitVec 64) (bvmul node_193 (_ bv1 64)))",
+    "(define-fun node_197 () (_ BitVec 64) (bvadd (_ bv123351460741120 64) node_196))",
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_13 () Bool (bvugt file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_12 () (_ BitVec 64) (bvsub file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_14 () (_ BitVec 64) (ite node_13 node_12 (_ bv0 64)))",
+    "(define-fun node_15 () (_ BitVec 64) (bvudiv node_14 (_ bv1 64)))",
+    "(define-fun node_16 () Bool (bvult node_15 (_ bv37 64)))",
+    "(define-fun node_17 () (_ BitVec 64) (ite node_16 node_15 (_ bv37 64)))",
+    "(define-fun node_35 () (_ BitVec 64) (bvmul node_17 (_ bv1 64)))",
+    "(define-fun node_36 () (_ BitVec 64) (bvadd (_ bv123351460741120 64) node_35))",
+    "(define-fun node_22 () Bool (= (_ bv140737488349600 64) (_ bv0 64)))",
+    "(define-fun node_25 () (_ BitVec 1) (ite node_22 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_23 () Bool (distinct node_17 (_ bv0 64)))",
+    "(define-fun node_24 () (_ BitVec 1) (ite node_23 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_26 () (_ BitVec 1) (bvand node_25 node_24))",
+    "(define-fun node_27 () Bool (distinct node_26 (_ bv0 1)))",
+    "(define-fun node_29 () Bool (bvugt node_17 (_ bv15 64)))",
+    "(define-fun node_30 () Bool (bvslt node_17 (_ bv0 64)))",
+    "(define-fun node_31 () (_ BitVec 64) (bvadd node_17 (_ bv1 64)))",
+    "(define-fun node_32 () Bool (bvslt node_31 (_ bv0 64)))",
+    "(define-fun node_111 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv100 64)))",
+    "(define-fun node_112 () (_ BitVec 64) (bvadd (_ bv93825002502288 64) node_111))",
+    "(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))",
+    "(define-fun node_114 () (_ BitVec 8) (bvurem **value_0_0x8_0x8_little (_ bv100 8)))",
+    "(define-fun node_115 () (_ BitVec 64) ((_ zero_extend 56) node_114))",
+    "(define-fun node_116 () (_ BitVec 64) (bvmul node_115 (_ bv1 64)))",
+    "(define-fun node_117 () (_ BitVec 64) (bvadd node_112 node_116))",
+    "(define-fun node_37 () Bool (bvult (_ bv0 64) node_17))",
+    "(define-fun node_77 () Bool (= **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1807635226_8592122598755560693_4 (_ bv0 64)))",
+    "(define-fun node_82 () (_ BitVec 1) (ite node_77 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_80 () Bool (= node_78 (_ bv18446744073709551615 64)))",
+    "(define-fun node_81 () (_ BitVec 1) (ite node_80 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_83 () (_ BitVec 1) (bvor node_82 node_81))",
+    "(define-fun node_84 () Bool (distinct node_83 (_ bv0 1)))",
+    "(define-fun node_86 () (_ BitVec 64) (bvsub node_17 (_ bv0 64)))",
+    "(define-fun node_87 () (_ BitVec 64) (bvsub node_78 (_ bv0 64)))",
+    "(define-fun node_88 () Bool (bvult node_86 node_87))",
+    "(define-fun node_89 () (_ BitVec 64) (ite node_88 node_86 node_87))",
+    "(define-fun node_90 () Bool (bvugt node_89 (_ bv15 64)))",
+    "(define-fun node_93 () Bool (bvult node_92 node_17))",
+    "(define-fun node_101 () (_ BitVec 64) (bvsub node_17 node_92))",
+    "(define-fun node_105 () (_ BitVec 64) (bvsub node_104 node_92))",
+    "(define-fun node_106 () Bool (bvult node_101 node_105))",
+    "(define-fun node_107 () (_ BitVec 64) (ite node_106 node_101 node_105))",
+    "(define-fun node_108 () Bool (bvugt node_107 (_ bv15 64)))",
+    "(define-fun node_110 () Bool (= node_107 (_ bv0 64)))",
+    "(declare-fun **value_0_0x14_0x14_little () (_ BitVec 8))",
+    "(define-fun node_164 () (_ BitVec 8) (bvurem **value_0_0x14_0x14_little (_ bv100 8)))",
+    "(define-fun node_165 () (_ BitVec 64) ((_ zero_extend 56) node_164))",
+    "(define-fun node_166 () (_ BitVec 64) (bvmul node_165 (_ bv1 64)))",
+    "(define-fun node_167 () (_ BitVec 64) (bvadd node_112 node_166))",
+    "(define-fun node_121 () (_ BitVec 32) (ite node_120 (_ bv3 32) (_ bv0 32)))",
+    "(define-fun node_124 () Bool (= node_121 (_ bv0 32)))",
+    "(define-fun node_125 () Bool (bvult node_123 node_17))",
+    "(define-fun node_130 () Bool (= **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_210943393_8592122598755560693_4 (_ bv0 64)))",
+    "(define-fun node_134 () (_ BitVec 1) (ite node_130 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_132 () Bool (= node_131 (_ bv18446744073709551615 64)))",
+    "(define-fun node_133 () (_ BitVec 1) (ite node_132 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_135 () (_ BitVec 1) (bvor node_134 node_133))",
+    "(define-fun node_136 () Bool (distinct node_135 (_ bv0 1)))",
+    "(define-fun node_140 () (_ BitVec 64) (bvsub node_17 node_123))",
+    "(define-fun node_141 () (_ BitVec 64) (bvsub node_131 node_123))",
+    "(define-fun node_142 () Bool (bvult node_140 node_141))",
+    "(define-fun node_143 () (_ BitVec 64) (ite node_142 node_140 node_141))",
+    "(define-fun node_144 () Bool (bvugt node_143 (_ bv15 64)))",
+    "(define-fun node_147 () Bool (bvult node_146 node_17))",
+    "(define-fun node_155 () (_ BitVec 64) (bvsub node_17 node_146))",
+    "(define-fun node_159 () (_ BitVec 64) (bvsub node_158 node_146))",
+    "(define-fun node_160 () Bool (bvult node_155 node_159))",
+    "(define-fun node_161 () (_ BitVec 64) (ite node_160 node_155 node_159))",
+    "(define-fun node_162 () Bool (bvugt node_161 (_ bv15 64)))",
+    "(define-fun node_163 () Bool (= node_161 (_ bv0 64)))",
+    "(declare-fun **value_0_0x1f_0x1f_little () (_ BitVec 8))",
+    "(define-fun node_210 () (_ BitVec 8) (bvurem **value_0_0x1f_0x1f_little (_ bv100 8)))",
+    "(define-fun node_211 () (_ BitVec 64) ((_ zero_extend 56) node_210))",
+    "(define-fun node_212 () (_ BitVec 64) (bvmul node_211 (_ bv1 64)))",
+    "(define-fun node_213 () (_ BitVec 64) (bvadd node_112 node_212))",
+    "(define-fun node_170 () (_ BitVec 32) (ite node_169 (_ bv3 32) (_ bv0 32)))",
+    "(define-fun node_173 () Bool (= node_170 (_ bv0 32)))",
+    "(define-fun node_100 () Bool (bvult node_172 node_17))",
+    "(define-fun node_178 () Bool (= **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_2691598647_8592122598755560693_4 (_ bv0 64)))",
+    "(define-fun node_182 () (_ BitVec 1) (ite node_178 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_180 () Bool (= node_179 (_ bv18446744073709551615 64)))",
+    "(define-fun node_181 () (_ BitVec 1) (ite node_180 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_183 () (_ BitVec 1) (bvor node_182 node_181))",
+    "(define-fun node_184 () Bool (distinct node_183 (_ bv0 1)))",
+    "(define-fun node_187 () (_ BitVec 64) (bvsub node_17 node_172))",
+    "(define-fun node_188 () (_ BitVec 64) (bvsub node_179 node_172))",
+    "(define-fun node_189 () Bool (bvult node_187 node_188))",
+    "(define-fun node_190 () (_ BitVec 64) (ite node_189 node_187 node_188))",
+    "(define-fun node_191 () Bool (bvugt node_190 (_ bv15 64)))",
+    "(define-fun node_194 () Bool (bvult node_193 node_17))",
+    "(define-fun node_201 () (_ BitVec 64) (bvsub node_17 node_193))",
+    "(declare-fun **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1901232029_1366908685946290533_4 () (_ BitVec 64))",
+    "(define-fun node_203 () Bool (= **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1901232029_1366908685946290533_4 (_ bv0 64)))",
+    "(define-fun node_202 () (_ BitVec 64) (bvsub **index_dfsan_top_level_string_from_1466629225715859491_with_char_0_expr_38_1901232029_1366908685946290533_4 (_ bv123351460741120 64)))",
+    "(define-fun node_204 () (_ BitVec 64) (ite node_203 (_ bv18446744073709551615 64) node_202))",
+    "(define-fun node_205 () (_ BitVec 64) (bvsub node_204 node_193))",
+    "(define-fun node_206 () Bool (bvult node_201 node_205))",
+    "(define-fun node_207 () (_ BitVec 64) (ite node_206 node_201 node_205))",
+    "(define-fun node_208 () Bool (bvugt node_207 (_ bv15 64)))",
+    "(define-fun node_209 () Bool (= node_207 (_ bv0 64)))",
+    "(define-fun node_214 () Bool (= node_204 (_ bv18446744073709551615 64)))",
+    "(define-fun node_215 () (_ BitVec 32) (ite node_214 (_ bv3 32) (_ bv0 32)))",
+    "(define-fun node_218 () Bool (= node_215 (_ bv0 32)))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xb_0xb_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xc_0xc_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xd_0xd_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xe_0xe_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xf_0xf_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x15_0x15_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x16_0x16_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x18_0x18_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x19_0x19_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1a_0x1a_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1b_0x1b_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1c_0x1c_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1d_0x1d_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1e_0x1e_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x20_0x20_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x21_0x21_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x22_0x22_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x23_0x23_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x24_0x24_little () (_ BitVec 8))"
+  ]
+}

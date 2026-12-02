@@ -1,0 +1,133 @@
+{
+  "extra": [
+    {
+      "col": 24,
+      "expression": "node_18",
+      "id": 2124370110234755085,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_24",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_26",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_28",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_30",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_32",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_34",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_36",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_37",
+      "id": 2124370110234755098,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [
+        {
+          "col": 13,
+          "expression": "node_16",
+          "id": 2124370110234755082,
+          "line": 15,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "expression": "node_15",
+      "id": 2124370110234755083,
+      "sink_type": "malloc",
+      "size": 8,
+      "stacktrace": [
+        "fread_branch.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398047",
+        "fread_branch.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fread_branch.c@16:main+459898",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "fread_branch.c.exe;<invalid>@0:_start+146836"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_11 () Bool (bvugt file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_10 () (_ BitVec 64) (bvsub file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_12 () (_ BitVec 64) (ite node_11 node_10 (_ bv0 64)))",
+    "(define-fun node_13 () (_ BitVec 64) (bvudiv node_12 (_ bv1 64)))",
+    "(define-fun node_14 () Bool (bvult node_13 (_ bv64 64)))",
+    "(define-fun node_15 () (_ BitVec 64) (ite node_14 node_13 (_ bv64 64)))",
+    "(define-fun node_16 () Bool (bvult node_15 (_ bv64 64)))",
+    "(define-fun node_18 () Bool (= node_15 (_ bv0 64)))",
+    "(define-fun node_24 () Bool (= (_ bv1 64) node_15))",
+    "(define-fun node_26 () Bool (= (_ bv2 64) node_15))",
+    "(define-fun node_28 () Bool (= (_ bv3 64) node_15))",
+    "(define-fun node_30 () Bool (= (_ bv4 64) node_15))",
+    "(define-fun node_32 () Bool (= (_ bv5 64) node_15))",
+    "(define-fun node_34 () Bool (= (_ bv6 64) node_15))",
+    "(define-fun node_36 () Bool (= (_ bv7 64) node_15))",
+    "(define-fun node_37 () Bool (= (_ bv8 64) node_15))"
+  ]
+}

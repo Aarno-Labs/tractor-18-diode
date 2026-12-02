@@ -1,0 +1,38 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "node_44",
+      "id": 1508586029743865860,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/strcmp_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_20 () Bool (= **value_0_0x0_0x0_little (_ bv72 8)))",
+    "(define-fun node_21 () Bool (and true node_20))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(define-fun node_24 () Bool (= **value_0_0x1_0x1_little (_ bv101 8)))",
+    "(define-fun node_25 () Bool (and node_21 node_24))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(define-fun node_28 () Bool (= **value_0_0x2_0x2_little (_ bv108 8)))",
+    "(define-fun node_29 () Bool (and node_25 node_28))",
+    "(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))",
+    "(define-fun node_31 () Bool (= **value_0_0x3_0x3_little (_ bv108 8)))",
+    "(define-fun node_32 () Bool (and node_29 node_31))",
+    "(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))",
+    "(define-fun node_35 () Bool (= **value_0_0x4_0x4_little (_ bv111 8)))",
+    "(define-fun node_36 () Bool (and node_32 node_35))",
+    "(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))",
+    "(define-fun node_39 () Bool (= **value_0_0x5_0x5_little (_ bv0 8)))",
+    "(define-fun node_40 () Bool (and node_36 node_39))",
+    "(define-fun node_43 () (_ BitVec 32) (ite node_40 (_ bv0 32) (_ bv1 32)))",
+    "(define-fun node_44 () Bool (= node_43 (_ bv0 32)))"
+  ]
+}

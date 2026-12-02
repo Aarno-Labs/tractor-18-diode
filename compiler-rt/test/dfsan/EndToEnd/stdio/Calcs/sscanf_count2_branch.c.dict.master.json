@@ -1,0 +1,31 @@
+{
+  "extra": [
+    {
+      "col": 13,
+      "expression": "node_54",
+      "id": 2228425348335271950,
+      "line": 21,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sscanf_count2_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_24 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_26 () (_ BitVec 32) (bvsub node_24 (_ bv48 32)))",
+    "(define-fun node_47 () Bool (bvule node_26 (_ bv9 32)))",
+    "(define-fun node_48 () (_ BitVec 32) (ite node_47 (_ bv1 32) (_ bv0 32)))",
+    "(define-fun node_49 () (_ BitVec 32) (bvadd (_ bv0 32) node_48))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(define-fun node_37 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x2_0x2_little))",
+    "(define-fun node_38 () (_ BitVec 32) (bvsub node_37 (_ bv48 32)))",
+    "(define-fun node_50 () Bool (bvule node_38 (_ bv9 32)))",
+    "(define-fun node_51 () (_ BitVec 32) (ite node_50 (_ bv1 32) (_ bv0 32)))",
+    "(define-fun node_52 () (_ BitVec 32) (bvadd node_49 node_51))",
+    "(define-fun node_54 () Bool (= node_52 (_ bv2 32)))"
+  ]
+}

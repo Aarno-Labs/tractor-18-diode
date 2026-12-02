@@ -1,0 +1,41 @@
+{
+  "extra": [
+    {
+      "col": 8,
+      "expression": "node_49",
+      "id": 2070041835715166213,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/libraw_memcmp_kyocera.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x19_0x19_little () (_ BitVec 8))",
+    "(define-fun node_20 () Bool (= **value_0_0x19_0x19_little (_ bv65 8)))",
+    "(define-fun node_21 () Bool (and true node_20))",
+    "(declare-fun **value_0_0x1a_0x1a_little () (_ BitVec 8))",
+    "(define-fun node_24 () Bool (= **value_0_0x1a_0x1a_little (_ bv82 8)))",
+    "(define-fun node_25 () Bool (and node_21 node_24))",
+    "(declare-fun **value_0_0x1b_0x1b_little () (_ BitVec 8))",
+    "(define-fun node_28 () Bool (= **value_0_0x1b_0x1b_little (_ bv69 8)))",
+    "(define-fun node_29 () Bool (and node_25 node_28))",
+    "(declare-fun **value_0_0x1c_0x1c_little () (_ BitVec 8))",
+    "(define-fun node_32 () Bool (= **value_0_0x1c_0x1c_little (_ bv67 8)))",
+    "(define-fun node_33 () Bool (and node_29 node_32))",
+    "(declare-fun **value_0_0x1d_0x1d_little () (_ BitVec 8))",
+    "(define-fun node_36 () Bool (= **value_0_0x1d_0x1d_little (_ bv79 8)))",
+    "(define-fun node_37 () Bool (and node_33 node_36))",
+    "(declare-fun **value_0_0x1e_0x1e_little () (_ BitVec 8))",
+    "(define-fun node_40 () Bool (= **value_0_0x1e_0x1e_little (_ bv89 8)))",
+    "(define-fun node_41 () Bool (and node_37 node_40))",
+    "(declare-fun **value_0_0x1f_0x1f_little () (_ BitVec 8))",
+    "(define-fun node_44 () Bool (= **value_0_0x1f_0x1f_little (_ bv75 8)))",
+    "(define-fun node_45 () Bool (and node_41 node_44))",
+    "(define-fun node_48 () (_ BitVec 32) (ite node_45 (_ bv0 32) (_ bv1 32)))",
+    "(define-fun node_49 () Bool (= node_48 (_ bv0 32)))"
+  ]
+}

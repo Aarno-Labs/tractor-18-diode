@@ -1,0 +1,25 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "node_35",
+      "id": 2067181871216721927,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/iscntrl_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_26 () Bool (bvult **value_0_0x0_0x0_little (_ bv32 8)))",
+    "(define-fun node_27 () Bool (or false node_26))",
+    "(define-fun node_29 () Bool (= **value_0_0x0_0x0_little (_ bv127 8)))",
+    "(define-fun node_30 () Bool (or node_27 node_29))",
+    "(define-fun node_33 () (_ BitVec 32) (ite node_30 (_ bv2 32) (_ bv0 32)))",
+    "(define-fun node_35 () Bool (bvslt node_33 (_ bv1 32)))"
+  ]
+}

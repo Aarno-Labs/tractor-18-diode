@@ -1,0 +1,25 @@
+{
+  "extra": [
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x12 (bvadd (_ bv0 32) (bvmul (bvsub ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv48 32)) (_ bv10 32)))))\n (let ((?x18 (bvadd ?x12 (bvmul (bvsub ((_ zero_extend 24) **value_0_0x1_0x1_little) (_ bv48 32)) (_ bv1 32)))))\n (= ?x18 (_ bv12 32)))))\n(check-sat)\n",
+      "id": 1958367238390022155,
+      "line": 22,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/fscanf_offset_branch.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(assert\n (let ((?x27 (bvadd (_ bv0 32) (bvmul (bvsub ((_ zero_extend 24) **value_0_0x2_0x2_little) (_ bv48 32)) (_ bv10 32)))))\n (let ((?x32 (bvadd ?x27 (bvmul (bvsub ((_ zero_extend 24) **value_0_0x3_0x3_little) (_ bv48 32)) (_ bv1 32)))))\n (= ?x32 (_ bv34 32)))))\n(check-sat)\n",
+      "id": 1958367238390022159,
+      "line": 30,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/fscanf_offset_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

@@ -1,0 +1,42 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 93856092508576,
+      "col": 3,
+      "constraints": [],
+      "id": 1336823175110983693,
+      "index_addr": 93856092508576,
+      "index_expr": "(_ bv93856092508576 64)",
+      "line": 40,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/FP/round_f64_to_int.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_48",
+      "transfer_size": 1
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))",
+    "(define-fun node_27 () (_ FloatingPoint 11 53) ((_ to_fp 11 53) **value_0_0x0_0x7_little))",
+    "(define-fun node_29 () (_ BitVec 32) ((_ fp.to_sbv 32) roundTowardZero node_27))",
+    "(define-fun node_31 () (_ FloatingPoint 11 53) ((_ to_fp 11 53) roundNearestTiesToEven node_29))",
+    "(define-fun node_32 () (_ BitVec 64) (fp.to_ieee_bv node_31))",
+    "(define-fun node_33 () (_ FloatingPoint 11 53) ((_ to_fp 11 53) node_32))",
+    "(define-fun node_34 () (_ FloatingPoint 11 53) (fp.sub roundNearestTiesToEven node_27 node_33))",
+    "(define-fun node_35 () (_ BitVec 64) (fp.to_ieee_bv node_34))",
+    "(define-fun node_37 () (_ FloatingPoint 11 53) ((_ to_fp 11 53) node_35))",
+    "(define-fun node_38 () (_ FloatingPoint 11 53) ((_ to_fp 11 53) (_ bv4621819117588971520 64)))",
+    "(define-fun node_39 () (_ FloatingPoint 11 53) (fp.mul roundNearestTiesToEven node_37 node_38))",
+    "(define-fun node_40 () (_ BitVec 64) (fp.to_ieee_bv node_39))",
+    "(define-fun node_41 () (_ FloatingPoint 11 53) ((_ to_fp 11 53) node_40))",
+    "(define-fun node_43 () (_ FloatingPoint 11 53) (fp.roundToIntegral roundNearestTiesToAway node_41))",
+    "(define-fun node_44 () (_ BitVec 64) (fp.to_ieee_bv node_43))",
+    "(define-fun node_45 () (_ FloatingPoint 11 53) ((_ to_fp 11 53) node_44))",
+    "(define-fun node_46 () (_ BitVec 32) ((_ fp.to_sbv 32) roundTowardZero node_45))",
+    "(define-fun node_47 () (_ BitVec 64) ((_ sign_extend 32) node_46))",
+    "(define-fun node_48 () (_ BitVec 64) (bvmul node_47 (_ bv1 64)))"
+  ]
+}

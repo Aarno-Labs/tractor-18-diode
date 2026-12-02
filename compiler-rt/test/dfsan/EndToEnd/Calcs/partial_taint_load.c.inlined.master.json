@@ -1,0 +1,54 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x21 (bvand (concat (_ bv0 8) (concat (_ bv0 8) (concat (_ bv0 8) **value_0_0x0_0x0_little))) (_ bv255 32))))\n (let ((?x24 ((_ zero_extend 32) (bvadd ?x21 (_ bv1 32)))))\n (= __dfsan_top_level ?x24))))\n(check-sat)\n",
+      "id": 1912993545749266442,
+      "sink_type": "malloc",
+      "size": 9,
+      "stacktrace": [
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2948:__dfsw_malloc+401343",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@50:sized_malloc.dfsan+466044",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@70:main+466649",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "partial_taint_load.c.exe;<invalid>@0:_start+148692"
+      ]
+    },
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x30 (bvlshr (concat **value_0_0x1_0x1_little (concat (_ bv0 8) (concat (_ bv0 8) (_ bv0 8)))) (_ bv24 32))))\n (let ((?x32 ((_ zero_extend 32) (bvadd ?x30 (_ bv1 32)))))\n (= __dfsan_top_level ?x32))))\n(check-sat)\n",
+      "id": 1912993545749266442,
+      "sink_type": "malloc",
+      "size": 1,
+      "stacktrace": [
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2948:__dfsw_malloc+401343",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@50:sized_malloc.dfsan+466044",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@81:main+466980",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "partial_taint_load.c.exe;<invalid>@0:_start+148692"
+      ]
+    },
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x37 (concat **value_0_0x3_0x3_little (concat (_ bv0 8) (concat **value_0_0x2_0x2_little (_ bv0 8))))))\n (let ((?x43 (bvadd (bvadd (bvand (bvlshr ?x37 (_ bv8 32)) (_ bv255 32)) (bvlshr ?x37 (_ bv24 32))) (_ bv1 32))))\n (let ((?x44 ((_ zero_extend 32) ?x43)))\n (= __dfsan_top_level ?x44)))))\n(check-sat)\n",
+      "id": 1912993545749266442,
+      "sink_type": "malloc",
+      "size": 1,
+      "stacktrace": [
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2948:__dfsw_malloc+401343",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@50:sized_malloc.dfsan+466044",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@93:main+467388",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "partial_taint_load.c.exe;<invalid>@0:_start+148692"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x32 (ite (bvult (bvadd ((_ sign_extend 24) **value_0_0x0_0x0_little) (_ bv4294967248 32)) (_ bv10 32)) (_ bv1 1) (_ bv0 1))))\n (let ((?x33 ((_ zero_extend 31) ?x32)))\n (bvslt ?x33 (_ bv1 32)))))\n(check-sat)\n",
+      "id": 1563997310331912201,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/isdigit_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

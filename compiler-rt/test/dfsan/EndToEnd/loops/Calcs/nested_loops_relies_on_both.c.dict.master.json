@@ -1,0 +1,52 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "access_expr": "node_51",
+      "alloc_expr": "(_ bv27 64)",
+      "alloc_size": 27,
+      "base_addr": 140735777508512,
+      "col": 38,
+      "constraints": [],
+      "id": 1456870999352934416,
+      "is_write": false,
+      "line": 23,
+      "loop_max_exprs": {
+        "**loop_1**": "node_35",
+        "**loop_2**": "node_40"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_relies_on_both.c",
+      "sink_type": "loop_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))",
+    "(define-fun node_22 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x12_0x12_little))",
+    "(define-fun node_24 () (_ BitVec 64) (bvadd node_22 (_ bv5 64)))",
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_30 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x10_0x10_little))",
+    "(define-fun node_31 () (_ BitVec 64) (bvadd (_ bv1 64) node_30))",
+    "(define-fun node_37 () (_ BitVec 64) (bvsub node_24 node_31))",
+    "(define-fun node_38 () (_ BitVec 64) (bvadd node_37 (_ bv1 64)))",
+    "(define-fun node_39 () Bool (bvsgt node_38 (_ bv0 64)))",
+    "(define-fun node_40 () (_ BitVec 64) (ite node_39 node_38 (_ bv0 64)))",
+    "(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))",
+    "(define-fun node_26 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x11_0x11_little))",
+    "(define-fun node_28 () (_ BitVec 64) (bvadd node_26 (_ bv3 64)))",
+    "(define-fun node_32 () (_ BitVec 64) (bvsub node_28 node_31))",
+    "(define-fun node_33 () (_ BitVec 64) (bvadd node_32 (_ bv1 64)))",
+    "(define-fun node_34 () Bool (bvsgt node_33 (_ bv0 64)))",
+    "(define-fun node_35 () (_ BitVec 64) (ite node_34 node_33 (_ bv0 64)))",
+    "(define-fun node_41 () (_ BitVec 64) (bvadd (_ bv5 64) node_24))",
+    "(define-fun node_42 () (_ BitVec 64) (bvmul node_41 node_30))",
+    "(define-fun node_43 () (_ BitVec 64) (bvadd node_42 (_ bv140735777508512 64)))",
+    "(declare-fun **loop_1** () (_ BitVec 64))",
+    "(define-fun node_45 () (_ BitVec 64) (bvadd (_ bv4 64) node_24))",
+    "(define-fun node_47 () (_ BitVec 64) (bvmul **loop_1** node_45))",
+    "(define-fun node_48 () (_ BitVec 64) (bvadd node_43 node_47))",
+    "(declare-fun **loop_2** () (_ BitVec 64))",
+    "(define-fun node_50 () (_ BitVec 64) (bvmul **loop_2** (_ bv1 64)))",
+    "(define-fun node_51 () (_ BitVec 64) (bvadd node_48 node_50))"
+  ]
+}

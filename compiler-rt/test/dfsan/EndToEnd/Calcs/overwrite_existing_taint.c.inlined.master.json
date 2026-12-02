@@ -1,0 +1,72 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv256 64)))\n(check-sat)\n",
+      "alloc_size": 256,
+      "base_addr": 140726131229216,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 29,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x25 (ite (bvult (bvadd ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv4294967040 32)) (_ bv4294967039 32)) (_ bv1 1) (_ bv0 1))))\n (let ((?x27 (bvor (ite (bvult ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv10 32)) (_ bv1 1) (_ bv0 1)) ?x25)))\n (and (distinct ?x27 (_ bv0 1)) true))))\n(check-sat)\n",
+          "id": 2105875817044115473,
+          "line": 33,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 53,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (= (bvurem ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv10 32)) (_ bv0 32)))\n(check-sat)\n",
+          "id": 2105875817044115477,
+          "line": 33,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2105875817044115478,
+      "index_addr": 140726131229216,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv140726131229216 64)))\n(check-sat)\n",
+      "line": 39,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+      "sink_type": "over_read",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x35 (bvmul ((_ zero_extend 32) (bvurem ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv10 32))) (_ bv1 64))))\n (= __dfsan_top_level ?x35)))\n(check-sat)\n",
+      "transfer_size": 5
+    },
+    {
+      "address": 140726131229216,
+      "bytes": [
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **memtransfer_0x0_0x0 () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **memtransfer_0x0_0x0))\n(check-sat)\n",
+          "offset": 0
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **memtransfer_0x1_0x1 () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **memtransfer_0x1_0x1))\n(check-sat)\n",
+          "offset": 1
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **memtransfer_0x2_0x2 () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **memtransfer_0x2_0x2))\n(check-sat)\n",
+          "offset": 2
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **memtransfer_0x3_0x3 () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **memtransfer_0x3_0x3))\n(check-sat)\n",
+          "offset": 3
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **memtransfer_0x4_0x4 () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **memtransfer_0x4_0x4))\n(check-sat)\n",
+          "offset": 4
+        }
+      ],
+      "col": 17,
+      "constraints": [],
+      "id": 2105875817044115464,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+      "sink_type": "data",
+      "size": 5
+    }
+  ],
+  "string_metadata": {}
+}

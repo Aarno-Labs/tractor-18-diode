@@ -1,0 +1,47 @@
+{
+  "extra": [
+    {
+      "col": 8,
+      "expression": "node_54",
+      "id": 1409655739089158149,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/libraw_memcmp_quicktime.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))",
+    "(define-fun node_20 () Bool (= **value_0_0x4_0x4_little (_ bv102 8)))",
+    "(define-fun node_21 () Bool (and true node_20))",
+    "(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))",
+    "(define-fun node_24 () Bool (= **value_0_0x5_0x5_little (_ bv116 8)))",
+    "(define-fun node_25 () Bool (and node_21 node_24))",
+    "(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))",
+    "(define-fun node_28 () Bool (= **value_0_0x6_0x6_little (_ bv121 8)))",
+    "(define-fun node_29 () Bool (and node_25 node_28))",
+    "(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))",
+    "(define-fun node_32 () Bool (= **value_0_0x7_0x7_little (_ bv112 8)))",
+    "(define-fun node_33 () Bool (and node_29 node_32))",
+    "(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))",
+    "(define-fun node_36 () Bool (= **value_0_0x8_0x8_little (_ bv113 8)))",
+    "(define-fun node_37 () Bool (and node_33 node_36))",
+    "(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))",
+    "(define-fun node_39 () Bool (= **value_0_0x9_0x9_little (_ bv116 8)))",
+    "(define-fun node_40 () Bool (and node_37 node_39))",
+    "(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))",
+    "(define-fun node_43 () Bool (= **value_0_0xa_0xa_little (_ bv32 8)))",
+    "(define-fun node_44 () Bool (and node_40 node_43))",
+    "(declare-fun **value_0_0xb_0xb_little () (_ BitVec 8))",
+    "(define-fun node_46 () Bool (= **value_0_0xb_0xb_little (_ bv32 8)))",
+    "(define-fun node_47 () Bool (and node_44 node_46))",
+    "(declare-fun **value_0_0xc_0xc_little () (_ BitVec 8))",
+    "(define-fun node_49 () Bool (= **value_0_0xc_0xc_little (_ bv32 8)))",
+    "(define-fun node_50 () Bool (and node_47 node_49))",
+    "(define-fun node_53 () (_ BitVec 32) (ite node_50 (_ bv0 32) (_ bv1 32)))",
+    "(define-fun node_54 () Bool (= node_53 (_ bv0 32)))"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "extra": [
+    {
+      "col": 15,
+      "expression": "node_13",
+      "id": 1713235523587276810,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/fscanf_str_branch.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 15,
+      "expression": "node_15",
+      "id": 1713235523587276814,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/fscanf_str_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_13 () Bool (= **value_0_0x0_0x0_little (_ bv65 8)))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(define-fun node_15 () Bool (= **value_0_0x1_0x1_little (_ bv66 8)))"
+  ]
+}

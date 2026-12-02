@@ -1,0 +1,48 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 124794569752576,
+      "constraints": [
+        {
+          "col": 8,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (let ((?x13 (ite (bvugt file_size_0x714000000000 (_ bv0 64)) (bvsub file_size_0x714000000000 (_ bv0 64)) (_ bv0 64))))\n (= (ite (bvult (bvudiv ?x13 (_ bv1 64)) (_ bv25 64)) (bvudiv ?x13 (_ bv1 64)) (_ bv25 64)) (_ bv0 64))))\n(check-sat)\n",
+          "id": 1947702918614351883,
+          "line": 28,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/threads.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 3,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))\n(assert\n (let ((?x27 (bvor (bvshl ((_ zero_extend 56) **value_0_0x11_0x11_little) (_ bv16 64)) (bvshl ((_ zero_extend 56) **value_0_0x10_0x10_little) (_ bv24 64)))))\n (let ((?x35 (bvor (bvor ?x27 (bvshl ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv8 64))) ((_ zero_extend 56) **value_0_0x13_0x13_little))))\n (= ?x35 (_ bv0 64)))))\n(check-sat)\n",
+          "id": 1947702918614352004,
+          "line": 108,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/threads.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 3,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))\n(declare-fun **value_0_0x16_0x16_little () (_ BitVec 8))\n(declare-fun **value_0_0x14_0x14_little () (_ BitVec 8))\n(declare-fun **value_0_0x15_0x15_little () (_ BitVec 8))\n(assert\n (let ((?x42 (bvor (bvshl ((_ zero_extend 56) **value_0_0x15_0x15_little) (_ bv16 64)) (bvshl ((_ zero_extend 56) **value_0_0x14_0x14_little) (_ bv24 64)))))\n (let ((?x49 (bvor (bvor ?x42 (bvshl ((_ zero_extend 56) **value_0_0x16_0x16_little) (_ bv8 64))) ((_ zero_extend 56) **value_0_0x17_0x17_little))))\n (= ?x49 (_ bv0 64)))))\n(check-sat)\n",
+          "id": 1947702918614352011,
+          "line": 111,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/threads.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))\n(declare-fun **value_0_0x16_0x16_little () (_ BitVec 8))\n(declare-fun **value_0_0x14_0x14_little () (_ BitVec 8))\n(declare-fun **value_0_0x15_0x15_little () (_ BitVec 8))\n(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x42 (bvor (bvshl ((_ zero_extend 56) **value_0_0x15_0x15_little) (_ bv16 64)) (bvshl ((_ zero_extend 56) **value_0_0x14_0x14_little) (_ bv24 64)))))\n (let ((?x49 (bvor (bvor ?x42 (bvshl ((_ zero_extend 56) **value_0_0x16_0x16_little) (_ bv8 64))) ((_ zero_extend 56) **value_0_0x17_0x17_little))))\n (let ((?x27 (bvor (bvshl ((_ zero_extend 56) **value_0_0x11_0x11_little) (_ bv16 64)) (bvshl ((_ zero_extend 56) **value_0_0x10_0x10_little) (_ bv24 64)))))\n (let ((?x35 (bvor (bvor ?x27 (bvshl ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv8 64))) ((_ zero_extend 56) **value_0_0x13_0x13_little))))\n (let ((?x52 (bvmul ?x35 ?x49)))\n (= __dfsan_top_level ?x52)))))))\n(check-sat)\n",
+      "id": 1947702918614351959,
+      "sink_type": "malloc",
+      "size": 1024,
+      "stacktrace": [
+        "threads.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@641:__dfsw_calloc+377625",
+        "threads.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/threads.c@71:allocate.dfsan+463023",
+        "libc.so.6;<invalid>@0:<invalid>+641699",
+        "libc.so.6;<invalid>@0:<invalid>+1219691"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

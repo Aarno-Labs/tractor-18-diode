@@ -1,0 +1,37 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "node_53",
+      "id": 1839195743169019911,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/ispunct_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_26 () Bool (bvuge **value_0_0x0_0x0_little (_ bv33 8)))",
+    "(define-fun node_28 () Bool (bvule **value_0_0x0_0x0_little (_ bv47 8)))",
+    "(define-fun node_29 () Bool (and node_26 node_28))",
+    "(define-fun node_30 () Bool (or false node_29))",
+    "(define-fun node_32 () Bool (bvuge **value_0_0x0_0x0_little (_ bv58 8)))",
+    "(define-fun node_34 () Bool (bvule **value_0_0x0_0x0_little (_ bv64 8)))",
+    "(define-fun node_35 () Bool (and node_32 node_34))",
+    "(define-fun node_36 () Bool (or node_30 node_35))",
+    "(define-fun node_38 () Bool (bvuge **value_0_0x0_0x0_little (_ bv91 8)))",
+    "(define-fun node_40 () Bool (bvule **value_0_0x0_0x0_little (_ bv96 8)))",
+    "(define-fun node_41 () Bool (and node_38 node_40))",
+    "(define-fun node_42 () Bool (or node_36 node_41))",
+    "(define-fun node_44 () Bool (bvuge **value_0_0x0_0x0_little (_ bv123 8)))",
+    "(define-fun node_46 () Bool (bvule **value_0_0x0_0x0_little (_ bv126 8)))",
+    "(define-fun node_47 () Bool (and node_44 node_46))",
+    "(define-fun node_48 () Bool (or node_42 node_47))",
+    "(define-fun node_51 () (_ BitVec 32) (ite node_48 (_ bv4 32) (_ bv0 32)))",
+    "(define-fun node_53 () Bool (bvslt node_51 (_ bv1 32)))"
+  ]
+}

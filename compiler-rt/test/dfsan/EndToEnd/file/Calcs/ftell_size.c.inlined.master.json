@@ -1,0 +1,105 @@
+{
+  "extra": [
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv1 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv2 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv3 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv4 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv5 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv6 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv7 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (_ bv8 64) file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [
+        {
+          "col": 17,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (bvsgt file_size_0x714000000000 (_ bv4 64)))\n(check-sat)\n",
+          "id": 2120733835766267916,
+          "line": 17,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level file_size_0x714000000000))\n(check-sat)\n",
+      "id": 2120733835766267917,
+      "sink_type": "malloc",
+      "size": 8,
+      "stacktrace": [
+        "ftell_size.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398015",
+        "ftell_size.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c@18:main+459943",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "ftell_size.c.exe;<invalid>@0:_start+146804"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

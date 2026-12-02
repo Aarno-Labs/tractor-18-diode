@@ -1,0 +1,38 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "access_expr": "; \n(set-info :status unknown)\n(declare-fun **loop_0** () (_ BitVec 64))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x43 (bvadd (_ bv4 64) (bvmul (_ bv4 64) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let ((?x47 (bvadd (bvadd ?x43 (_ bv140737488348304 64)) (bvmul **loop_0** (_ bv4 64)))))\n (= __dfsan_top_level ?x47))))\n(check-sat)\n",
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv20 64)))\n(check-sat)\n",
+      "alloc_size": 20,
+      "base_addr": 140737488348304,
+      "col": 33,
+      "constraints": [],
+      "id": 1301530504079605776,
+      "is_write": false,
+      "line": 20,
+      "loop_max_exprs": {
+        "**loop_0**": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x34 (bvsub (bvsdiv (bvadd ((_ zero_extend 24) **value_0_0x11_0x11_little) (_ bv9 32)) (_ bv2 32)) (_ bv3 32))))\n (let ((?x36 ((_ zero_extend 32) (bvadd ?x34 (_ bv1 32)))))\n (let ((?x28 (bvsub ((_ zero_extend 32) (bvadd ((_ zero_extend 24) **value_0_0x11_0x11_little) (_ bv9 32))) (bvadd (_ bv1 64) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let (($x39 (bvsgt (ite (bvslt (bvadd ?x28 (_ bv1 64)) ?x36) (bvadd ?x28 (_ bv1 64)) ?x36) (_ bv0 64))))\n (let ((?x40 (ite $x39 (ite (bvslt (bvadd ?x28 (_ bv1 64)) ?x36) (bvadd ?x28 (_ bv1 64)) ?x36) (_ bv0 64))))\n (= __dfsan_top_level ?x40)))))))\n(check-sat)\n"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_and_or_exit_cond.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "; \n(set-info :status unknown)\n(declare-fun **loop_1** () (_ BitVec 64))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x43 (bvadd (_ bv4 64) (bvmul (_ bv4 64) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let ((?x62 (bvadd (bvadd ?x43 (_ bv140737488348304 64)) (bvmul **loop_1** (_ bv4 64)))))\n (= __dfsan_top_level ?x62))))\n(check-sat)\n",
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv20 64)))\n(check-sat)\n",
+      "alloc_size": 20,
+      "base_addr": 140737488348304,
+      "col": 33,
+      "constraints": [],
+      "id": 1301530504079605794,
+      "is_write": false,
+      "line": 29,
+      "loop_max_exprs": {
+        "**loop_1**": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x34 (bvsub (bvsdiv (bvadd ((_ zero_extend 24) **value_0_0x11_0x11_little) (_ bv9 32)) (_ bv2 32)) (_ bv3 32))))\n (let ((?x36 ((_ zero_extend 32) (bvadd ?x34 (_ bv1 32)))))\n (let ((?x54 (bvsub ((_ sign_extend 32) (bvadd ((_ zero_extend 24) **value_0_0x11_0x11_little) (_ bv9 32))) (bvadd (_ bv1 64) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let (($x58 (bvsgt (ite (bvsgt (bvadd ?x54 (_ bv1 64)) ?x36) (bvadd ?x54 (_ bv1 64)) ?x36) (_ bv0 64))))\n (let ((?x59 (ite $x58 (ite (bvsgt (bvadd ?x54 (_ bv1 64)) ?x36) (bvadd ?x54 (_ bv1 64)) ?x36) (_ bv0 64))))\n (= __dfsan_top_level ?x59)))))))\n(check-sat)\n"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_and_or_exit_cond.c",
+      "sink_type": "loop_access"
+    }
+  ],
+  "string_metadata": {}
+}

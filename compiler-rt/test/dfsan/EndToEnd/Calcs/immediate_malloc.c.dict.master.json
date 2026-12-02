@@ -1,0 +1,38 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123282741264384,
+      "constraints": [],
+      "expression": "node_32",
+      "id": 1687004341271003159,
+      "sink_type": "malloc",
+      "size": 32,
+      "stacktrace": [
+        "immediate_malloc.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398383",
+        "immediate_malloc.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/immediate_malloc.c@29:func.dfsan+460716",
+        "immediate_malloc.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/immediate_malloc.c@45:main+461454",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "immediate_malloc.c.exe;<invalid>@0:_start+147172"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))",
+    "(define-fun node_17 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x11_0x11_little))",
+    "(define-fun node_19 () (_ BitVec 64) (bvshl node_17 (_ bv16 64)))",
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_21 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x10_0x10_little))",
+    "(define-fun node_23 () (_ BitVec 64) (bvshl node_21 (_ bv24 64)))",
+    "(define-fun node_24 () (_ BitVec 64) (bvor node_19 node_23))",
+    "(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))",
+    "(define-fun node_26 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x12_0x12_little))",
+    "(define-fun node_28 () (_ BitVec 64) (bvshl node_26 (_ bv8 64)))",
+    "(define-fun node_29 () (_ BitVec 64) (bvor node_24 node_28))",
+    "(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))",
+    "(define-fun node_31 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x13_0x13_little))",
+    "(define-fun node_32 () (_ BitVec 64) (bvor node_29 node_31))"
+  ]
+}

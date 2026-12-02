@@ -1,0 +1,21 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100 64)))\n(check-sat)\n",
+      "alloc_size": 100,
+      "base_addr": 93856092508576,
+      "col": 3,
+      "constraints": [],
+      "id": 1336823175110983693,
+      "index_addr": 93856092508576,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv93856092508576 64)))\n(check-sat)\n",
+      "line": 40,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/FP/round_f64_to_int.c",
+      "sink_type": "memtransfer",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x27 ((_ to_fp 11 53) **value_0_0x0_0x7_little)))\n (let ((?x29 ((_ fp.to_sbv 32) roundTowardZero ?x27)))\n (let ((?x32 (fp.to_ieee_bv ((_ to_fp 11 53) roundNearestTiesToEven ?x29))))\n (let ((?x33 ((_ to_fp 11 53) ?x32)))\n (let ((?x35 (fp.to_ieee_bv (fp.sub roundNearestTiesToEven ?x27 ?x33))))\n (let ((?x40 (fp.to_ieee_bv (fp.mul roundNearestTiesToEven ((_ to_fp 11 53) ?x35) ((_ to_fp 11 53) (_ bv4621819117588971520 64))))))\n (let ((?x45 ((_ to_fp 11 53) (fp.to_ieee_bv (fp.roundToIntegral roundNearestTiesToAway ((_ to_fp 11 53) ?x40))))))\n (let ((?x46 ((_ fp.to_sbv 32) roundTowardZero ?x45)))\n (let ((?x48 (bvmul ((_ sign_extend 32) ?x46) (_ bv1 64))))\n (= __dfsan_top_level ?x48)))))))))))\n(check-sat)\n",
+      "transfer_size": 1
+    }
+  ],
+  "string_metadata": {}
+}

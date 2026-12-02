@@ -1,0 +1,38 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "access_expr": "node_43",
+      "alloc_expr": "(_ bv27 64)",
+      "alloc_size": 27,
+      "base_addr": 140737488315488,
+      "col": 36,
+      "constraints": [],
+      "id": 1539378593761591308,
+      "is_write": false,
+      "line": 23,
+      "loop_max_exprs": {
+        "**loop_2**": "node_39"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_invariant.c",
+      "sink_type": "loop_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))",
+    "(define-fun node_22 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x12_0x12_little))",
+    "(define-fun node_24 () (_ BitVec 64) (bvadd node_22 (_ bv5 64)))",
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_30 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x10_0x10_little))",
+    "(define-fun node_31 () (_ BitVec 64) (bvadd (_ bv1 64) node_30))",
+    "(define-fun node_36 () (_ BitVec 64) (bvsub node_24 node_31))",
+    "(define-fun node_37 () (_ BitVec 64) (bvadd node_36 (_ bv1 64)))",
+    "(define-fun node_38 () Bool (bvsgt node_37 (_ bv0 64)))",
+    "(define-fun node_39 () (_ BitVec 64) (ite node_38 node_37 (_ bv0 64)))",
+    "(define-fun node_40 () (_ BitVec 64) (bvadd node_30 (_ bv140737488315488 64)))",
+    "(declare-fun **loop_2** () (_ BitVec 64))",
+    "(define-fun node_42 () (_ BitVec 64) (bvmul **loop_2** (_ bv1 64)))",
+    "(define-fun node_43 () (_ BitVec 64) (bvadd node_40 node_42))"
+  ]
+}

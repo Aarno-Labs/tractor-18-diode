@@ -1,0 +1,54 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "access_expr": "; \n(set-info :status unknown)\n(declare-fun **loop_2** () (_ BitVec 64))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x50 (bvmul **loop_2** (_ bv1 64))))\n (let ((?x38 ((_ sign_extend 32) ((_ extract 31 0) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let ((?x24 (bvadd ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv5 64))))\n (let ((?x45 (bvadd (_ bv4 64) ?x24)))\n (let ((?x31 ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))\n (let ((?x51 (bvadd (bvadd (bvadd ?x31 (bvmul ?x45 ?x38)) (_ bv140737488315472 64)) ?x50)))\n (= __dfsan_top_level ?x51))))))))\n(check-sat)\n",
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv27 64)))\n(check-sat)\n",
+      "alloc_size": 27,
+      "base_addr": 140737488315472,
+      "col": 38,
+      "constraints": [],
+      "id": 2230410265323634710,
+      "is_write": false,
+      "line": 30,
+      "loop_max_exprs": {
+        "**loop_2**": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x24 (bvadd ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv5 64))))\n (let ((?x40 (bvsub ?x24 (bvadd (_ bv1 64) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let ((?x43 (ite (bvsgt (bvadd ?x40 (_ bv1 64)) (_ bv0 64)) (bvadd ?x40 (_ bv1 64)) (_ bv0 64))))\n (= __dfsan_top_level ?x43)))))\n(check-sat)\n"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_only_internally_scevable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "; \n(set-info :status unknown)\n(declare-fun **loop_2** () (_ BitVec 64))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x50 (bvmul **loop_2** (_ bv1 64))))\n (let ((?x31 ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))\n (let ((?x52 (bvadd ?x31 (_ bv1 64))))\n (let ((?x24 (bvadd ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv5 64))))\n (let ((?x45 (bvadd (_ bv4 64) ?x24)))\n (let ((?x61 (bvadd (bvadd (bvadd ?x31 (bvmul ?x45 ((_ sign_extend 32) ((_ extract 31 0) ?x52)))) (_ bv140737488315472 64)) ?x50)))\n (= __dfsan_top_level ?x61))))))))\n(check-sat)\n",
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv27 64)))\n(check-sat)\n",
+      "alloc_size": 27,
+      "base_addr": 140737488315472,
+      "col": 38,
+      "constraints": [],
+      "id": 2230410265323634710,
+      "is_write": false,
+      "line": 30,
+      "loop_max_exprs": {
+        "**loop_2**": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x24 (bvadd ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv5 64))))\n (let ((?x40 (bvsub ?x24 (bvadd (_ bv1 64) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let ((?x43 (ite (bvsgt (bvadd ?x40 (_ bv1 64)) (_ bv0 64)) (bvadd ?x40 (_ bv1 64)) (_ bv0 64))))\n (= __dfsan_top_level ?x43)))))\n(check-sat)\n"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_only_internally_scevable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "; \n(set-info :status unknown)\n(declare-fun **loop_2** () (_ BitVec 64))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x50 (bvmul **loop_2** (_ bv1 64))))\n (let ((?x31 ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))\n (let ((?x52 (bvadd ?x31 (_ bv1 64))))\n (let ((?x54 (bvadd ?x52 (_ bv1 64))))\n (let ((?x24 (bvadd ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv5 64))))\n (let ((?x45 (bvadd (_ bv4 64) ?x24)))\n (let ((?x70 (bvadd (bvadd (bvadd ?x31 (bvmul ?x45 ((_ sign_extend 32) ((_ extract 31 0) ?x54)))) (_ bv140737488315472 64)) ?x50)))\n (= __dfsan_top_level ?x70)))))))))\n(check-sat)\n",
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv27 64)))\n(check-sat)\n",
+      "alloc_size": 27,
+      "base_addr": 140737488315472,
+      "col": 38,
+      "constraints": [],
+      "id": 2230410265323634710,
+      "is_write": false,
+      "line": 30,
+      "loop_max_exprs": {
+        "**loop_2**": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x24 (bvadd ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv5 64))))\n (let ((?x40 (bvsub ?x24 (bvadd (_ bv1 64) ((_ sign_extend 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))))))\n (let ((?x43 (ite (bvsgt (bvadd ?x40 (_ bv1 64)) (_ bv0 64)) (bvadd ?x40 (_ bv1 64)) (_ bv0 64))))\n (= __dfsan_top_level ?x43)))))\n(check-sat)\n"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_only_internally_scevable.c",
+      "sink_type": "loop_access"
+    }
+  ],
+  "string_metadata": {}
+}

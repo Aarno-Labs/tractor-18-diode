@@ -1,0 +1,44 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv8 64)",
+      "alloc_size": 8,
+      "base_addr": 93825002552520,
+      "col": 3,
+      "constraints": [],
+      "id": 1977086274602795010,
+      "index_addr": 93825002552520,
+      "index_expr": "(_ bv93825002552520 64)",
+      "line": 10,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/setjmp/multiple_jmps_nested_ifelse.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_27",
+      "transfer_size": 2
+    },
+    {
+      "alloc_expr": "(_ bv8 64)",
+      "alloc_size": 8,
+      "base_addr": 93825002552520,
+      "col": 3,
+      "constraints": [],
+      "id": 1977086274602795010,
+      "index_addr": 93825002552524,
+      "index_expr": "(_ bv93825002552524 64)",
+      "line": 10,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/setjmp/multiple_jmps_nested_ifelse.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_30",
+      "transfer_size": 1
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))",
+    "(define-fun node_26 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x4_0x4_little))",
+    "(define-fun node_27 () (_ BitVec 64) (bvmul node_26 (_ bv1 64)))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_29 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x0_0x0_little))",
+    "(define-fun node_30 () (_ BitVec 64) (bvmul node_29 (_ bv1 64)))"
+  ]
+}

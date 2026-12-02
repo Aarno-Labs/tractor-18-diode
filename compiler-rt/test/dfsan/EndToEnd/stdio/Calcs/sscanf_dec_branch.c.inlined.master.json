@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x23 (bvadd (_ bv0 32) (bvmul (bvsub ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv48 32)) (_ bv10 32)))))\n (let ((?x29 (bvadd ?x23 (bvmul (bvsub ((_ zero_extend 24) **value_0_0x1_0x1_little) (_ bv48 32)) (_ bv1 32)))))\n (= ?x29 (_ bv12 32)))))\n(check-sat)\n",
+      "id": 1420749876643233805,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sscanf_dec_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

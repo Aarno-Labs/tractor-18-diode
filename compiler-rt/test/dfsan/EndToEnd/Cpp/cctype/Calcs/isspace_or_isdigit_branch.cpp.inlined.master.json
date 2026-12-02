@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x53 (ite (bvult (bvadd ((_ sign_extend 24) **value_0_0x0_0x0_little) (_ bv4294967248 32)) (_ bv10 32)) (_ bv1 1) (_ bv0 1))))\n (let (($x30 (or (or false (= **value_0_0x0_0x0_little (_ bv32 8))) (= **value_0_0x0_0x0_little (_ bv9 8)))))\n (let (($x36 (or (or $x30 (= **value_0_0x0_0x0_little (_ bv10 8))) (= **value_0_0x0_0x0_little (_ bv13 8)))))\n (let (($x42 (or (or $x36 (= **value_0_0x0_0x0_little (_ bv12 8))) (= **value_0_0x0_0x0_little (_ bv11 8)))))\n (let ((?x56 ((_ zero_extend 31) (ite (and (distinct (ite $x42 (_ bv8192 32) (_ bv0 32)) (_ bv0 32)) true) (_ bv1 1) ?x53))))\n (bvslt ?x56 (_ bv1 32))))))))\n(check-sat)\n",
+      "id": 1267585060672897036,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/isspace_or_isdigit_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

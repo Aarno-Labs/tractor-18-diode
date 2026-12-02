@@ -1,0 +1,319 @@
+{
+  "index_of_metadata": {
+    "**index_dfsan_top_level_string_from_1597401332845641755_with_char_0_expr_36_638678334_8592122598755560693_4": {
+      "concrete_value": 123351460741127,
+      "needle": "=",
+      "start_expr": "(_ bv123351460741120 64)",
+      "string_name": "dfsan_top_level_string_from_1597401332845641755_with_char_0_expr_36"
+    }
+  },
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv38 64)",
+      "alloc_size": 38,
+      "base_addr": 123351460741120,
+      "col": 33,
+      "constraints": [
+        {
+          "col": 15,
+          "expression": "node_27",
+          "id": 1597401332845641733,
+          "line": 624,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_29",
+          "id": 1597401332845641735,
+          "line": 227,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 22,
+          "expression": "node_30",
+          "id": 1597401332845641737,
+          "line": 143,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 27,
+          "expression": "node_32",
+          "id": 1597401332845641740,
+          "line": 134,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/new_allocator.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 6,
+          "expression": "node_17",
+          "id": 1597401332845641747,
+          "line": 427,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 37
+        }
+      ],
+      "id": 1597401332845641748,
+      "index_addr": 123351460741120,
+      "index_expr": "(_ bv123351460741120 64)",
+      "line": 435,
+      "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/char_traits.h",
+      "sink_type": "memtransfer",
+      "size_expr": "node_35",
+      "transfer_size": 37
+    },
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 93825002496208,
+      "col": 5,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "node_73",
+          "id": 1597401332845641757,
+          "line": 14,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/c_str_bridge.cpp",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 1597401332845641767,
+      "index_addr": 93825002496208,
+      "index_expr": "(_ bv93825002496208 64)",
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/c_str_bridge.cpp",
+      "sink_type": "memtransfer",
+      "size_expr": "node_78",
+      "transfer_size": 7
+    }
+  ],
+  "string_metadata": {
+    "dfsan_top_level_string_from_1597401332845641755_with_char_0_expr_36": {
+      "address": 123351460741120,
+      "chars": [
+        {
+          "expr": "**value_0_0x0_0x0_little",
+          "offset": 0
+        },
+        {
+          "expr": "**value_0_0x1_0x1_little",
+          "offset": 1
+        },
+        {
+          "expr": "**value_0_0x2_0x2_little",
+          "offset": 2
+        },
+        {
+          "expr": "**value_0_0x3_0x3_little",
+          "offset": 3
+        },
+        {
+          "expr": "**value_0_0x4_0x4_little",
+          "offset": 4
+        },
+        {
+          "expr": "**value_0_0x5_0x5_little",
+          "offset": 5
+        },
+        {
+          "expr": "**value_0_0x6_0x6_little",
+          "offset": 6
+        },
+        {
+          "expr": "**value_0_0x7_0x7_little",
+          "offset": 7
+        },
+        {
+          "expr": "**value_0_0x8_0x8_little",
+          "offset": 8
+        },
+        {
+          "expr": "**value_0_0x9_0x9_little",
+          "offset": 9
+        },
+        {
+          "expr": "**value_0_0xa_0xa_little",
+          "offset": 10
+        },
+        {
+          "expr": "**value_0_0xb_0xb_little",
+          "offset": 11
+        },
+        {
+          "expr": "**value_0_0xc_0xc_little",
+          "offset": 12
+        },
+        {
+          "expr": "**value_0_0xd_0xd_little",
+          "offset": 13
+        },
+        {
+          "expr": "**value_0_0xe_0xe_little",
+          "offset": 14
+        },
+        {
+          "expr": "**value_0_0xf_0xf_little",
+          "offset": 15
+        },
+        {
+          "expr": "**value_0_0x10_0x10_little",
+          "offset": 16
+        },
+        {
+          "expr": "**value_0_0x11_0x11_little",
+          "offset": 17
+        },
+        {
+          "expr": "**value_0_0x12_0x12_little",
+          "offset": 18
+        },
+        {
+          "expr": "**value_0_0x13_0x13_little",
+          "offset": 19
+        },
+        {
+          "expr": "**value_0_0x14_0x14_little",
+          "offset": 20
+        },
+        {
+          "expr": "**value_0_0x15_0x15_little",
+          "offset": 21
+        },
+        {
+          "expr": "**value_0_0x16_0x16_little",
+          "offset": 22
+        },
+        {
+          "expr": "**value_0_0x17_0x17_little",
+          "offset": 23
+        },
+        {
+          "expr": "**value_0_0x18_0x18_little",
+          "offset": 24
+        },
+        {
+          "expr": "**value_0_0x19_0x19_little",
+          "offset": 25
+        },
+        {
+          "expr": "**value_0_0x1a_0x1a_little",
+          "offset": 26
+        },
+        {
+          "expr": "**value_0_0x1b_0x1b_little",
+          "offset": 27
+        },
+        {
+          "expr": "**value_0_0x1c_0x1c_little",
+          "offset": 28
+        },
+        {
+          "expr": "**value_0_0x1d_0x1d_little",
+          "offset": 29
+        },
+        {
+          "expr": "**value_0_0x1e_0x1e_little",
+          "offset": 30
+        },
+        {
+          "expr": "**value_0_0x1f_0x1f_little",
+          "offset": 31
+        },
+        {
+          "expr": "**value_0_0x20_0x20_little",
+          "offset": 32
+        },
+        {
+          "expr": "**value_0_0x21_0x21_little",
+          "offset": 33
+        },
+        {
+          "expr": "**value_0_0x22_0x22_little",
+          "offset": 34
+        },
+        {
+          "expr": "**value_0_0x23_0x23_little",
+          "offset": 35
+        },
+        {
+          "expr": "**value_0_0x24_0x24_little",
+          "offset": 36
+        }
+      ],
+      "length": 37
+    }
+  },
+  "z3_dictionary": [
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_13 () Bool (bvugt file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_12 () (_ BitVec 64) (bvsub file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_14 () (_ BitVec 64) (ite node_13 node_12 (_ bv0 64)))",
+    "(define-fun node_15 () (_ BitVec 64) (bvudiv node_14 (_ bv1 64)))",
+    "(define-fun node_16 () Bool (bvult node_15 (_ bv37 64)))",
+    "(define-fun node_17 () (_ BitVec 64) (ite node_16 node_15 (_ bv37 64)))",
+    "(define-fun node_35 () (_ BitVec 64) (bvmul node_17 (_ bv1 64)))",
+    "(define-fun node_22 () Bool (= (_ bv140737488349600 64) (_ bv0 64)))",
+    "(define-fun node_25 () (_ BitVec 1) (ite node_22 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_23 () Bool (distinct node_17 (_ bv0 64)))",
+    "(define-fun node_24 () (_ BitVec 1) (ite node_23 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_26 () (_ BitVec 1) (bvand node_25 node_24))",
+    "(define-fun node_27 () Bool (distinct node_26 (_ bv0 1)))",
+    "(define-fun node_29 () Bool (bvugt node_17 (_ bv15 64)))",
+    "(define-fun node_30 () Bool (bvslt node_17 (_ bv0 64)))",
+    "(define-fun node_31 () (_ BitVec 64) (bvadd node_17 (_ bv1 64)))",
+    "(define-fun node_32 () Bool (bvslt node_31 (_ bv0 64)))",
+    "(declare-fun **index_dfsan_top_level_string_from_1597401332845641755_with_char_0_expr_36_638678334_8592122598755560693_4 () (_ BitVec 64))",
+    "(define-fun node_77 () (_ BitVec 64) (bvsub **index_dfsan_top_level_string_from_1597401332845641755_with_char_0_expr_36_638678334_8592122598755560693_4 (_ bv123351460741120 64)))",
+    "(define-fun node_78 () (_ BitVec 64) (bvmul node_77 (_ bv1 64)))",
+    "(define-fun node_73 () Bool (= **index_dfsan_top_level_string_from_1597401332845641755_with_char_0_expr_36_638678334_8592122598755560693_4 (_ bv0 64)))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xb_0xb_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xc_0xc_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xd_0xd_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xe_0xe_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xf_0xf_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x14_0x14_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x15_0x15_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x16_0x16_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x18_0x18_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x19_0x19_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1a_0x1a_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1b_0x1b_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1c_0x1c_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1d_0x1d_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1e_0x1e_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1f_0x1f_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x20_0x20_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x21_0x21_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x22_0x22_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x23_0x23_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x24_0x24_little () (_ BitVec 8))"
+  ]
+}

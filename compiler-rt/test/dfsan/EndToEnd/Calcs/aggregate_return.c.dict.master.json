@@ -1,0 +1,31 @@
+{
+  "extra": [
+    {
+      "col": 14,
+      "expression": "node_24",
+      "id": 1366799944182136851,
+      "line": 29,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/aggregate_return.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 15,
+      "expression": "node_26",
+      "id": 1366799944182136854,
+      "line": 37,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/aggregate_return.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))",
+    "(define-fun node_24 () Bool (= **value_0_0x0_0x7_little (_ bv3 64)))",
+    "(declare-fun **value_0_0x8_0xf_little () (_ BitVec 64))",
+    "(define-fun node_26 () Bool (= **value_0_0x8_0xf_little (_ bv7 64)))"
+  ]
+}

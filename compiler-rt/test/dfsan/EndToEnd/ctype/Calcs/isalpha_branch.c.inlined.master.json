@@ -1,0 +1,31 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100 64)))\n(check-sat)\n",
+      "alloc_size": 100,
+      "base_addr": 100533351373712,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x37 (and (bvuge **value_0_0x0_0x0_little (_ bv97 8)) (bvule **value_0_0x0_0x0_little (_ bv122 8)))))\n (let (($x31 (and (bvuge **value_0_0x0_0x0_little (_ bv65 8)) (bvule **value_0_0x0_0x0_little (_ bv90 8)))))\n (let ((?x42 ((_ zero_extend 16) (ite (or (or false $x31) $x37) (_ bv1024 16) (_ bv0 16)))))\n (bvslt ?x42 (_ bv1 32))))))\n(check-sat)\n",
+          "id": 2086285672343142412,
+          "line": 19,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isalpha_branch.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 2086285672343142418,
+      "index_addr": 100533351373712,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100533351373712 64)))\n(check-sat)\n",
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isalpha_branch.c",
+      "sink_type": "memtransfer",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let (($x37 (and (bvuge **value_0_0x0_0x0_little (_ bv97 8)) (bvule **value_0_0x0_0x0_little (_ bv122 8)))))\n (let (($x31 (and (bvuge **value_0_0x0_0x0_little (_ bv65 8)) (bvule **value_0_0x0_0x0_little (_ bv90 8)))))\n (let ((?x42 ((_ zero_extend 16) (ite (or (or false $x31) $x37) (_ bv1024 16) (_ bv0 16)))))\n (let ((?x49 (bvmul ((_ sign_extend 32) (bvadd ?x42 (_ bv2 32))) (_ bv1 64))))\n (= __dfsan_top_level ?x49))))))\n(check-sat)\n",
+      "transfer_size": 2
+    }
+  ],
+  "string_metadata": {}
+}

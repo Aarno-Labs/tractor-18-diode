@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x47 (and (bvuge **value_0_0x0_0x0_little (_ bv123 8)) (bvule **value_0_0x0_0x0_little (_ bv126 8)))))\n (let (($x41 (and (bvuge **value_0_0x0_0x0_little (_ bv91 8)) (bvule **value_0_0x0_0x0_little (_ bv96 8)))))\n (let (($x35 (and (bvuge **value_0_0x0_0x0_little (_ bv58 8)) (bvule **value_0_0x0_0x0_little (_ bv64 8)))))\n (let (($x29 (and (bvuge **value_0_0x0_0x0_little (_ bv33 8)) (bvule **value_0_0x0_0x0_little (_ bv47 8)))))\n (let ((?x51 (ite (or (or (or (or false $x29) $x35) $x41) $x47) (_ bv4 32) (_ bv0 32))))\n (bvslt ?x51 (_ bv1 32))))))))\n(check-sat)\n",
+      "id": 1839195743169019911,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/ispunct_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

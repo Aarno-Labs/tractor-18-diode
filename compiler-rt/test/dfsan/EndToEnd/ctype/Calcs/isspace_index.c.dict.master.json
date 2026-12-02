@@ -1,0 +1,39 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv25 64)",
+      "alloc_size": 25,
+      "base_addr": 93825002551952,
+      "col": 12,
+      "constraints": [],
+      "id": 1745172574519689228,
+      "in_loop": false,
+      "index_expr": "node_48",
+      "is_write": true,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isspace_index.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_26 () Bool (= **value_0_0x0_0x0_little (_ bv32 8)))",
+    "(define-fun node_27 () Bool (or false node_26))",
+    "(define-fun node_29 () Bool (= **value_0_0x0_0x0_little (_ bv9 8)))",
+    "(define-fun node_30 () Bool (or node_27 node_29))",
+    "(define-fun node_32 () Bool (= **value_0_0x0_0x0_little (_ bv10 8)))",
+    "(define-fun node_33 () Bool (or node_30 node_32))",
+    "(define-fun node_35 () Bool (= **value_0_0x0_0x0_little (_ bv13 8)))",
+    "(define-fun node_36 () Bool (or node_33 node_35))",
+    "(define-fun node_38 () Bool (= **value_0_0x0_0x0_little (_ bv12 8)))",
+    "(define-fun node_39 () Bool (or node_36 node_38))",
+    "(define-fun node_41 () Bool (= **value_0_0x0_0x0_little (_ bv11 8)))",
+    "(define-fun node_42 () Bool (or node_39 node_41))",
+    "(define-fun node_45 () (_ BitVec 16) (ite node_42 (_ bv8192 16) (_ bv0 16)))",
+    "(define-fun node_46 () (_ BitVec 64) ((_ zero_extend 48) node_45))",
+    "(define-fun node_47 () (_ BitVec 64) (bvmul node_46 (_ bv1 64)))",
+    "(define-fun node_48 () (_ BitVec 64) (bvadd (_ bv93825002551952 64) node_47))"
+  ]
+}

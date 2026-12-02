@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "; \n(set-info :status unknown)\n(assert\n (= (_ bv0 64) (_ bv0 64)))\n(check-sat)\n",
+      "id": 1274110647956668420,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/memmem_notfound.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

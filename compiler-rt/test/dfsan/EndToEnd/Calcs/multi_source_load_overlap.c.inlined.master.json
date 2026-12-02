@@ -1,0 +1,22 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x25 (concat ((_ extract 7 0) (bvadd ((_ zero_extend 24) **value_0_0x1_0x1_little) (_ bv1 32))) ((_ extract 7 0) (bvadd ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv1 32))))))\n (let ((?x27 (concat ((_ extract 15 8) (bvadd ((_ zero_extend 24) **value_0_0x1_0x1_little) (_ bv1 32))) ?x25)))\n (let ((?x29 (concat ((_ extract 23 16) (bvadd ((_ zero_extend 24) **value_0_0x1_0x1_little) (_ bv1 32))) ?x27)))\n (let ((?x32 ((_ zero_extend 32) (bvand ?x29 (_ bv255 32)))))\n (= __dfsan_top_level ?x32))))))\n(check-sat)\n",
+      "id": 2017542418668191752,
+      "sink_type": "malloc",
+      "size": 9,
+      "stacktrace": [
+        "multi_source_load_overlap.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2933:__dfsw_malloc+401071",
+        "multi_source_load_overlap.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/multi_source_load_overlap.c@21:sized_malloc.dfsan+465420",
+        "multi_source_load_overlap.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/multi_source_load_overlap.c@41:main+466039",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "multi_source_load_overlap.c.exe;<invalid>@0:_start+148548"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

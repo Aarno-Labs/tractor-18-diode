@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 8,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x25 (and (and true (= **value_0_0x0_0x0_little (_ bv68 8))) (= **value_0_0x1_0x1_little (_ bv83 8)))))\n (let (($x33 (and (and $x25 (= **value_0_0x2_0x2_little (_ bv67 8))) (= **value_0_0x3_0x3_little (_ bv45 8)))))\n (let (($x41 (and (and $x33 (= **value_0_0x4_0x4_little (_ bv73 8))) (= **value_0_0x5_0x5_little (_ bv109 8)))))\n (let (($x49 (and (and $x41 (= **value_0_0x6_0x6_little (_ bv97 8))) (= **value_0_0x7_0x7_little (_ bv103 8)))))\n (= (ite (and $x49 (= **value_0_0x8_0x8_little (_ bv101 8))) (_ bv0 32) (_ bv1 32)) (_ bv0 32)))))))\n(check-sat)\n",
+      "id": 1240923102263640068,
+      "line": 15,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/libraw_memcmp_rollei.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

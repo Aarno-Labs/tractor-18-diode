@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 7,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))\n(assert\n (or (bvugt (bvand **value_0_0x0_0x7_little (_ bv9223372036854775807 64)) (_ bv9218868437227405312 64)) (bvugt (bvand (_ bv0 64) (_ bv9223372036854775807 64)) (_ bv9218868437227405312 64))))\n(check-sat)\n",
+      "id": 1385749635707961345,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/FP/isnan_f64_fractional.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

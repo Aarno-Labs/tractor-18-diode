@@ -1,0 +1,225 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv38 64)",
+      "alloc_size": 38,
+      "base_addr": 123351460741120,
+      "col": 7,
+      "constraints": [
+        {
+          "col": 15,
+          "expression": "node_24",
+          "id": 1890873703160348685,
+          "line": 624,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 13,
+          "expression": "node_26",
+          "id": 1890873703160348687,
+          "line": 227,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 22,
+          "expression": "node_27",
+          "id": 1890873703160348689,
+          "line": 143,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 27,
+          "expression": "node_29",
+          "id": 1890873703160348692,
+          "line": 134,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/new_allocator.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 6,
+          "expression": "node_17",
+          "id": 1890873703160348699,
+          "line": 427,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 37
+        }
+      ],
+      "id": 1890873703160348705,
+      "in_loop": false,
+      "index_expr": "node_33",
+      "is_write": true,
+      "line": 358,
+      "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/char_traits.h",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv38 64)",
+      "alloc_size": 38,
+      "base_addr": 123351460741168,
+      "col": 7,
+      "constraints": [
+        {
+          "col": 13,
+          "expression": "node_26",
+          "id": 1890873703160348709,
+          "line": 227,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 22,
+          "expression": "node_27",
+          "id": 1890873703160348711,
+          "line": 143,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 27,
+          "expression": "node_29",
+          "id": 1890873703160348721,
+          "line": 134,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/new_allocator.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "cases": [
+            1,
+            0
+          ],
+          "col": 16,
+          "expression": "node_17",
+          "id": 1890873703160348728,
+          "line": 1079,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "type": "switch",
+          "value": 37
+        }
+      ],
+      "id": 1890873703160348734,
+      "in_loop": false,
+      "index_expr": "node_35",
+      "is_write": true,
+      "line": 358,
+      "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/char_traits.h",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv38 64)",
+      "alloc_size": 38,
+      "base_addr": 123351460741216,
+      "col": 7,
+      "constraints": [
+        {
+          "col": 16,
+          "expression": "node_26",
+          "id": 1890873703160348800,
+          "line": 285,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 22,
+          "expression": "node_27",
+          "id": 1890873703160348802,
+          "line": 143,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.tcc",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 27,
+          "expression": "node_44",
+          "id": 1890873703160348809,
+          "line": 134,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/new_allocator.h",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 6,
+          "expression": "node_45",
+          "id": 1890873703160348821,
+          "line": 427,
+          "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/basic_string.h",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 1890873703160348829,
+      "in_loop": false,
+      "index_expr": "node_47",
+      "is_write": true,
+      "line": 358,
+      "path": "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/char_traits.h",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 104783170777936,
+      "col": 34,
+      "constraints": [],
+      "id": 1890873703160348738,
+      "in_loop": false,
+      "index_expr": "node_52",
+      "is_write": true,
+      "line": 26,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/copy.cpp",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_13 () Bool (bvugt file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_12 () (_ BitVec 64) (bvsub file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_14 () (_ BitVec 64) (ite node_13 node_12 (_ bv0 64)))",
+    "(define-fun node_15 () (_ BitVec 64) (bvudiv node_14 (_ bv1 64)))",
+    "(define-fun node_16 () Bool (bvult node_15 (_ bv37 64)))",
+    "(define-fun node_17 () (_ BitVec 64) (ite node_16 node_15 (_ bv37 64)))",
+    "(define-fun node_32 () (_ BitVec 64) (bvmul node_17 (_ bv1 64)))",
+    "(define-fun node_33 () (_ BitVec 64) (bvadd (_ bv123351460741120 64) node_32))",
+    "(define-fun node_21 () Bool (distinct node_17 (_ bv0 64)))",
+    "(define-fun node_22 () (_ BitVec 1) (ite node_21 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_23 () (_ BitVec 1) (bvand (_ bv0 1) node_22))",
+    "(define-fun node_24 () Bool (distinct node_23 (_ bv0 1)))",
+    "(define-fun node_26 () Bool (bvugt node_17 (_ bv15 64)))",
+    "(define-fun node_27 () Bool (bvslt node_17 (_ bv0 64)))",
+    "(define-fun node_28 () (_ BitVec 64) (bvadd node_17 (_ bv1 64)))",
+    "(define-fun node_29 () Bool (bvslt node_28 (_ bv0 64)))",
+    "(define-fun node_35 () (_ BitVec 64) (bvadd (_ bv123351460741168 64) node_32))",
+    "(define-fun node_47 () (_ BitVec 64) (bvadd (_ bv123351460741216 64) node_32))",
+    "(define-fun node_37 () (_ BitVec 64) (bvshl (_ bv15 64) (_ bv1 64)))",
+    "(define-fun node_41 () Bool (bvult node_17 node_37))",
+    "(define-fun node_39 () Bool (bvult node_37 (_ bv9223372036854775807 64)))",
+    "(define-fun node_40 () (_ BitVec 64) (ite node_39 node_37 (_ bv9223372036854775807 64)))",
+    "(define-fun node_42 () (_ BitVec 64) (ite node_41 node_40 node_17))",
+    "(define-fun node_43 () (_ BitVec 64) (bvadd node_42 (_ bv1 64)))",
+    "(define-fun node_44 () Bool (bvslt node_43 (_ bv0 64)))",
+    "(define-fun node_45 () Bool (= node_17 (_ bv1 64)))",
+    "(define-fun node_36 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv100 64)))",
+    "(define-fun node_48 () (_ BitVec 64) (bvadd (_ bv104783170777936 64) node_36))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_50 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x0_0x0_little))",
+    "(define-fun node_51 () (_ BitVec 64) (bvmul node_50 (_ bv1 64)))",
+    "(define-fun node_52 () (_ BitVec 64) (bvadd node_48 node_51))"
+  ]
+}

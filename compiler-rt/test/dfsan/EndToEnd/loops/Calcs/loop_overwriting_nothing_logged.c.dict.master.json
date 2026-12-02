@@ -1,0 +1,31 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 124176094461952,
+      "constraints": [],
+      "expression": "node_32",
+      "id": 1671807146565566501,
+      "sink_type": "malloc",
+      "size": 227,
+      "stacktrace": [
+        "loop_overwriting_nothing_logged.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398367",
+        "loop_overwriting_nothing_logged.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_overwriting_nothing_logged.c@47:main+461566",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "loop_overwriting_nothing_logged.c.exe;<invalid>@0:_start+147156"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_23 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_24 () (_ BitVec 32) (bvadd (_ bv0 32) node_23))",
+    "(define-fun node_26 () (_ BitVec 32) (bvadd node_24 (_ bv12 32)))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(define-fun node_30 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x2_0x2_little))",
+    "(define-fun node_31 () (_ BitVec 32) (bvadd node_26 node_30))",
+    "(define-fun node_32 () (_ BitVec 64) ((_ zero_extend 32) node_31))"
+  ]
+}

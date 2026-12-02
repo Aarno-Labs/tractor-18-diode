@@ -1,0 +1,52 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 93825002552208,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "node_50",
+          "id": 1473316194516729868,
+          "line": 19,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isspace_branch.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1473316194516729874,
+      "index_addr": 93825002552208,
+      "index_expr": "(_ bv93825002552208 64)",
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isspace_branch.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_55",
+      "transfer_size": 2
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_28 () Bool (= **value_0_0x0_0x0_little (_ bv32 8)))",
+    "(define-fun node_29 () Bool (or false node_28))",
+    "(define-fun node_31 () Bool (= **value_0_0x0_0x0_little (_ bv9 8)))",
+    "(define-fun node_32 () Bool (or node_29 node_31))",
+    "(define-fun node_34 () Bool (= **value_0_0x0_0x0_little (_ bv10 8)))",
+    "(define-fun node_35 () Bool (or node_32 node_34))",
+    "(define-fun node_37 () Bool (= **value_0_0x0_0x0_little (_ bv13 8)))",
+    "(define-fun node_38 () Bool (or node_35 node_37))",
+    "(define-fun node_40 () Bool (= **value_0_0x0_0x0_little (_ bv12 8)))",
+    "(define-fun node_41 () Bool (or node_38 node_40))",
+    "(define-fun node_43 () Bool (= **value_0_0x0_0x0_little (_ bv11 8)))",
+    "(define-fun node_44 () Bool (or node_41 node_43))",
+    "(define-fun node_47 () (_ BitVec 16) (ite node_44 (_ bv8192 16) (_ bv0 16)))",
+    "(define-fun node_48 () (_ BitVec 32) ((_ zero_extend 16) node_47))",
+    "(define-fun node_52 () (_ BitVec 32) (bvadd node_48 (_ bv2 32)))",
+    "(define-fun node_54 () (_ BitVec 64) ((_ sign_extend 32) node_52))",
+    "(define-fun node_55 () (_ BitVec 64) (bvmul node_54 (_ bv1 64)))",
+    "(define-fun node_50 () Bool (bvslt node_48 (_ bv1 32)))"
+  ]
+}

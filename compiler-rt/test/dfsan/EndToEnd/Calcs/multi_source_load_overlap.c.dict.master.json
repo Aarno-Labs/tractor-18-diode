@@ -1,0 +1,39 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "node_32",
+      "id": 2017542418668191752,
+      "sink_type": "malloc",
+      "size": 9,
+      "stacktrace": [
+        "multi_source_load_overlap.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2933:__dfsw_malloc+401071",
+        "multi_source_load_overlap.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/multi_source_load_overlap.c@21:sized_malloc.dfsan+465420",
+        "multi_source_load_overlap.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/multi_source_load_overlap.c@41:main+466039",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "multi_source_load_overlap.c.exe;<invalid>@0:_start+148548"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(define-fun node_21 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x1_0x1_little))",
+    "(define-fun node_22 () (_ BitVec 32) (bvadd node_21 (_ bv1 32)))",
+    "(define-fun node_28 () (_ BitVec 8) ((_ extract 23 16) node_22))",
+    "(define-fun node_26 () (_ BitVec 8) ((_ extract 15 8) node_22))",
+    "(define-fun node_24 () (_ BitVec 8) ((_ extract 7 0) node_22))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_18 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_20 () (_ BitVec 32) (bvadd node_18 (_ bv1 32)))",
+    "(define-fun node_23 () (_ BitVec 8) ((_ extract 7 0) node_20))",
+    "(define-fun node_25 () (_ BitVec 16) (concat node_24 node_23))",
+    "(define-fun node_27 () (_ BitVec 24) (concat node_26 node_25))",
+    "(define-fun node_29 () (_ BitVec 32) (concat node_28 node_27))",
+    "(define-fun node_31 () (_ BitVec 32) (bvand node_29 (_ bv255 32)))",
+    "(define-fun node_32 () (_ BitVec 64) ((_ zero_extend 32) node_31))"
+  ]
+}

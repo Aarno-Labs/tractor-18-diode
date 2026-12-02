@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))\n(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))\n(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(assert\n (let (($x25 (and (and true (= **value_0_0x6_0x6_little (_ bv87 8))) (= **value_0_0x7_0x7_little (_ bv111 8)))))\n (let (($x33 (and (and $x25 (= **value_0_0x8_0x8_little (_ bv114 8))) (= **value_0_0x9_0x9_little (_ bv108 8)))))\n (let ((?x39 (ite (and $x33 (= **value_0_0xa_0xa_little (_ bv100 8))) (_ bv93825002552070 64) (_ bv0 64))))\n (= ?x39 (_ bv0 64))))))\n(check-sat)\n",
+      "id": 2220482382920679428,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/memmem_found.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

@@ -1,0 +1,32 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 93825002551504,
+      "col": 18,
+      "constraints": [],
+      "id": 1211413069436026901,
+      "in_loop": false,
+      "index_expr": "node_47",
+      "is_write": false,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Intrinsics/fshl_basic_64bit.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(define-fun node_44 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv100 64)))",
+    "(define-fun node_45 () (_ BitVec 64) (bvadd (_ bv93825002551504 64) node_44))",
+    "(declare-fun **value_0_0x2_0x9_little () (_ BitVec 64))",
+    "(define-fun node_41 () (_ BitVec 128) (concat **value_0_0x2_0x9_little **value_0_0x2_0x9_little))",
+    "(define-fun node_39 () (_ BitVec 64) (bvurem (_ bv4 64) (_ bv64 64)))",
+    "(define-fun node_40 () (_ BitVec 128) ((_ zero_extend 64) node_39))",
+    "(define-fun node_42 () (_ BitVec 128) (bvshl node_41 node_40))",
+    "(define-fun node_43 () (_ BitVec 64) ((_ extract 127 64) node_42))",
+    "(define-fun node_46 () (_ BitVec 64) (bvmul node_43 (_ bv1 64)))",
+    "(define-fun node_47 () (_ BitVec 64) (bvadd node_45 node_46))"
+  ]
+}

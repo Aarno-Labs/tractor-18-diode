@@ -1,0 +1,31 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 99372233463952,
+      "col": 18,
+      "constraints": [],
+      "id": 1282640527094710291,
+      "in_loop": false,
+      "index_expr": "node_37",
+      "is_write": false,
+      "line": 26,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Intrinsics/umax_basic.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(define-fun node_33 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv100 64)))",
+    "(define-fun node_34 () (_ BitVec 64) (bvadd (_ bv99372233463952 64) node_33))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(define-fun node_31 () Bool (bvugt **value_0_0x0_0x0_little **value_0_0x1_0x1_little))",
+    "(define-fun node_32 () (_ BitVec 8) (ite node_31 **value_0_0x0_0x0_little **value_0_0x1_0x1_little))",
+    "(define-fun node_35 () (_ BitVec 64) ((_ zero_extend 56) node_32))",
+    "(define-fun node_36 () (_ BitVec 64) (bvmul node_35 (_ bv1 64)))",
+    "(define-fun node_37 () (_ BitVec 64) (bvadd node_34 node_36))"
+  ]
+}

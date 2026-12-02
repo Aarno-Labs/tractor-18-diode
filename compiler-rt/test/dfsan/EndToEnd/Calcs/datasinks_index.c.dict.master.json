@@ -1,0 +1,59 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 124244813938712,
+      "bytes": [
+        {
+          "expr": "**value_0_0x18_0x18_little",
+          "offset": 0
+        }
+      ],
+      "col": 17,
+      "constraints": [],
+      "id": 2178247672228479000,
+      "line": 35,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks_index.c",
+      "sink_type": "data",
+      "size": 1
+    },
+    {
+      "address": 93825002552776,
+      "bytes": [
+        {
+          "expr": "**value_0_0x0_0x3_little",
+          "offset": 0
+        }
+      ],
+      "col": 18,
+      "constraints": [],
+      "id": 1402304129467940867,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks_index_extra.c",
+      "sink_type": "data",
+      "size": 1
+    },
+    {
+      "address": 93825002552780,
+      "bytes": [
+        {
+          "expr": "node_26",
+          "offset": 0
+        }
+      ],
+      "col": 18,
+      "constraints": [],
+      "id": 1402304129467940871,
+      "line": 7,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks_index_extra.c",
+      "sink_type": "data",
+      "size": 1
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x18_0x18_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))",
+    "(define-fun node_26 () (_ BitVec 32) (bvadd **value_0_0x0_0x3_little (_ bv1 32)))"
+  ]
+}

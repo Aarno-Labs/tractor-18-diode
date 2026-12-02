@@ -1,0 +1,1017 @@
+{
+  "extra": [
+    {
+      "col": 21,
+      "expression": "node_46",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_49",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_52",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_55",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_59",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_63",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_67",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_70",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_74",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_78",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_82",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_85",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_89",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_93",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_97",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_101",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_105",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_109",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_113",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_117",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_121",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_125",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_129",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_133",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_137",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_141",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_145",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_149",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_153",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_157",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_161",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_165",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_169",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_173",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_177",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_181",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_185",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_189",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_193",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_197",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_201",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_205",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_209",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_213",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_217",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_221",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_225",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_229",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_233",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_237",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_240",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_244",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_248",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_252",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_256",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_260",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_264",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_268",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_272",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_276",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_280",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_284",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_288",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_292",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_296",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_300",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_304",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_308",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_312",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_316",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_320",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_324",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_328",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_332",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_336",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_340",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_344",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_348",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_352",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_356",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_360",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_364",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_368",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_372",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_376",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_380",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_384",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_388",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_392",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_396",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_400",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_404",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_408",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_412",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_416",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_420",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_424",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_428",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_432",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "node_435",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))",
+    "(define-fun node_18 () (_ BitVec 32) (bvshl **value_0_0x0_0x3_little (_ bv1 32)))",
+    "(define-fun node_26 () (_ BitVec 32) (bvadd node_18 **value_0_0x0_0x3_little))",
+    "(define-fun node_20 () (_ BitVec 32) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))",
+    "(define-fun node_27 () (_ BitVec 32) (bvadd node_26 node_20))",
+    "(define-fun node_31 () Bool (bvsgt node_27 (_ bv50 32)))",
+    "(define-fun node_32 () (_ BitVec 32) (ite node_31 (_ bv200 32) (_ bv100 32)))",
+    "(define-fun node_37 () (_ BitVec 64) ((_ zero_extend 32) node_32))",
+    "(define-fun node_46 () Bool (= (_ bv1 64) node_37))",
+    "(define-fun node_49 () Bool (= (_ bv2 64) node_37))",
+    "(define-fun node_52 () Bool (= (_ bv3 64) node_37))",
+    "(define-fun node_55 () Bool (= (_ bv4 64) node_37))",
+    "(define-fun node_59 () Bool (= (_ bv5 64) node_37))",
+    "(define-fun node_63 () Bool (= (_ bv6 64) node_37))",
+    "(define-fun node_67 () Bool (= (_ bv7 64) node_37))",
+    "(define-fun node_70 () Bool (= (_ bv8 64) node_37))",
+    "(define-fun node_74 () Bool (= (_ bv9 64) node_37))",
+    "(define-fun node_78 () Bool (= (_ bv10 64) node_37))",
+    "(define-fun node_82 () Bool (= (_ bv11 64) node_37))",
+    "(define-fun node_85 () Bool (= (_ bv12 64) node_37))",
+    "(define-fun node_89 () Bool (= (_ bv13 64) node_37))",
+    "(define-fun node_93 () Bool (= (_ bv14 64) node_37))",
+    "(define-fun node_97 () Bool (= (_ bv15 64) node_37))",
+    "(define-fun node_101 () Bool (= (_ bv16 64) node_37))",
+    "(define-fun node_105 () Bool (= (_ bv17 64) node_37))",
+    "(define-fun node_109 () Bool (= (_ bv18 64) node_37))",
+    "(define-fun node_113 () Bool (= (_ bv19 64) node_37))",
+    "(define-fun node_117 () Bool (= (_ bv20 64) node_37))",
+    "(define-fun node_121 () Bool (= (_ bv21 64) node_37))",
+    "(define-fun node_125 () Bool (= (_ bv22 64) node_37))",
+    "(define-fun node_129 () Bool (= (_ bv23 64) node_37))",
+    "(define-fun node_133 () Bool (= (_ bv24 64) node_37))",
+    "(define-fun node_137 () Bool (= (_ bv25 64) node_37))",
+    "(define-fun node_141 () Bool (= (_ bv26 64) node_37))",
+    "(define-fun node_145 () Bool (= (_ bv27 64) node_37))",
+    "(define-fun node_149 () Bool (= (_ bv28 64) node_37))",
+    "(define-fun node_153 () Bool (= (_ bv29 64) node_37))",
+    "(define-fun node_157 () Bool (= (_ bv30 64) node_37))",
+    "(define-fun node_161 () Bool (= (_ bv31 64) node_37))",
+    "(define-fun node_165 () Bool (= (_ bv32 64) node_37))",
+    "(define-fun node_169 () Bool (= (_ bv33 64) node_37))",
+    "(define-fun node_173 () Bool (= (_ bv34 64) node_37))",
+    "(define-fun node_177 () Bool (= (_ bv35 64) node_37))",
+    "(define-fun node_181 () Bool (= (_ bv36 64) node_37))",
+    "(define-fun node_185 () Bool (= (_ bv37 64) node_37))",
+    "(define-fun node_189 () Bool (= (_ bv38 64) node_37))",
+    "(define-fun node_193 () Bool (= (_ bv39 64) node_37))",
+    "(define-fun node_197 () Bool (= (_ bv40 64) node_37))",
+    "(define-fun node_201 () Bool (= (_ bv41 64) node_37))",
+    "(define-fun node_205 () Bool (= (_ bv42 64) node_37))",
+    "(define-fun node_209 () Bool (= (_ bv43 64) node_37))",
+    "(define-fun node_213 () Bool (= (_ bv44 64) node_37))",
+    "(define-fun node_217 () Bool (= (_ bv45 64) node_37))",
+    "(define-fun node_221 () Bool (= (_ bv46 64) node_37))",
+    "(define-fun node_225 () Bool (= (_ bv47 64) node_37))",
+    "(define-fun node_229 () Bool (= (_ bv48 64) node_37))",
+    "(define-fun node_233 () Bool (= (_ bv49 64) node_37))",
+    "(define-fun node_237 () Bool (= (_ bv50 64) node_37))",
+    "(define-fun node_240 () Bool (= (_ bv51 64) node_37))",
+    "(define-fun node_244 () Bool (= (_ bv52 64) node_37))",
+    "(define-fun node_248 () Bool (= (_ bv53 64) node_37))",
+    "(define-fun node_252 () Bool (= (_ bv54 64) node_37))",
+    "(define-fun node_256 () Bool (= (_ bv55 64) node_37))",
+    "(define-fun node_260 () Bool (= (_ bv56 64) node_37))",
+    "(define-fun node_264 () Bool (= (_ bv57 64) node_37))",
+    "(define-fun node_268 () Bool (= (_ bv58 64) node_37))",
+    "(define-fun node_272 () Bool (= (_ bv59 64) node_37))",
+    "(define-fun node_276 () Bool (= (_ bv60 64) node_37))",
+    "(define-fun node_280 () Bool (= (_ bv61 64) node_37))",
+    "(define-fun node_284 () Bool (= (_ bv62 64) node_37))",
+    "(define-fun node_288 () Bool (= (_ bv63 64) node_37))",
+    "(define-fun node_292 () Bool (= (_ bv64 64) node_37))",
+    "(define-fun node_296 () Bool (= (_ bv65 64) node_37))",
+    "(define-fun node_300 () Bool (= (_ bv66 64) node_37))",
+    "(define-fun node_304 () Bool (= (_ bv67 64) node_37))",
+    "(define-fun node_308 () Bool (= (_ bv68 64) node_37))",
+    "(define-fun node_312 () Bool (= (_ bv69 64) node_37))",
+    "(define-fun node_316 () Bool (= (_ bv70 64) node_37))",
+    "(define-fun node_320 () Bool (= (_ bv71 64) node_37))",
+    "(define-fun node_324 () Bool (= (_ bv72 64) node_37))",
+    "(define-fun node_328 () Bool (= (_ bv73 64) node_37))",
+    "(define-fun node_332 () Bool (= (_ bv74 64) node_37))",
+    "(define-fun node_336 () Bool (= (_ bv75 64) node_37))",
+    "(define-fun node_340 () Bool (= (_ bv76 64) node_37))",
+    "(define-fun node_344 () Bool (= (_ bv77 64) node_37))",
+    "(define-fun node_348 () Bool (= (_ bv78 64) node_37))",
+    "(define-fun node_352 () Bool (= (_ bv79 64) node_37))",
+    "(define-fun node_356 () Bool (= (_ bv80 64) node_37))",
+    "(define-fun node_360 () Bool (= (_ bv81 64) node_37))",
+    "(define-fun node_364 () Bool (= (_ bv82 64) node_37))",
+    "(define-fun node_368 () Bool (= (_ bv83 64) node_37))",
+    "(define-fun node_372 () Bool (= (_ bv84 64) node_37))",
+    "(define-fun node_376 () Bool (= (_ bv85 64) node_37))",
+    "(define-fun node_380 () Bool (= (_ bv86 64) node_37))",
+    "(define-fun node_384 () Bool (= (_ bv87 64) node_37))",
+    "(define-fun node_388 () Bool (= (_ bv88 64) node_37))",
+    "(define-fun node_392 () Bool (= (_ bv89 64) node_37))",
+    "(define-fun node_396 () Bool (= (_ bv90 64) node_37))",
+    "(define-fun node_400 () Bool (= (_ bv91 64) node_37))",
+    "(define-fun node_404 () Bool (= (_ bv92 64) node_37))",
+    "(define-fun node_408 () Bool (= (_ bv93 64) node_37))",
+    "(define-fun node_412 () Bool (= (_ bv94 64) node_37))",
+    "(define-fun node_416 () Bool (= (_ bv95 64) node_37))",
+    "(define-fun node_420 () Bool (= (_ bv96 64) node_37))",
+    "(define-fun node_424 () Bool (= (_ bv97 64) node_37))",
+    "(define-fun node_428 () Bool (= (_ bv98 64) node_37))",
+    "(define-fun node_432 () Bool (= (_ bv99 64) node_37))",
+    "(define-fun node_435 () Bool (= (_ bv100 64) node_37))"
+  ]
+}

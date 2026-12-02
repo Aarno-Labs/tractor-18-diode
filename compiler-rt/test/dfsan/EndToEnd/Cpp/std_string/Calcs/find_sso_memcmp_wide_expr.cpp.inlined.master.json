@@ -1,0 +1,67 @@
+{
+  "index_of_metadata": {
+    "**index_dfsan_top_level_string_from_1948036638646992937_with_char_0_expr_**value_0_0x0_0x0_little_3622460845_8592122598755560693_4": {
+      "concrete_value": 140732404836639,
+      "needle": "=",
+      "start_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv140732404836632 64)))\n(check-sat)\n",
+      "string_name": "dfsan_top_level_string_from_1948036638646992937_with_char_0_expr_**value_0_0x0_0x0_little"
+    }
+  },
+  "sinks": null,
+  "string_metadata": {
+    "dfsan_top_level_string_from_1948036638646992937_with_char_0_expr_**value_0_0x0_0x0_little": {
+      "address": 140732404836632,
+      "chars": [
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x0_0x0_little))\n(check-sat)\n",
+          "offset": 0
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x1_0x1_little))\n(check-sat)\n",
+          "offset": 1
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x2_0x2_little))\n(check-sat)\n",
+          "offset": 2
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x3_0x3_little))\n(check-sat)\n",
+          "offset": 3
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x4_0x4_little))\n(check-sat)\n",
+          "offset": 4
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x5_0x5_little))\n(check-sat)\n",
+          "offset": 5
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x6_0x6_little))\n(check-sat)\n",
+          "offset": 6
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x7_0x7_little))\n(check-sat)\n",
+          "offset": 7
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x8_0x8_little))\n(check-sat)\n",
+          "offset": 8
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0x9_0x9_little))\n(check-sat)\n",
+          "offset": 9
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0xa_0xa_little))\n(check-sat)\n",
+          "offset": 10
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0xb_0xb_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (= __dfsan_top_level **value_0_0xb_0xb_little))\n(check-sat)\n",
+          "offset": 11
+        }
+      ],
+      "length": 12
+    }
+  }
+}

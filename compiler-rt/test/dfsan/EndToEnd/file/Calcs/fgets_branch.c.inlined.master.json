@@ -1,0 +1,25 @@
+{
+  "extra": [
+    {
+      "col": 8,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun file_size_0x714000000000 () (_ BitVec 64))\n(assert\n (= (ite (bvult (_ bv0 64) file_size_0x714000000000) (_ bv1 64) (_ bv0 64)) (_ bv0 64)))\n(check-sat)\n",
+      "id": 2012309722840956938,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fgets_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 14,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (= **value_0_0x0_0x0_little (_ bv65 8)))\n(check-sat)\n",
+      "id": 2012309722840956942,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fgets_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

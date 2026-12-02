@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 8,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(assert\n (let (($x25 (and (and true (= **value_0_0x4_0x4_little (_ bv82 8))) (= **value_0_0x5_0x5_little (_ bv69 8)))))\n (let (($x33 (and (and $x25 (= **value_0_0x6_0x6_little (_ bv68 8))) (= **value_0_0x7_0x7_little (_ bv49 8)))))\n (= (ite $x33 (_ bv0 32) (_ bv1 32)) (_ bv0 32)))))\n(check-sat)\n",
+      "id": 1292222994805948421,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/libraw_memcmp_red.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

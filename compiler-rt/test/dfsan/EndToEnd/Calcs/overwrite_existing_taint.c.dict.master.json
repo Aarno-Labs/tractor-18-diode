@@ -1,0 +1,92 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv256 64)",
+      "alloc_size": 256,
+      "base_addr": 140726131229216,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 29,
+          "expression": "node_28",
+          "id": 2105875817044115473,
+          "line": 33,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 53,
+          "expression": "node_31",
+          "id": 2105875817044115477,
+          "line": 33,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2105875817044115478,
+      "index_addr": 140726131229216,
+      "index_expr": "(_ bv140726131229216 64)",
+      "line": 39,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+      "sink_type": "over_read",
+      "size_expr": "node_35",
+      "transfer_size": 5
+    },
+    {
+      "address": 140726131229216,
+      "bytes": [
+        {
+          "expr": "**memtransfer_0x0_0x0",
+          "offset": 0
+        },
+        {
+          "expr": "**memtransfer_0x1_0x1",
+          "offset": 1
+        },
+        {
+          "expr": "**memtransfer_0x2_0x2",
+          "offset": 2
+        },
+        {
+          "expr": "**memtransfer_0x3_0x3",
+          "offset": 3
+        },
+        {
+          "expr": "**memtransfer_0x4_0x4",
+          "offset": 4
+        }
+      ],
+      "col": 17,
+      "constraints": [],
+      "id": 2105875817044115464,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/overwrite_existing_taint.c",
+      "sink_type": "data",
+      "size": 5
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_16 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_29 () (_ BitVec 32) (bvurem node_16 (_ bv10 32)))",
+    "(define-fun node_34 () (_ BitVec 64) ((_ zero_extend 32) node_29))",
+    "(define-fun node_35 () (_ BitVec 64) (bvmul node_34 (_ bv1 64)))",
+    "(define-fun node_18 () Bool (bvult node_16 (_ bv10 32)))",
+    "(define-fun node_26 () (_ BitVec 1) (ite node_18 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_20 () (_ BitVec 32) (bvadd node_16 (_ bv4294967040 32)))",
+    "(define-fun node_22 () Bool (bvult node_20 (_ bv4294967039 32)))",
+    "(define-fun node_25 () (_ BitVec 1) (ite node_22 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_27 () (_ BitVec 1) (bvor node_26 node_25))",
+    "(define-fun node_28 () Bool (distinct node_27 (_ bv0 1)))",
+    "(define-fun node_31 () Bool (= node_29 (_ bv0 32)))",
+    "(declare-fun **memtransfer_0x0_0x0 () (_ BitVec 8))",
+    "(declare-fun **memtransfer_0x1_0x1 () (_ BitVec 8))",
+    "(declare-fun **memtransfer_0x2_0x2 () (_ BitVec 8))",
+    "(declare-fun **memtransfer_0x3_0x3 () (_ BitVec 8))",
+    "(declare-fun **memtransfer_0x4_0x4 () (_ BitVec 8))"
+  ]
+}

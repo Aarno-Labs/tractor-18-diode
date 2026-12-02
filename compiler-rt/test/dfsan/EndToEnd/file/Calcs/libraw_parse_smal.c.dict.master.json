@@ -1,0 +1,96 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "node_10",
+      "id": 1304870197902966801,
+      "line": 32,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 13,
+      "expression": "node_23",
+      "id": 1304870197902966807,
+      "line": 39,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 11,
+      "expression": "node_29",
+      "id": 1304870197902966809,
+      "line": 46,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_40",
+      "id": 1304870197902966815,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_45",
+      "id": 1304870197902966822,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_47",
+      "id": 1304870197902966822,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_49",
+      "id": 1304870197902966822,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_50",
+      "id": 1304870197902966822,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/libraw_parse_smal.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_8 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_10 () Bool (= node_8 (_ bv6 32)))",
+    "(declare-fun **value_0_0x1_0x4_little () (_ BitVec 32))",
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_22 () (_ BitVec 32) ((_ extract 31 0) file_size_0x714000000000))",
+    "(define-fun node_23 () Bool (= **value_0_0x1_0x4_little node_22))",
+    "(define-fun node_29 () Bool (bvsgt node_8 (_ bv6 32)))",
+    "(declare-fun **value_0_0x5_0x8_little () (_ BitVec 32))",
+    "(define-fun node_40 () Bool (= **value_0_0x5_0x8_little (_ bv0 32)))",
+    "(define-fun node_38 () (_ BitVec 64) ((_ zero_extend 32) **value_0_0x5_0x8_little))",
+    "(define-fun node_45 () Bool (= (_ bv1 64) node_38))",
+    "(define-fun node_47 () Bool (= (_ bv2 64) node_38))",
+    "(define-fun node_49 () Bool (= (_ bv3 64) node_38))",
+    "(define-fun node_50 () Bool (= (_ bv4 64) node_38))"
+  ]
+}

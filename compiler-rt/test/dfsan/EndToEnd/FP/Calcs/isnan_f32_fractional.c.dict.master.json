@@ -1,0 +1,24 @@
+{
+  "extra": [
+    {
+      "col": 7,
+      "expression": "node_33",
+      "id": 1828598802840289281,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/FP/isnan_f32_fractional.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))",
+    "(define-fun node_29 () (_ BitVec 32) (bvand **value_0_0x0_0x3_little (_ bv2147483647 32)))",
+    "(define-fun node_30 () Bool (bvugt node_29 (_ bv2139095040 32)))",
+    "(define-fun node_31 () (_ BitVec 32) (bvand (_ bv0 32) (_ bv2147483647 32)))",
+    "(define-fun node_32 () Bool (bvugt node_31 (_ bv2139095040 32)))",
+    "(define-fun node_33 () Bool (or node_30 node_32))"
+  ]
+}

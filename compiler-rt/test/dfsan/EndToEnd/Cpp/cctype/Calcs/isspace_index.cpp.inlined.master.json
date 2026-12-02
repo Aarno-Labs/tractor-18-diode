@@ -1,0 +1,20 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv25 64)))\n(check-sat)\n",
+      "alloc_size": 25,
+      "base_addr": 97347166136912,
+      "col": 12,
+      "constraints": [],
+      "id": 2185344042680713224,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let (($x28 (or (or false (= **value_0_0x0_0x0_little (_ bv32 8))) (= **value_0_0x0_0x0_little (_ bv9 8)))))\n (let (($x34 (or (or $x28 (= **value_0_0x0_0x0_little (_ bv10 8))) (= **value_0_0x0_0x0_little (_ bv13 8)))))\n (let (($x40 (or (or $x34 (= **value_0_0x0_0x0_little (_ bv12 8))) (= **value_0_0x0_0x0_little (_ bv11 8)))))\n (let ((?x46 (bvadd (_ bv97347166136912 64) (bvmul ((_ sign_extend 32) (ite $x40 (_ bv8192 32) (_ bv0 32))) (_ bv1 64)))))\n (= __dfsan_top_level ?x46))))))\n(check-sat)\n",
+      "is_write": true,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/isspace_index.cpp",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

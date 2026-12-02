@@ -1,0 +1,88 @@
+{
+  "extra": [
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x0_0x0_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x1_0x1_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x2_0x2_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x3_0x3_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x4_0x4_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x5_0x5_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x6_0x6_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x7_0x7_little (_ bv128 8)))\n(check-sat)\n",
+      "id": 1924428926508072972,
+      "line": 16,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 13,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x37 (bvadd (bvadd (_ bv20 32) (ite (bvugt **value_0_0x0_0x0_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32))) (ite (bvugt **value_0_0x1_0x1_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32)))))\n (let ((?x45 (bvadd (bvadd ?x37 (ite (bvugt **value_0_0x2_0x2_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32))) (ite (bvugt **value_0_0x3_0x3_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32)))))\n (let ((?x53 (bvadd (bvadd ?x45 (ite (bvugt **value_0_0x4_0x4_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32))) (ite (bvugt **value_0_0x5_0x5_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32)))))\n (let ((?x61 (bvadd (bvadd ?x53 (ite (bvugt **value_0_0x6_0x6_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32))) (ite (bvugt **value_0_0x7_0x7_little (_ bv128 8)) (_ bv4294967292 32) (_ bv4294967295 32)))))\n (bvslt ?x61 (_ bv0 32)))))))\n(check-sat)\n",
+      "id": 1924428926508072984,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_slt.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

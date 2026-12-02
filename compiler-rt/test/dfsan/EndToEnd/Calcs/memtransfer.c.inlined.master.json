@@ -1,0 +1,327 @@
+{
+  "extra": [
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (= ?x19 (_ bv0 32)))))\n(check-sat)\n",
+      "id": 2060631275143692296,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv1 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv2 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv3 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv4 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv5 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv6 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv7 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv8 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv9 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv10 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv11 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv12 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv13 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv14 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv15 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv16 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv17 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv18 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv19 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv20 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv21 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv22 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv23 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv24 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv25 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv26 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv27 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv28 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv29 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (let ((?x30 ((_ zero_extend 32) ?x19)))\n (= (_ bv30 64) ?x30)))))\n(check-sat)\n",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv40 64)))\n(check-sat)\n",
+      "alloc_size": 40,
+      "base_addr": 140737488315536,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 17,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x16 ((_ zero_extend 24) **value_0_0x0_0x0_little)))\n (let ((?x19 (bvadd ?x16 ?x16)))\n (bvugt ?x19 (_ bv40 32)))))\n(check-sat)\n",
+          "id": 2060631275143692313,
+          "line": 36,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2060631275143692315,
+      "index_addr": 140737488315536,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv140737488315536 64)))\n(check-sat)\n",
+      "line": 40,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "sink_type": "memtransfer",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x25 (bvmul ((_ zero_extend 32) ((_ zero_extend 24) **value_0_0x0_0x0_little)) (_ bv1 64))))\n (= __dfsan_top_level ?x25)))\n(check-sat)\n",
+      "transfer_size": 15
+    },
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv40 64)))\n(check-sat)\n",
+      "alloc_size": 40,
+      "base_addr": 140737488315536,
+      "col": 3,
+      "constraints": [],
+      "id": 2060631275143692318,
+      "index_addr": 140737488315551,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x25 (bvmul ((_ zero_extend 32) ((_ zero_extend 24) **value_0_0x0_0x0_little)) (_ bv1 64))))\n (let ((?x27 (bvadd (_ bv140737488315536 64) ?x25)))\n (= __dfsan_top_level ?x27))))\n(check-sat)\n",
+      "line": 41,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "sink_type": "memtransfer",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x25 (bvmul ((_ zero_extend 32) ((_ zero_extend 24) **value_0_0x0_0x0_little)) (_ bv1 64))))\n (= __dfsan_top_level ?x25)))\n(check-sat)\n",
+      "transfer_size": 15
+    }
+  ],
+  "string_metadata": {}
+}

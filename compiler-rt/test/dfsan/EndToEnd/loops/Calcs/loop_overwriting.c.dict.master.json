@@ -1,0 +1,45 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "node_28",
+      "id": 1829488571082342451,
+      "sink_type": "malloc",
+      "size": 10,
+      "stacktrace": [
+        "loop_overwriting.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398479",
+        "loop_overwriting.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_overwriting.c@57:main+462882",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "loop_overwriting.c.exe;<invalid>@0:_start+147268"
+      ]
+    },
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "node_33",
+      "id": 1829488571082342433,
+      "sink_type": "malloc",
+      "size": 0,
+      "stacktrace": [
+        "loop_overwriting.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398479",
+        "loop_overwriting.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_overwriting.c@44:sink_depends_on_no_other_iteration.dfsan+462189",
+        "loop_overwriting.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_overwriting.c@61:main+463047",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "loop_overwriting.c.exe;<invalid>@0:_start+147268"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))",
+    "(define-fun node_24 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x8_0x8_little))",
+    "(define-fun node_25 () (_ BitVec 32) (bvadd (_ bv0 32) node_24))",
+    "(define-fun node_27 () (_ BitVec 32) (bvadd node_25 (_ bv10 32)))",
+    "(define-fun node_28 () (_ BitVec 64) ((_ zero_extend 32) node_27))",
+    "(define-fun node_33 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x8_0x8_little))"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 126031520333824,
+      "constraints": [],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x1_little () (_ BitVec 16))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x18 (ite (bvugt **value_0_0x0_0x1_little (_ bv1 16)) **value_0_0x0_0x1_little (_ bv1 16))))\n (let ((?x20 (bvmul (_ bv1 64) ((_ zero_extend 48) ?x18))))\n (= __dfsan_top_level ?x20))))\n(check-sat)\n",
+      "id": 1748840955210891265,
+      "sink_type": "malloc",
+      "size": 20617,
+      "stacktrace": [
+        "calloc_tainted_size.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@641:__dfsw_calloc+376809",
+        "calloc_tainted_size.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdlib/memory_ops/calloc_tainted_size.c@7:alloc_via_calloc.dfsan+459789",
+        "calloc_tainted_size.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdlib/memory_ops/calloc_tainted_size.c@30:main+460196",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "calloc_tainted_size.c.exe;<invalid>@0:_start+146932"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

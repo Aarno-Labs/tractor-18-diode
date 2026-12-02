@@ -1,0 +1,24 @@
+{
+  "extra": [
+    {
+      "col": 7,
+      "expression": "node_32",
+      "id": 1399860027862286337,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/FP/isnan_f64_negative.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))",
+    "(define-fun node_28 () (_ BitVec 64) (bvand **value_0_0x0_0x7_little (_ bv9223372036854775807 64)))",
+    "(define-fun node_29 () Bool (bvugt node_28 (_ bv9218868437227405312 64)))",
+    "(define-fun node_30 () (_ BitVec 64) (bvand (_ bv0 64) (_ bv9223372036854775807 64)))",
+    "(define-fun node_31 () Bool (bvugt node_30 (_ bv9218868437227405312 64)))",
+    "(define-fun node_32 () Bool (or node_29 node_31))"
+  ]
+}

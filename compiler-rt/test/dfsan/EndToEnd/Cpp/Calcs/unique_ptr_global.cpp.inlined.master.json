@@ -1,0 +1,907 @@
+{
+  "extra": [
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv1 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv2 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv3 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv4 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv5 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv6 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv7 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv8 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv9 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv10 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv11 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv12 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv13 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv14 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv15 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv16 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv17 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv18 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv19 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv20 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv21 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv22 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv23 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv24 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv25 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv26 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv27 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv28 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv29 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv30 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv31 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv32 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv33 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv34 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv35 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv36 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv37 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv38 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv39 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv40 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv41 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv42 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv43 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv44 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv45 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv46 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv47 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv48 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv49 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv50 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv51 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv52 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv53 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv54 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv55 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv56 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv57 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv58 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv59 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv60 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv61 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv62 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv63 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv64 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv65 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv66 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv67 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv68 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv69 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv70 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv71 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv72 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv73 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv74 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv75 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv76 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv77 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv78 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv79 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv80 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv81 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv82 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv83 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv84 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv85 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv86 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv87 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv88 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv89 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv90 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv91 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv92 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv93 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv94 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv95 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv96 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv97 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv98 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv99 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 21,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (let ((?x27 (bvadd (bvadd (bvshl **value_0_0x0_0x3_little (_ bv1 32)) **value_0_0x0_0x3_little) (bvadd **value_0_0x0_0x3_little (_ bv7 32)))))\n (let ((?x37 ((_ zero_extend 32) (ite (bvsgt ?x27 (_ bv50 32)) (_ bv200 32) (_ bv100 32)))))\n (= (_ bv100 64) ?x37))))\n(check-sat)\n",
+      "id": 1951178279448739885,
+      "line": 54,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/unique_ptr_global.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun GVFunc_add_one.dfsan () (_ BitVec 64))\n(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))\n(assert\n (= **value_0_0x0_0x7_little GVFunc_add_one.dfsan))\n(check-sat)\n",
+      "id": 1511398803557580810,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/GlobalValue/fn_ptr_branch.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

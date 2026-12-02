@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 15,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (= **value_0_0x0_0x0_little (_ bv65 8)))\n(check-sat)\n",
+      "id": 2039194618507034639,
+      "line": 20,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sprintf_str_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

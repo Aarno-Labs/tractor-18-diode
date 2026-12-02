@@ -1,0 +1,44 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 99132546345808,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "node_38",
+          "id": 1924803119359721484,
+          "line": 19,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/iscntrl_branch.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1924803119359721490,
+      "index_addr": 99132546345808,
+      "index_expr": "(_ bv99132546345808 64)",
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/iscntrl_branch.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_43",
+      "transfer_size": 2
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_28 () Bool (bvult **value_0_0x0_0x0_little (_ bv32 8)))",
+    "(define-fun node_29 () Bool (or false node_28))",
+    "(define-fun node_31 () Bool (= **value_0_0x0_0x0_little (_ bv127 8)))",
+    "(define-fun node_32 () Bool (or node_29 node_31))",
+    "(define-fun node_35 () (_ BitVec 16) (ite node_32 (_ bv2 16) (_ bv0 16)))",
+    "(define-fun node_36 () (_ BitVec 32) ((_ zero_extend 16) node_35))",
+    "(define-fun node_40 () (_ BitVec 32) (bvadd node_36 (_ bv2 32)))",
+    "(define-fun node_42 () (_ BitVec 64) ((_ sign_extend 32) node_40))",
+    "(define-fun node_43 () (_ BitVec 64) (bvmul node_42 (_ bv1 64)))",
+    "(define-fun node_38 () Bool (bvslt node_36 (_ bv1 32)))"
+  ]
+}

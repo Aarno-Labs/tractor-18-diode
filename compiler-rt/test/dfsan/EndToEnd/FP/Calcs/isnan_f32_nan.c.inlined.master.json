@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 7,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x3_little () (_ BitVec 32))\n(assert\n (or (bvugt (bvand **value_0_0x0_0x3_little (_ bv2147483647 32)) (_ bv2139095040 32)) (bvugt (bvand (_ bv0 32) (_ bv2147483647 32)) (_ bv2139095040 32))))\n(check-sat)\n",
+      "id": 2279565220865114113,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/FP/isnan_f32_nan.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

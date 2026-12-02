@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (= ((_ zero_extend 24) **value_0_0x0_0x0_little) (_ bv65 32)))\n(check-sat)\n",
+      "id": 1621444329719463945,
+      "line": 13,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fgetc_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

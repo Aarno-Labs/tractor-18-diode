@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 8,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x25 (and (and true (= **value_0_0x0_0x0_little (_ bv70 8))) (= **value_0_0x1_0x1_little (_ bv85 8)))))\n (let (($x33 (and (and $x25 (= **value_0_0x2_0x2_little (_ bv74 8))) (= **value_0_0x3_0x3_little (_ bv73 8)))))\n (let (($x39 (and (and $x33 (= **value_0_0x4_0x4_little (_ bv70 8))) (= **value_0_0x5_0x5_little (_ bv73 8)))))\n (let (($x47 (and (and $x39 (= **value_0_0x6_0x6_little (_ bv76 8))) (= **value_0_0x7_0x7_little (_ bv77 8)))))\n (= (ite $x47 (_ bv0 32) (_ bv1 32)) (_ bv0 32)))))))\n(check-sat)\n",
+      "id": 1756146994960662532,
+      "line": 15,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/libraw_memcmp_fujifilm.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

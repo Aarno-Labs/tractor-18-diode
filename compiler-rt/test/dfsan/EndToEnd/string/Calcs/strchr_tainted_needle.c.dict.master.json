@@ -1,0 +1,37 @@
+{
+  "extra": [
+    {
+      "col": 25,
+      "expression": "node_43",
+      "id": 1849602479797305348,
+      "line": 9,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/strchr_tainted_needle.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_19 () (_ BitVec 32) ((_ sign_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_21 () (_ BitVec 8) ((_ extract 7 0) node_19))",
+    "(define-fun node_40 () Bool (= node_21 (_ bv116 8)))",
+    "(define-fun node_41 () (_ BitVec 64) (bvadd (_ bv93824992272662 64) (_ bv0 64)))",
+    "(define-fun node_36 () Bool (= node_21 (_ bv84 8)))",
+    "(define-fun node_37 () (_ BitVec 64) (bvadd (_ bv93824992272662 64) (_ bv1 64)))",
+    "(define-fun node_31 () Bool (= node_21 (_ bv102 8)))",
+    "(define-fun node_33 () (_ BitVec 64) (bvadd (_ bv93824992272662 64) (_ bv2 64)))",
+    "(define-fun node_26 () Bool (= node_21 (_ bv70 8)))",
+    "(define-fun node_28 () (_ BitVec 64) (bvadd (_ bv93824992272662 64) (_ bv3 64)))",
+    "(define-fun node_22 () Bool (= node_21 (_ bv0 8)))",
+    "(define-fun node_23 () (_ BitVec 64) (bvadd (_ bv93824992272662 64) (_ bv4 64)))",
+    "(define-fun node_24 () (_ BitVec 64) (ite node_22 node_23 (_ bv0 64)))",
+    "(define-fun node_29 () (_ BitVec 64) (ite node_26 node_28 node_24))",
+    "(define-fun node_34 () (_ BitVec 64) (ite node_31 node_33 node_29))",
+    "(define-fun node_38 () (_ BitVec 64) (ite node_36 node_37 node_34))",
+    "(define-fun node_42 () (_ BitVec 64) (ite node_40 node_41 node_38))",
+    "(define-fun node_43 () Bool (= node_42 (_ bv0 64)))"
+  ]
+}

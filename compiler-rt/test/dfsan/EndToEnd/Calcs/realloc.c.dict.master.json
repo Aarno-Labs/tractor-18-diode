@@ -1,0 +1,96 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "node_21",
+      "alloc_size": 12,
+      "base_addr": 123214021787648,
+      "col": 10,
+      "constraints": [
+        {
+          "col": 9,
+          "expression": "node_24",
+          "id": 1794220063536971783,
+          "line": 16,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/realloc.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1794220063536971786,
+      "in_loop": false,
+      "index_expr": "node_30",
+      "is_write": false,
+      "line": 20,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/realloc.c",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv100000 64)",
+      "alloc_size": 100000,
+      "base_addr": 126649995624448,
+      "col": 10,
+      "constraints": [
+        {
+          "col": 9,
+          "expression": "node_24",
+          "id": 1794220063536971783,
+          "line": 16,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/realloc.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1794220063536971786,
+      "in_loop": false,
+      "index_expr": "node_33",
+      "is_write": false,
+      "line": 20,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/realloc.c",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 126649995624448,
+      "col": 10,
+      "constraints": [
+        {
+          "col": 9,
+          "expression": "node_38",
+          "id": 1794220063536971783,
+          "line": 16,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/realloc.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1794220063536971786,
+      "in_loop": false,
+      "index_expr": "node_41",
+      "is_write": false,
+      "line": 20,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/realloc.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_16 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_22 () (_ BitVec 32) (bvadd node_16 (_ bv2 32)))",
+    "(define-fun node_27 () (_ BitVec 64) ((_ sign_extend 32) node_22))",
+    "(define-fun node_29 () (_ BitVec 64) (bvmul node_27 (_ bv4 64)))",
+    "(define-fun node_30 () (_ BitVec 64) (bvadd (_ bv123214021787648 64) node_29))",
+    "(define-fun node_18 () (_ BitVec 32) (bvshl node_16 (_ bv2 32)))",
+    "(define-fun node_20 () (_ BitVec 32) (bvadd node_18 (_ bv12 32)))",
+    "(define-fun node_21 () (_ BitVec 64) ((_ zero_extend 32) node_20))",
+    "(define-fun node_24 () Bool (bvslt node_22 (_ bv3 32)))",
+    "(define-fun node_33 () (_ BitVec 64) (bvadd (_ bv126649995624448 64) node_29))",
+    "(define-fun node_36 () (_ BitVec 32) (bvadd node_16 (_ bv4 32)))",
+    "(define-fun node_39 () (_ BitVec 64) ((_ sign_extend 32) node_36))",
+    "(define-fun node_40 () (_ BitVec 64) (bvmul node_39 (_ bv4 64)))",
+    "(define-fun node_41 () (_ BitVec 64) (bvadd (_ bv126649995624448 64) node_40))",
+    "(define-fun node_38 () Bool (bvslt node_36 (_ bv5 32)))"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "node_17",
+      "id": 2228695358433656841,
+      "line": 29,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/GlobalValue/ifunc_ptr_branch.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))",
+    "(declare-fun GVIFunc_my_func () (_ BitVec 64))",
+    "(define-fun node_17 () Bool (= **value_0_0x0_0x7_little GVIFunc_my_func))"
+  ]
+}

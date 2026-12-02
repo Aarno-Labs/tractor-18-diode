@@ -1,0 +1,295 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 140729335088000,
+      "bytes": [
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x31 (bvadd **value_0_0x1_0x1_little ?x30)))\n (= __dfsan_top_level ?x31))))\n(check-sat)\n",
+          "offset": 0
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x35 (bvadd **value_0_0x2_0x2_little ?x30)))\n (= __dfsan_top_level ?x35))))\n(check-sat)\n",
+          "offset": 1
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x39 (bvadd **value_0_0x3_0x3_little ?x30)))\n (= __dfsan_top_level ?x39))))\n(check-sat)\n",
+          "offset": 2
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x43 (bvadd **value_0_0x4_0x4_little ?x30)))\n (= __dfsan_top_level ?x43))))\n(check-sat)\n",
+          "offset": 3
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x47 (bvadd **value_0_0x5_0x5_little ?x30)))\n (= __dfsan_top_level ?x47))))\n(check-sat)\n",
+          "offset": 4
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x51 (bvadd **value_0_0x6_0x6_little ?x30)))\n (= __dfsan_top_level ?x51))))\n(check-sat)\n",
+          "offset": 5
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x55 (bvadd **value_0_0x7_0x7_little ?x30)))\n (= __dfsan_top_level ?x55))))\n(check-sat)\n",
+          "offset": 6
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x59 (bvadd **value_0_0x8_0x8_little ?x30)))\n (= __dfsan_top_level ?x59))))\n(check-sat)\n",
+          "offset": 7
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x63 (bvadd **value_0_0x9_0x9_little ?x30)))\n (= __dfsan_top_level ?x63))))\n(check-sat)\n",
+          "offset": 8
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x67 (bvadd **value_0_0xa_0xa_little ?x30)))\n (= __dfsan_top_level ?x67))))\n(check-sat)\n",
+          "offset": 9
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xb_0xb_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x71 (bvadd **value_0_0xb_0xb_little ?x30)))\n (= __dfsan_top_level ?x71))))\n(check-sat)\n",
+          "offset": 10
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xc_0xc_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x75 (bvadd **value_0_0xc_0xc_little ?x30)))\n (= __dfsan_top_level ?x75))))\n(check-sat)\n",
+          "offset": 11
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xd_0xd_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x79 (bvadd **value_0_0xd_0xd_little ?x30)))\n (= __dfsan_top_level ?x79))))\n(check-sat)\n",
+          "offset": 12
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xe_0xe_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x83 (bvadd **value_0_0xe_0xe_little ?x30)))\n (= __dfsan_top_level ?x83))))\n(check-sat)\n",
+          "offset": 13
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xf_0xf_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x87 (bvadd **value_0_0xf_0xf_little ?x30)))\n (= __dfsan_top_level ?x87))))\n(check-sat)\n",
+          "offset": 14
+        }
+      ],
+      "col": 3,
+      "constraints": [
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (= **value_0_0x0_0x0_little (_ bv0 8)))\n(check-sat)\n",
+          "id": 1539085525594406958,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv1 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv2 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv3 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv4 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv5 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv6 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv7 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv8 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv9 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv10 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv11 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv12 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv13 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv14 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 26,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ zero_extend 56) **value_0_0x0_0x0_little)))\n (= (_ bv15 64) ?x21)))\n(check-sat)\n",
+          "id": 1539085525594406986,
+          "line": 47,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1539085525594406963,
+      "line": 36,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+      "sink_type": "data",
+      "size": 15
+    },
+    {
+      "address": 140729335088015,
+      "bytes": [
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x31 (bvadd **value_0_0x1_0x1_little ?x30)))\n (= __dfsan_top_level ?x31))))\n(check-sat)\n",
+          "offset": 0
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x35 (bvadd **value_0_0x2_0x2_little ?x30)))\n (= __dfsan_top_level ?x35))))\n(check-sat)\n",
+          "offset": 1
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x39 (bvadd **value_0_0x3_0x3_little ?x30)))\n (= __dfsan_top_level ?x39))))\n(check-sat)\n",
+          "offset": 2
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x43 (bvadd **value_0_0x4_0x4_little ?x30)))\n (= __dfsan_top_level ?x43))))\n(check-sat)\n",
+          "offset": 3
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x47 (bvadd **value_0_0x5_0x5_little ?x30)))\n (= __dfsan_top_level ?x47))))\n(check-sat)\n",
+          "offset": 4
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x51 (bvadd **value_0_0x6_0x6_little ?x30)))\n (= __dfsan_top_level ?x51))))\n(check-sat)\n",
+          "offset": 5
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x55 (bvadd **value_0_0x7_0x7_little ?x30)))\n (= __dfsan_top_level ?x55))))\n(check-sat)\n",
+          "offset": 6
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x59 (bvadd **value_0_0x8_0x8_little ?x30)))\n (= __dfsan_top_level ?x59))))\n(check-sat)\n",
+          "offset": 7
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x63 (bvadd **value_0_0x9_0x9_little ?x30)))\n (= __dfsan_top_level ?x63))))\n(check-sat)\n",
+          "offset": 8
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x67 (bvadd **value_0_0xa_0xa_little ?x30)))\n (= __dfsan_top_level ?x67))))\n(check-sat)\n",
+          "offset": 9
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xb_0xb_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x71 (bvadd **value_0_0xb_0xb_little ?x30)))\n (= __dfsan_top_level ?x71))))\n(check-sat)\n",
+          "offset": 10
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xc_0xc_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x75 (bvadd **value_0_0xc_0xc_little ?x30)))\n (= __dfsan_top_level ?x75))))\n(check-sat)\n",
+          "offset": 11
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xd_0xd_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x79 (bvadd **value_0_0xd_0xd_little ?x30)))\n (= __dfsan_top_level ?x79))))\n(check-sat)\n",
+          "offset": 12
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xe_0xe_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x83 (bvadd **value_0_0xe_0xe_little ?x30)))\n (= __dfsan_top_level ?x83))))\n(check-sat)\n",
+          "offset": 13
+        },
+        {
+          "expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun **value_0_0xf_0xf_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 8))\n(assert\n (let ((?x30 (bvshl **value_0_0x0_0x0_little (_ bv1 8))))\n (let ((?x87 (bvadd **value_0_0xf_0xf_little ?x30)))\n (= __dfsan_top_level ?x87))))\n(check-sat)\n",
+          "offset": 14
+        }
+      ],
+      "col": 3,
+      "constraints": [],
+      "id": 1539085525594406967,
+      "line": 37,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/datasinks.c",
+      "sink_type": "data",
+      "size": 15
+    }
+  ],
+  "string_metadata": {}
+}

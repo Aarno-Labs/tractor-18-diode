@@ -1,0 +1,21 @@
+{
+  "extra": [
+    {
+      "col": 9,
+      "expression": "node_8",
+      "id": 1621444329719463945,
+      "line": 13,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fgetc_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_6 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_8 () Bool (= node_6 (_ bv65 32)))"
+  ]
+}

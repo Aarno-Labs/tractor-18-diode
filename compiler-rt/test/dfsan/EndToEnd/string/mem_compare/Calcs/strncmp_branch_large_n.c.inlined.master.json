@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x25 (and (and true (= **value_0_0x0_0x0_little (_ bv72 8))) (= **value_0_0x1_0x1_little (_ bv101 8)))))\n (let (($x32 (and (and $x25 (= **value_0_0x2_0x2_little (_ bv108 8))) (= **value_0_0x3_0x3_little (_ bv108 8)))))\n (let (($x40 (and (and $x32 (= **value_0_0x4_0x4_little (_ bv111 8))) (= **value_0_0x5_0x5_little (_ bv0 8)))))\n (= (ite $x40 (_ bv0 32) (_ bv1 32)) (_ bv0 32))))))\n(check-sat)\n",
+      "id": 2003587129325649924,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/strncmp_branch_large_n.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

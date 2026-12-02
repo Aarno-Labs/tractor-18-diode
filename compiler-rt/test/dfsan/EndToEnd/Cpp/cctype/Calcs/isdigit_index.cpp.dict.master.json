@@ -1,0 +1,30 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv25 64)",
+      "alloc_size": 25,
+      "base_addr": 98190919039504,
+      "col": 12,
+      "constraints": [],
+      "id": 1660683304749236233,
+      "in_loop": false,
+      "index_expr": "node_33",
+      "is_write": true,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/isdigit_index.cpp",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_23 () (_ BitVec 32) ((_ sign_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_25 () (_ BitVec 32) (bvadd node_23 (_ bv4294967248 32)))",
+    "(define-fun node_27 () Bool (bvult node_25 (_ bv10 32)))",
+    "(define-fun node_30 () (_ BitVec 1) (ite node_27 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_31 () (_ BitVec 64) ((_ zero_extend 63) node_30))",
+    "(define-fun node_32 () (_ BitVec 64) (bvmul node_31 (_ bv1 64)))",
+    "(define-fun node_33 () (_ BitVec 64) (bvadd (_ bv98190919039504 64) node_32))"
+  ]
+}

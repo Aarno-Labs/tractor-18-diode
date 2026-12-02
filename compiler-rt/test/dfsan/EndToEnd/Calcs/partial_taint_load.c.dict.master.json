@@ -1,0 +1,81 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "node_24",
+      "id": 1912993545749266442,
+      "sink_type": "malloc",
+      "size": 9,
+      "stacktrace": [
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2948:__dfsw_malloc+401343",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@50:sized_malloc.dfsan+466044",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@70:main+466649",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "partial_taint_load.c.exe;<invalid>@0:_start+148692"
+      ]
+    },
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "node_32",
+      "id": 1912993545749266442,
+      "sink_type": "malloc",
+      "size": 1,
+      "stacktrace": [
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2948:__dfsw_malloc+401343",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@50:sized_malloc.dfsan+466044",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@81:main+466980",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "partial_taint_load.c.exe;<invalid>@0:_start+148692"
+      ]
+    },
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "node_44",
+      "id": 1912993545749266442,
+      "sink_type": "malloc",
+      "size": 1,
+      "stacktrace": [
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2948:__dfsw_malloc+401343",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@50:sized_malloc.dfsan+466044",
+        "partial_taint_load.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/partial_taint_load.c@93:main+467388",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "partial_taint_load.c.exe;<invalid>@0:_start+148692"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_17 () (_ BitVec 16) (concat (_ bv0 8) **value_0_0x0_0x0_little))",
+    "(define-fun node_18 () (_ BitVec 24) (concat (_ bv0 8) node_17))",
+    "(define-fun node_19 () (_ BitVec 32) (concat (_ bv0 8) node_18))",
+    "(define-fun node_21 () (_ BitVec 32) (bvand node_19 (_ bv255 32)))",
+    "(define-fun node_23 () (_ BitVec 32) (bvadd node_21 (_ bv1 32)))",
+    "(define-fun node_24 () (_ BitVec 64) ((_ zero_extend 32) node_23))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(define-fun node_25 () (_ BitVec 16) (concat (_ bv0 8) (_ bv0 8)))",
+    "(define-fun node_26 () (_ BitVec 24) (concat (_ bv0 8) node_25))",
+    "(define-fun node_28 () (_ BitVec 32) (concat **value_0_0x1_0x1_little node_26))",
+    "(define-fun node_30 () (_ BitVec 32) (bvlshr node_28 (_ bv24 32)))",
+    "(define-fun node_31 () (_ BitVec 32) (bvadd node_30 (_ bv1 32)))",
+    "(define-fun node_32 () (_ BitVec 64) ((_ zero_extend 32) node_31))",
+    "(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(define-fun node_34 () (_ BitVec 16) (concat **value_0_0x2_0x2_little (_ bv0 8)))",
+    "(define-fun node_35 () (_ BitVec 24) (concat (_ bv0 8) node_34))",
+    "(define-fun node_37 () (_ BitVec 32) (concat **value_0_0x3_0x3_little node_35))",
+    "(define-fun node_39 () (_ BitVec 32) (bvlshr node_37 (_ bv8 32)))",
+    "(define-fun node_40 () (_ BitVec 32) (bvand node_39 (_ bv255 32)))",
+    "(define-fun node_41 () (_ BitVec 32) (bvlshr node_37 (_ bv24 32)))",
+    "(define-fun node_42 () (_ BitVec 32) (bvadd node_40 node_41))",
+    "(define-fun node_43 () (_ BitVec 32) (bvadd node_42 (_ bv1 32)))",
+    "(define-fun node_44 () (_ BitVec 64) ((_ zero_extend 32) node_43))"
+  ]
+}

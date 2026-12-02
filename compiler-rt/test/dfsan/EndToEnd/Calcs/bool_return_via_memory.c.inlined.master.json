@@ -1,0 +1,25 @@
+{
+  "extra": [
+    {
+      "col": 17,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x18 ((_ sign_extend 24) **value_0_0x0_0x0_little)))\n (= ?x18 (_ bv97 32))))\n(check-sat)\n",
+      "id": 1625930053156077586,
+      "line": 10,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/bool_return_via_memory.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 7,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(assert\n (let ((?x28 ((_ zero_extend 7) (ite (= ((_ sign_extend 24) **value_0_0x1_0x1_little) (_ bv98 32)) (_ bv1 1) (_ bv0 1)))))\n (let ((?x29 ((_ extract 0 0) ?x28)))\n (let ((?x30 ((_ zero_extend 63) ?x29)))\n (let ((?x31 (bvadd (_ bv0 64) ?x30)))\n (and (distinct ?x31 (_ bv0 64)) true))))))\n(check-sat)\n",
+      "id": 1625930053156077597,
+      "line": 21,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/bool_return_via_memory.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

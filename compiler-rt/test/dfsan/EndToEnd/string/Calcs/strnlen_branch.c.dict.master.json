@@ -1,0 +1,112 @@
+{
+  "index_of_metadata": {
+    "**index_dfsan_top_level_string_from_2257720204911968258_with_char_0_expr_18_1218191867_17241709254077376921_4": {
+      "concrete_value": 103825891630092,
+      "needle": "",
+      "start_expr": "(_ bv103825891630080 64)",
+      "string_name": "dfsan_top_level_string_from_2257720204911968258_with_char_0_expr_18"
+    }
+  },
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 103825891629968,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "node_33",
+          "id": 2257720204911968264,
+          "line": 17,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/strnlen_branch.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2257720204911968270,
+      "index_addr": 103825891629968,
+      "index_expr": "(_ bv103825891629968 64)",
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/strnlen_branch.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_36",
+      "transfer_size": 12
+    }
+  ],
+  "string_metadata": {
+    "dfsan_top_level_string_from_2257720204911968258_with_char_0_expr_18": {
+      "address": 103825891630080,
+      "chars": [
+        {
+          "expr": "**value_0_0x0_0x0_little",
+          "offset": 0
+        },
+        {
+          "expr": "**value_0_0x1_0x1_little",
+          "offset": 1
+        },
+        {
+          "expr": "**value_0_0x2_0x2_little",
+          "offset": 2
+        },
+        {
+          "expr": "**value_0_0x3_0x3_little",
+          "offset": 3
+        },
+        {
+          "expr": "**value_0_0x4_0x4_little",
+          "offset": 4
+        },
+        {
+          "expr": "**value_0_0x5_0x5_little",
+          "offset": 5
+        },
+        {
+          "expr": "**value_0_0x6_0x6_little",
+          "offset": 6
+        },
+        {
+          "expr": "**value_0_0x7_0x7_little",
+          "offset": 7
+        },
+        {
+          "expr": "**value_0_0x8_0x8_little",
+          "offset": 8
+        },
+        {
+          "expr": "**value_0_0x9_0x9_little",
+          "offset": 9
+        },
+        {
+          "expr": "**value_0_0xa_0xa_little",
+          "offset": 10
+        },
+        {
+          "expr": "**value_0_0xb_0xb_little",
+          "offset": 11
+        }
+      ],
+      "length": 12
+    }
+  },
+  "z3_dictionary": [
+    "(declare-fun **index_dfsan_top_level_string_from_2257720204911968258_with_char_0_expr_18_1218191867_17241709254077376921_4 () (_ BitVec 64))",
+    "(define-fun node_30 () (_ BitVec 32) ((_ extract 31 0) **index_dfsan_top_level_string_from_2257720204911968258_with_char_0_expr_18_1218191867_17241709254077376921_4))",
+    "(define-fun node_35 () (_ BitVec 64) ((_ sign_extend 32) node_30))",
+    "(define-fun node_36 () (_ BitVec 64) (bvmul node_35 (_ bv1 64)))",
+    "(define-fun node_33 () Bool (bvslt node_30 (_ bv3 32)))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x8_0x8_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0x9_0x9_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xa_0xa_little () (_ BitVec 8))",
+    "(declare-fun **value_0_0xb_0xb_little () (_ BitVec 8))"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv400 64)",
+      "alloc_size": 400,
+      "base_addr": 99394442461456,
+      "col": 36,
+      "constraints": [],
+      "id": 1755969447991967781,
+      "in_loop": false,
+      "index_expr": "node_23",
+      "is_write": false,
+      "line": 47,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/recursive_try_catch.cpp",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(define-fun node_17 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv400 64)))",
+    "(define-fun node_18 () (_ BitVec 64) (bvadd (_ bv99394442461456 64) node_17))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_20 () (_ BitVec 64) ((_ sign_extend 56) **value_0_0x0_0x0_little))",
+    "(define-fun node_22 () (_ BitVec 64) (bvmul node_20 (_ bv4 64)))",
+    "(define-fun node_23 () (_ BitVec 64) (bvadd node_18 node_22))"
+  ]
+}

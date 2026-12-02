@@ -1,0 +1,61 @@
+{
+  "extra": [
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (= **value_0_0x0_0x0_little (_ bv92 8)))\n(check-sat)\n",
+      "id": 1578622797645611015,
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/encode_escape_inloop.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(assert\n (= **value_0_0x1_0x1_little (_ bv92 8)))\n(check-sat)\n",
+      "id": 1578622797645611015,
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/encode_escape_inloop.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(assert\n (= **value_0_0x2_0x2_little (_ bv92 8)))\n(check-sat)\n",
+      "id": 1578622797645611015,
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/encode_escape_inloop.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(assert\n (= **value_0_0x3_0x3_little (_ bv92 8)))\n(check-sat)\n",
+      "id": 1578622797645611015,
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/encode_escape_inloop.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(assert\n (= **value_0_0x4_0x4_little (_ bv92 8)))\n(check-sat)\n",
+      "id": 1578622797645611015,
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/encode_escape_inloop.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 13,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x35 (bvadd (bvadd (_ bv0 32) (ite (= **value_0_0x0_0x0_little (_ bv92 8)) (_ bv2 32) (_ bv1 32))) (ite (= **value_0_0x1_0x1_little (_ bv92 8)) (_ bv2 32) (_ bv1 32)))))\n (let ((?x44 (bvadd (bvadd ?x35 (ite (= **value_0_0x2_0x2_little (_ bv92 8)) (_ bv2 32) (_ bv1 32))) (ite (= **value_0_0x3_0x3_little (_ bv92 8)) (_ bv2 32) (_ bv1 32)))))\n (bvsge (bvadd ?x44 (ite (= **value_0_0x4_0x4_little (_ bv92 8)) (_ bv2 32) (_ bv1 32))) (_ bv6 32)))))\n(check-sat)\n",
+      "id": 1578622797645611023,
+      "line": 29,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/encode_escape_inloop.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

@@ -1,0 +1,25 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "node_35",
+      "id": 1563997310331912201,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/isdigit_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_25 () (_ BitVec 32) ((_ sign_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_27 () (_ BitVec 32) (bvadd node_25 (_ bv4294967248 32)))",
+    "(define-fun node_29 () Bool (bvult node_27 (_ bv10 32)))",
+    "(define-fun node_32 () (_ BitVec 1) (ite node_29 (_ bv1 1) (_ bv0 1)))",
+    "(define-fun node_33 () (_ BitVec 32) ((_ zero_extend 31) node_32))",
+    "(define-fun node_35 () Bool (bvslt node_33 (_ bv1 32)))"
+  ]
+}

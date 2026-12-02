@@ -1,0 +1,40 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv12 64)",
+      "alloc_size": 12,
+      "base_addr": 140733633740176,
+      "col": 10,
+      "constraints": [
+        {
+          "col": 9,
+          "expression": "node_22",
+          "id": 1304430424658804743,
+          "line": 17,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/dynamic_alloca.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1304430424658804746,
+      "in_loop": false,
+      "index_expr": "node_28",
+      "is_write": false,
+      "line": 21,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/dynamic_alloca.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_17 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_21 () (_ BitVec 32) (bvadd node_17 (_ bv2 32)))",
+    "(define-fun node_25 () (_ BitVec 64) ((_ sign_extend 32) node_21))",
+    "(define-fun node_27 () (_ BitVec 64) (bvmul node_25 (_ bv4 64)))",
+    "(define-fun node_28 () (_ BitVec 64) (bvadd (_ bv140733633740176 64) node_27))",
+    "(define-fun node_19 () (_ BitVec 32) (bvadd node_17 (_ bv3 32)))",
+    "(define-fun node_22 () Bool (bvslt node_21 node_19))"
+  ]
+}

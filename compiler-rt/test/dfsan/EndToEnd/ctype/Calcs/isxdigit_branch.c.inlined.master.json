@@ -1,0 +1,31 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100 64)))\n(check-sat)\n",
+      "alloc_size": 100,
+      "base_addr": 99433021311888,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x43 (and (bvuge **value_0_0x0_0x0_little (_ bv97 8)) (bvule **value_0_0x0_0x0_little (_ bv102 8)))))\n (let (($x37 (and (bvuge **value_0_0x0_0x0_little (_ bv65 8)) (bvule **value_0_0x0_0x0_little (_ bv70 8)))))\n (let (($x31 (and (bvuge **value_0_0x0_0x0_little (_ bv48 8)) (bvule **value_0_0x0_0x0_little (_ bv57 8)))))\n (let ((?x48 ((_ zero_extend 16) (ite (or (or (or false $x31) $x37) $x43) (_ bv4096 16) (_ bv0 16)))))\n (bvslt ?x48 (_ bv1 32)))))))\n(check-sat)\n",
+          "id": 1656623111639924748,
+          "line": 19,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isxdigit_branch.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1656623111639924754,
+      "index_addr": 99433021311888,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv99433021311888 64)))\n(check-sat)\n",
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isxdigit_branch.c",
+      "sink_type": "memtransfer",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let (($x43 (and (bvuge **value_0_0x0_0x0_little (_ bv97 8)) (bvule **value_0_0x0_0x0_little (_ bv102 8)))))\n (let (($x37 (and (bvuge **value_0_0x0_0x0_little (_ bv65 8)) (bvule **value_0_0x0_0x0_little (_ bv70 8)))))\n (let (($x31 (and (bvuge **value_0_0x0_0x0_little (_ bv48 8)) (bvule **value_0_0x0_0x0_little (_ bv57 8)))))\n (let ((?x48 ((_ zero_extend 16) (ite (or (or (or false $x31) $x37) $x43) (_ bv4096 16) (_ bv0 16)))))\n (let ((?x55 (bvmul ((_ sign_extend 32) (bvadd ?x48 (_ bv2 32))) (_ bv1 64))))\n (= __dfsan_top_level ?x55)))))))\n(check-sat)\n",
+      "transfer_size": 2
+    }
+  ],
+  "string_metadata": {}
+}

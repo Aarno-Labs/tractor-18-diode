@@ -1,0 +1,123 @@
+{
+  "extra": [
+    {
+      "col": 17,
+      "expression": "node_28",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_36",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_40",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_45",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_49",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_52",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_57",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_61",
+      "id": 1203117992938831890,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 13,
+      "expression": "node_17",
+      "id": 1203117992938831895,
+      "line": 26,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/value_accumulation/accum_exit_sgt.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_28 () Bool (bvugt **value_0_0x0_0x0_little (_ bv128 8)))",
+    "(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))",
+    "(define-fun node_36 () Bool (bvugt **value_0_0x1_0x1_little (_ bv128 8)))",
+    "(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))",
+    "(define-fun node_40 () Bool (bvugt **value_0_0x2_0x2_little (_ bv128 8)))",
+    "(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))",
+    "(define-fun node_45 () Bool (bvugt **value_0_0x3_0x3_little (_ bv128 8)))",
+    "(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))",
+    "(define-fun node_49 () Bool (bvugt **value_0_0x4_0x4_little (_ bv128 8)))",
+    "(declare-fun **value_0_0x5_0x5_little () (_ BitVec 8))",
+    "(define-fun node_52 () Bool (bvugt **value_0_0x5_0x5_little (_ bv128 8)))",
+    "(declare-fun **value_0_0x6_0x6_little () (_ BitVec 8))",
+    "(define-fun node_57 () Bool (bvugt **value_0_0x6_0x6_little (_ bv128 8)))",
+    "(declare-fun **value_0_0x7_0x7_little () (_ BitVec 8))",
+    "(define-fun node_61 () Bool (bvugt **value_0_0x7_0x7_little (_ bv128 8)))",
+    "(define-fun node_31 () (_ BitVec 32) (ite node_28 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_32 () (_ BitVec 32) (bvadd (_ bv4294967286 32) node_31))",
+    "(define-fun node_37 () (_ BitVec 32) (ite node_36 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_38 () (_ BitVec 32) (bvadd node_32 node_37))",
+    "(define-fun node_41 () (_ BitVec 32) (ite node_40 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_42 () (_ BitVec 32) (bvadd node_38 node_41))",
+    "(define-fun node_46 () (_ BitVec 32) (ite node_45 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_47 () (_ BitVec 32) (bvadd node_42 node_46))",
+    "(define-fun node_50 () (_ BitVec 32) (ite node_49 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_51 () (_ BitVec 32) (bvadd node_47 node_50))",
+    "(define-fun node_53 () (_ BitVec 32) (ite node_52 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_54 () (_ BitVec 32) (bvadd node_51 node_53))",
+    "(define-fun node_58 () (_ BitVec 32) (ite node_57 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_59 () (_ BitVec 32) (bvadd node_54 node_58))",
+    "(define-fun node_62 () (_ BitVec 32) (ite node_61 (_ bv4 32) (_ bv1 32)))",
+    "(define-fun node_63 () (_ BitVec 32) (bvadd node_59 node_62))",
+    "(define-fun node_17 () Bool (bvsgt node_63 (_ bv5 32)))"
+  ]
+}

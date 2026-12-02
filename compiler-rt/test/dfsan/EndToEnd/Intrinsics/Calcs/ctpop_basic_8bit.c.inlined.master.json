@@ -1,0 +1,20 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100 64)))\n(check-sat)\n",
+      "alloc_size": 100,
+      "base_addr": 104217129633872,
+      "col": 18,
+      "constraints": [],
+      "id": 1466345391996796949,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x37 (bvadd (bvadd (_ bv0 8) ((_ zero_extend 7) ((_ extract 0 0) **value_0_0x2_0x2_little))) ((_ zero_extend 7) ((_ extract 1 1) **value_0_0x2_0x2_little)))))\n (let ((?x43 (bvadd (bvadd ?x37 ((_ zero_extend 7) ((_ extract 2 2) **value_0_0x2_0x2_little))) ((_ zero_extend 7) ((_ extract 3 3) **value_0_0x2_0x2_little)))))\n (let ((?x49 (bvadd (bvadd ?x43 ((_ zero_extend 7) ((_ extract 4 4) **value_0_0x2_0x2_little))) ((_ zero_extend 7) ((_ extract 5 5) **value_0_0x2_0x2_little)))))\n (let ((?x55 (bvadd (bvadd ?x49 ((_ zero_extend 7) ((_ extract 6 6) **value_0_0x2_0x2_little))) ((_ zero_extend 7) ((_ extract 7 7) **value_0_0x2_0x2_little)))))\n (let ((?x60 (bvadd (bvadd (_ bv104217129633872 64) (bvmul (_ bv0 64) (_ bv100 64))) (bvmul ((_ zero_extend 56) ?x55) (_ bv1 64)))))\n (= __dfsan_top_level ?x60)))))))\n(check-sat)\n",
+      "is_write": false,
+      "line": 31,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Intrinsics/ctpop_basic_8bit.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

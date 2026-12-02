@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x30 (or (or false (= **value_0_0x0_0x0_little (_ bv32 8))) (= **value_0_0x0_0x0_little (_ bv9 8)))))\n (let ((?x33 (ite $x30 (_ bv1 32) (_ bv0 32))))\n (bvslt ?x33 (_ bv1 32)))))\n(check-sat)\n",
+      "id": 1764571911808876551,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/isblank_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

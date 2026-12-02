@@ -1,0 +1,43 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv10 64)",
+      "alloc_size": 10,
+      "base_addr": 93893526329672,
+      "col": 8,
+      "constraints": [],
+      "id": 1644311936583598082,
+      "in_loop": false,
+      "index_expr": "node_20",
+      "is_write": true,
+      "line": 10,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/setjmp/pointer_write_after_jmp.c",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv10 64)",
+      "alloc_size": 10,
+      "base_addr": 93893526329672,
+      "col": 39,
+      "constraints": [],
+      "id": 1644311936583598085,
+      "in_loop": false,
+      "index_expr": "node_23",
+      "is_write": false,
+      "line": 14,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/setjmp/pointer_write_after_jmp.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_18 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x0_0x0_little))",
+    "(define-fun node_19 () (_ BitVec 64) (bvmul node_18 (_ bv1 64)))",
+    "(define-fun node_20 () (_ BitVec 64) (bvadd (_ bv93893526329672 64) node_19))",
+    "(define-fun node_21 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv10 64)))",
+    "(define-fun node_22 () (_ BitVec 64) (bvadd (_ bv93893526329672 64) node_21))",
+    "(define-fun node_23 () (_ BitVec 64) (bvadd node_22 node_19))"
+  ]
+}

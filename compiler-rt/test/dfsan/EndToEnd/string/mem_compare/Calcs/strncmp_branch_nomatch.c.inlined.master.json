@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 11,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x4_0x4_little () (_ BitVec 8))\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun **value_0_0x2_0x2_little () (_ BitVec 8))\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x25 (and (and true (= **value_0_0x0_0x0_little (_ bv87 8))) (= **value_0_0x1_0x1_little (_ bv111 8)))))\n (let (($x33 (and (and $x25 (= **value_0_0x2_0x2_little (_ bv114 8))) (= **value_0_0x3_0x3_little (_ bv108 8)))))\n (= (ite (and $x33 (= **value_0_0x4_0x4_little (_ bv100 8))) (_ bv0 32) (_ bv1 32)) (_ bv0 32)))))\n(check-sat)\n",
+      "id": 2005703991199006724,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/mem_compare/strncmp_branch_nomatch.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

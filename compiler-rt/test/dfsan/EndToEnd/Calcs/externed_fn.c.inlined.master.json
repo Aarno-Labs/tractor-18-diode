@@ -1,0 +1,39 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv40 64)))\n(check-sat)\n",
+      "alloc_size": 40,
+      "base_addr": 93825002551344,
+      "col": 33,
+      "constraints": [
+        {
+          "col": 7,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (= **value_0_0x0_0x0_little (_ bv0 8)))\n(check-sat)\n",
+          "id": 2252371870848385032,
+          "line": 14,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/externed_fn.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 9,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x21 ((_ sign_extend 24) **value_0_0x0_0x0_little)))\n (bvslt ?x21 (_ bv10 32))))\n(check-sat)\n",
+          "id": 1170572652767608834,
+          "line": 4,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/externed_fn_extra.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1170572652767608837,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x28 (bvadd (_ bv93825002551344 64) (bvmul ((_ sign_extend 32) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv4 64)))))\n (= __dfsan_top_level ?x28)))\n(check-sat)\n",
+      "is_write": false,
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/externed_fn_extra.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

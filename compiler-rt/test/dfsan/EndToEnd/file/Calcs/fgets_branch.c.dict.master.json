@@ -1,0 +1,33 @@
+{
+  "extra": [
+    {
+      "col": 8,
+      "expression": "node_11",
+      "id": 2012309722840956938,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fgets_branch.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 14,
+      "expression": "node_14",
+      "id": 2012309722840956942,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/fgets_branch.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_9 () Bool (bvult (_ bv0 64) file_size_0x714000000000))",
+    "(define-fun node_10 () (_ BitVec 64) (ite node_9 (_ bv1 64) (_ bv0 64)))",
+    "(define-fun node_11 () Bool (= node_10 (_ bv0 64)))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_14 () Bool (= **value_0_0x0_0x0_little (_ bv65 8)))"
+  ]
+}

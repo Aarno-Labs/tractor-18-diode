@@ -1,0 +1,64 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140730706441104,
+      "col": 33,
+      "constraints": [],
+      "id": 1921422331826143251,
+      "in_loop": false,
+      "index_expr": "node_39",
+      "is_write": false,
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_used_outside.c",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140730706441104,
+      "col": 35,
+      "constraints": [],
+      "id": 1921422331826143268,
+      "in_loop": true,
+      "index_expr": "node_39",
+      "is_write": false,
+      "line": 35,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_used_outside.c",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140730706441104,
+      "col": 35,
+      "constraints": [],
+      "id": 1921422331826143268,
+      "in_loop": true,
+      "index_expr": "node_47",
+      "is_write": false,
+      "line": 35,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_used_outside.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_21 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))",
+    "(define-fun node_29 () (_ BitVec 32) (bvadd node_21 (_ bv1 32)))",
+    "(define-fun node_30 () (_ BitVec 32) (bvadd (_ bv0 32) node_29))",
+    "(define-fun node_31 () (_ BitVec 32) (bvadd node_29 (_ bv1 32)))",
+    "(define-fun node_32 () (_ BitVec 32) (bvadd node_30 node_31))",
+    "(define-fun node_34 () (_ BitVec 32) (bvsdiv node_32 (_ bv20 32)))",
+    "(define-fun node_36 () (_ BitVec 64) ((_ sign_extend 32) node_34))",
+    "(define-fun node_38 () (_ BitVec 64) (bvmul node_36 (_ bv4 64)))",
+    "(define-fun node_39 () (_ BitVec 64) (bvadd (_ bv140730706441104 64) node_38))",
+    "(define-fun node_44 () (_ BitVec 32) (bvsdiv node_34 (_ bv20 32)))",
+    "(define-fun node_45 () (_ BitVec 64) ((_ sign_extend 32) node_44))",
+    "(define-fun node_46 () (_ BitVec 64) (bvmul node_45 (_ bv4 64)))",
+    "(define-fun node_47 () (_ BitVec 64) (bvadd (_ bv140730706441104 64) node_46))"
+  ]
+}

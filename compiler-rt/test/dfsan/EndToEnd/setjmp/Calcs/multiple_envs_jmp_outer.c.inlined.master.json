@@ -1,0 +1,21 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv64 64)))\n(check-sat)\n",
+      "alloc_size": 64,
+      "base_addr": 93825002552976,
+      "col": 5,
+      "constraints": [],
+      "id": 1614247726541701131,
+      "index_addr": 93825002552996,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x31 (bvadd (_ bv93825002552976 64) (bvmul ((_ zero_extend 56) **value_0_0x1_0x1_little) (_ bv1 64)))))\n (= __dfsan_top_level ?x31)))\n(check-sat)\n",
+      "line": 31,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/setjmp/multiple_envs_jmp_outer.c",
+      "sink_type": "memtransfer",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x3_0x3_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x34 (bvmul ((_ zero_extend 56) **value_0_0x3_0x3_little) (_ bv1 64))))\n (= __dfsan_top_level ?x34)))\n(check-sat)\n",
+      "transfer_size": 7
+    }
+  ],
+  "string_metadata": {}
+}

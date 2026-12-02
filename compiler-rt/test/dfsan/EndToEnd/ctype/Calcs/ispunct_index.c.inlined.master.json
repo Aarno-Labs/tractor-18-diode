@@ -1,0 +1,20 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv25 64)))\n(check-sat)\n",
+      "alloc_size": 25,
+      "base_addr": 95970021661328,
+      "col": 12,
+      "constraints": [],
+      "id": 2075872032091799564,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let (($x47 (and (bvuge **value_0_0x0_0x0_little (_ bv123 8)) (bvule **value_0_0x0_0x0_little (_ bv126 8)))))\n (let (($x41 (and (bvuge **value_0_0x0_0x0_little (_ bv91 8)) (bvule **value_0_0x0_0x0_little (_ bv96 8)))))\n (let (($x35 (and (bvuge **value_0_0x0_0x0_little (_ bv58 8)) (bvule **value_0_0x0_0x0_little (_ bv64 8)))))\n (let (($x29 (and (bvuge **value_0_0x0_0x0_little (_ bv33 8)) (bvule **value_0_0x0_0x0_little (_ bv47 8)))))\n (let ((?x52 ((_ zero_extend 48) (ite (or (or (or (or false $x29) $x35) $x41) $x47) (_ bv4 16) (_ bv0 16)))))\n (let ((?x54 (bvadd (_ bv95970021661328 64) (bvmul ?x52 (_ bv1 64)))))\n (= __dfsan_top_level ?x54))))))))\n(check-sat)\n",
+      "is_write": true,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/ispunct_index.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

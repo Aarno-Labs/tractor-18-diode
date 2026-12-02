@@ -1,0 +1,22 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123282741264384,
+      "constraints": [],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))\n(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x24 (bvor (bvshl ((_ zero_extend 56) **value_0_0x11_0x11_little) (_ bv16 64)) (bvshl ((_ zero_extend 56) **value_0_0x10_0x10_little) (_ bv24 64)))))\n (let ((?x32 (bvor (bvor ?x24 (bvshl ((_ zero_extend 56) **value_0_0x12_0x12_little) (_ bv8 64))) ((_ zero_extend 56) **value_0_0x13_0x13_little))))\n (= __dfsan_top_level ?x32))))\n(check-sat)\n",
+      "id": 1363766792643674153,
+      "sink_type": "malloc",
+      "size": 32,
+      "stacktrace": [
+        "interrupting_call.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398559",
+        "interrupting_call.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/interrupting_call.c@47:func.dfsan+461820",
+        "interrupting_call.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/interrupting_call.c@64:main+462422",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "interrupting_call.c.exe;<invalid>@0:_start+147348"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

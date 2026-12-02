@@ -1,0 +1,28 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [],
+      "expression": "node_19",
+      "id": 1751951141551210507,
+      "sink_type": "malloc",
+      "size": 10,
+      "stacktrace": [
+        "load_clear_store.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398463",
+        "load_clear_store.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/load_clear_store.c@33:fn.dfsan+460875",
+        "load_clear_store.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/load_clear_store.c@46:main+461451",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "load_clear_store.c.exe;<invalid>@0:_start+147252"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_16 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))",
+    "(define-fun node_18 () (_ BitVec 32) (bvadd node_16 (_ bv10 32)))",
+    "(define-fun node_19 () (_ BitVec 64) ((_ sign_extend 32) node_18))"
+  ]
+}

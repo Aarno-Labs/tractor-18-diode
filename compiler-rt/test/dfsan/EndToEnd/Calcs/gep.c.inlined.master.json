@@ -1,0 +1,30 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x21 ((_ zero_extend 32) (bvshl (bvadd ((_ zero_extend 24) **value_0_0x10_0x10_little) (_ bv3 32)) (_ bv2 32)))))\n (= __dfsan_top_level ?x21)))\n(check-sat)\n",
+      "alloc_size": 12,
+      "base_addr": 123214021787648,
+      "col": 10,
+      "constraints": [
+        {
+          "col": 9,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(assert\n (let ((?x18 (bvadd ((_ zero_extend 24) **value_0_0x10_0x10_little) (_ bv3 32))))\n (let ((?x22 (bvadd ((_ zero_extend 24) **value_0_0x10_0x10_little) (_ bv2 32))))\n (bvslt ?x22 ?x18))))\n(check-sat)\n",
+          "id": 1212174831814967303,
+          "line": 17,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/gep.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1212174831814967306,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x28 (bvmul ((_ sign_extend 32) (bvadd ((_ zero_extend 24) **value_0_0x10_0x10_little) (_ bv2 32))) (_ bv4 64))))\n (let ((?x29 (bvadd (_ bv123214021787648 64) ?x28)))\n (= __dfsan_top_level ?x29))))\n(check-sat)\n",
+      "is_write": false,
+      "line": 21,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/gep.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

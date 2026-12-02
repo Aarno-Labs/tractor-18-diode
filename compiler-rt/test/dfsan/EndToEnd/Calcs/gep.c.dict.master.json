@@ -1,0 +1,42 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "node_21",
+      "alloc_size": 12,
+      "base_addr": 123214021787648,
+      "col": 10,
+      "constraints": [
+        {
+          "col": 9,
+          "expression": "node_23",
+          "id": 1212174831814967303,
+          "line": 17,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/gep.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1212174831814967306,
+      "in_loop": false,
+      "index_expr": "node_29",
+      "is_write": false,
+      "line": 21,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/gep.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_16 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))",
+    "(define-fun node_22 () (_ BitVec 32) (bvadd node_16 (_ bv2 32)))",
+    "(define-fun node_26 () (_ BitVec 64) ((_ sign_extend 32) node_22))",
+    "(define-fun node_28 () (_ BitVec 64) (bvmul node_26 (_ bv4 64)))",
+    "(define-fun node_29 () (_ BitVec 64) (bvadd (_ bv123214021787648 64) node_28))",
+    "(define-fun node_18 () (_ BitVec 32) (bvadd node_16 (_ bv3 32)))",
+    "(define-fun node_20 () (_ BitVec 32) (bvshl node_18 (_ bv2 32)))",
+    "(define-fun node_21 () (_ BitVec 64) ((_ zero_extend 32) node_20))",
+    "(define-fun node_23 () Bool (bvslt node_22 node_18))"
+  ]
+}

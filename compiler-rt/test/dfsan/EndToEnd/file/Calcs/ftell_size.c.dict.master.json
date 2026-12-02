@@ -1,0 +1,117 @@
+{
+  "extra": [
+    {
+      "col": 24,
+      "expression": "node_16",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_18",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_20",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_21",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_23",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_25",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_27",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 24,
+      "expression": "node_28",
+      "id": 2120733835766267923,
+      "line": 6,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123214021787648,
+      "constraints": [
+        {
+          "col": 17,
+          "expression": "node_7",
+          "id": 2120733835766267916,
+          "line": 17,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "expression": "file_size_0x714000000000",
+      "id": 2120733835766267917,
+      "sink_type": "malloc",
+      "size": 8,
+      "stacktrace": [
+        "ftell_size.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398015",
+        "ftell_size.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/ftell_size.c@18:main+459943",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "ftell_size.c.exe;<invalid>@0:_start+146804"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_7 () Bool (bvsgt file_size_0x714000000000 (_ bv4 64)))",
+    "(define-fun node_16 () Bool (= (_ bv1 64) file_size_0x714000000000))",
+    "(define-fun node_18 () Bool (= (_ bv2 64) file_size_0x714000000000))",
+    "(define-fun node_20 () Bool (= (_ bv3 64) file_size_0x714000000000))",
+    "(define-fun node_21 () Bool (= (_ bv4 64) file_size_0x714000000000))",
+    "(define-fun node_23 () Bool (= (_ bv5 64) file_size_0x714000000000))",
+    "(define-fun node_25 () Bool (= (_ bv6 64) file_size_0x714000000000))",
+    "(define-fun node_27 () Bool (= (_ bv7 64) file_size_0x714000000000))",
+    "(define-fun node_28 () Bool (= (_ bv8 64) file_size_0x714000000000))"
+  ]
+}

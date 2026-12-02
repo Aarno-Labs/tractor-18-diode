@@ -1,0 +1,416 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 105287631325776,
+      "col": 36,
+      "constraints": [
+        {
+          "col": 24,
+          "expression": "node_20",
+          "id": 1481050533237096451,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_21",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_23",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_25",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_27",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_29",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_31",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_33",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_34",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_36",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_38",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_40",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_42",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_44",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_46",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_48",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_51",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_53",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_55",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_57",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_59",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_61",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_63",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_65",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_67",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_69",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_71",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_73",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_75",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_77",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_79",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_81",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_83",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_85",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_87",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_89",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_91",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 24,
+          "expression": "node_92",
+          "id": 1481050533237096479,
+          "line": 11,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1481050533237096490,
+      "in_loop": false,
+      "index_expr": "node_98",
+      "is_write": true,
+      "line": 22,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/std_string/append.cpp",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(define-fun node_93 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv100 64)))",
+    "(define-fun node_94 () (_ BitVec 64) (bvadd (_ bv105287631325776 64) node_93))",
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_96 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x0_0x0_little))",
+    "(define-fun node_97 () (_ BitVec 64) (bvmul node_96 (_ bv1 64)))",
+    "(define-fun node_98 () (_ BitVec 64) (bvadd node_94 node_97))",
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_13 () Bool (bvugt file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_12 () (_ BitVec 64) (bvsub file_size_0x714000000000 (_ bv0 64)))",
+    "(define-fun node_14 () (_ BitVec 64) (ite node_13 node_12 (_ bv0 64)))",
+    "(define-fun node_15 () (_ BitVec 64) (bvudiv node_14 (_ bv1 64)))",
+    "(define-fun node_16 () Bool (bvult node_15 (_ bv37 64)))",
+    "(define-fun node_17 () (_ BitVec 64) (ite node_16 node_15 (_ bv37 64)))",
+    "(define-fun node_20 () Bool (= node_17 (_ bv0 64)))",
+    "(define-fun node_21 () Bool (= (_ bv1 64) node_17))",
+    "(define-fun node_23 () Bool (= (_ bv2 64) node_17))",
+    "(define-fun node_25 () Bool (= (_ bv3 64) node_17))",
+    "(define-fun node_27 () Bool (= (_ bv4 64) node_17))",
+    "(define-fun node_29 () Bool (= (_ bv5 64) node_17))",
+    "(define-fun node_31 () Bool (= (_ bv6 64) node_17))",
+    "(define-fun node_33 () Bool (= (_ bv7 64) node_17))",
+    "(define-fun node_34 () Bool (= (_ bv8 64) node_17))",
+    "(define-fun node_36 () Bool (= (_ bv9 64) node_17))",
+    "(define-fun node_38 () Bool (= (_ bv10 64) node_17))",
+    "(define-fun node_40 () Bool (= (_ bv11 64) node_17))",
+    "(define-fun node_42 () Bool (= (_ bv12 64) node_17))",
+    "(define-fun node_44 () Bool (= (_ bv13 64) node_17))",
+    "(define-fun node_46 () Bool (= (_ bv14 64) node_17))",
+    "(define-fun node_48 () Bool (= (_ bv15 64) node_17))",
+    "(define-fun node_51 () Bool (= (_ bv16 64) node_17))",
+    "(define-fun node_53 () Bool (= (_ bv17 64) node_17))",
+    "(define-fun node_55 () Bool (= (_ bv18 64) node_17))",
+    "(define-fun node_57 () Bool (= (_ bv19 64) node_17))",
+    "(define-fun node_59 () Bool (= (_ bv20 64) node_17))",
+    "(define-fun node_61 () Bool (= (_ bv21 64) node_17))",
+    "(define-fun node_63 () Bool (= (_ bv22 64) node_17))",
+    "(define-fun node_65 () Bool (= (_ bv23 64) node_17))",
+    "(define-fun node_67 () Bool (= (_ bv24 64) node_17))",
+    "(define-fun node_69 () Bool (= (_ bv25 64) node_17))",
+    "(define-fun node_71 () Bool (= (_ bv26 64) node_17))",
+    "(define-fun node_73 () Bool (= (_ bv27 64) node_17))",
+    "(define-fun node_75 () Bool (= (_ bv28 64) node_17))",
+    "(define-fun node_77 () Bool (= (_ bv29 64) node_17))",
+    "(define-fun node_79 () Bool (= (_ bv30 64) node_17))",
+    "(define-fun node_81 () Bool (= (_ bv31 64) node_17))",
+    "(define-fun node_83 () Bool (= (_ bv32 64) node_17))",
+    "(define-fun node_85 () Bool (= (_ bv33 64) node_17))",
+    "(define-fun node_87 () Bool (= (_ bv34 64) node_17))",
+    "(define-fun node_89 () Bool (= (_ bv35 64) node_17))",
+    "(define-fun node_91 () Bool (= (_ bv36 64) node_17))",
+    "(define-fun node_92 () Bool (= (_ bv37 64) node_17))"
+  ]
+}

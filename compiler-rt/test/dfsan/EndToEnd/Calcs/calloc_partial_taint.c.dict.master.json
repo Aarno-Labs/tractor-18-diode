@@ -1,0 +1,28 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123351460741120,
+      "constraints": [],
+      "expression": "node_20",
+      "id": 1512407753652436998,
+      "sink_type": "malloc",
+      "size": 40,
+      "stacktrace": [
+        "calloc_partial_taint.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@641:__dfsw_calloc+376969",
+        "calloc_partial_taint.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/calloc_partial_taint.c@20:func.dfsan+460221",
+        "calloc_partial_taint.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/calloc_partial_taint.c@34:main+460702",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "calloc_partial_taint.c.exe;<invalid>@0:_start+147092"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_16 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x10_0x10_little))",
+    "(define-fun node_18 () (_ BitVec 64) (bvadd node_16 (_ bv10 64)))",
+    "(define-fun node_20 () (_ BitVec 64) (bvmul node_18 (_ bv4 64)))"
+  ]
+}

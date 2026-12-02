@@ -1,0 +1,48 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv20 64)))\n(check-sat)\n",
+      "alloc_size": 20,
+      "base_addr": 140730706441104,
+      "col": 33,
+      "constraints": [],
+      "id": 1921422331826143251,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x21 ((_ zero_extend 24) **value_0_0x10_0x10_little)))\n (let ((?x29 (bvadd ?x21 (_ bv1 32))))\n (let ((?x30 (bvadd (_ bv0 32) ?x29)))\n (let ((?x32 (bvadd ?x30 (bvadd ?x29 (_ bv1 32)))))\n (let ((?x34 (bvsdiv ?x32 (_ bv20 32))))\n (let ((?x39 (bvadd (_ bv140730706441104 64) (bvmul ((_ sign_extend 32) ?x34) (_ bv4 64)))))\n (= __dfsan_top_level ?x39))))))))\n(check-sat)\n",
+      "is_write": false,
+      "line": 23,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_used_outside.c",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv20 64)))\n(check-sat)\n",
+      "alloc_size": 20,
+      "base_addr": 140730706441104,
+      "col": 35,
+      "constraints": [],
+      "id": 1921422331826143268,
+      "in_loop": true,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x21 ((_ zero_extend 24) **value_0_0x10_0x10_little)))\n (let ((?x29 (bvadd ?x21 (_ bv1 32))))\n (let ((?x30 (bvadd (_ bv0 32) ?x29)))\n (let ((?x32 (bvadd ?x30 (bvadd ?x29 (_ bv1 32)))))\n (let ((?x34 (bvsdiv ?x32 (_ bv20 32))))\n (let ((?x39 (bvadd (_ bv140730706441104 64) (bvmul ((_ sign_extend 32) ?x34) (_ bv4 64)))))\n (= __dfsan_top_level ?x39))))))))\n(check-sat)\n",
+      "is_write": false,
+      "line": 35,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_used_outside.c",
+      "sink_type": "alloc_access"
+    },
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv20 64)))\n(check-sat)\n",
+      "alloc_size": 20,
+      "base_addr": 140730706441104,
+      "col": 35,
+      "constraints": [],
+      "id": 1921422331826143268,
+      "in_loop": true,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x21 ((_ zero_extend 24) **value_0_0x10_0x10_little)))\n (let ((?x29 (bvadd ?x21 (_ bv1 32))))\n (let ((?x30 (bvadd (_ bv0 32) ?x29)))\n (let ((?x32 (bvadd ?x30 (bvadd ?x29 (_ bv1 32)))))\n (let ((?x34 (bvsdiv ?x32 (_ bv20 32))))\n (let ((?x47 (bvadd (_ bv140730706441104 64) (bvmul ((_ sign_extend 32) (bvsdiv ?x34 (_ bv20 32))) (_ bv4 64)))))\n (= __dfsan_top_level ?x47))))))))\n(check-sat)\n",
+      "is_write": false,
+      "line": 35,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/loop_used_outside.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

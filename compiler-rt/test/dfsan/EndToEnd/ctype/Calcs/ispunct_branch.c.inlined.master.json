@@ -1,0 +1,31 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100 64)))\n(check-sat)\n",
+      "alloc_size": 100,
+      "base_addr": 97538619575120,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x49 (and (bvuge **value_0_0x0_0x0_little (_ bv123 8)) (bvule **value_0_0x0_0x0_little (_ bv126 8)))))\n (let (($x43 (and (bvuge **value_0_0x0_0x0_little (_ bv91 8)) (bvule **value_0_0x0_0x0_little (_ bv96 8)))))\n (let (($x37 (and (bvuge **value_0_0x0_0x0_little (_ bv58 8)) (bvule **value_0_0x0_0x0_little (_ bv64 8)))))\n (let (($x31 (and (bvuge **value_0_0x0_0x0_little (_ bv33 8)) (bvule **value_0_0x0_0x0_little (_ bv47 8)))))\n (let ((?x54 ((_ zero_extend 16) (ite (or (or (or (or false $x31) $x37) $x43) $x49) (_ bv4 16) (_ bv0 16)))))\n (bvslt ?x54 (_ bv1 32))))))))\n(check-sat)\n",
+          "id": 1819062735002927116,
+          "line": 19,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/ispunct_branch.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 1819062735002927122,
+      "index_addr": 97538619575120,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv97538619575120 64)))\n(check-sat)\n",
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/ispunct_branch.c",
+      "sink_type": "memtransfer",
+      "size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let (($x49 (and (bvuge **value_0_0x0_0x0_little (_ bv123 8)) (bvule **value_0_0x0_0x0_little (_ bv126 8)))))\n (let (($x43 (and (bvuge **value_0_0x0_0x0_little (_ bv91 8)) (bvule **value_0_0x0_0x0_little (_ bv96 8)))))\n (let (($x37 (and (bvuge **value_0_0x0_0x0_little (_ bv58 8)) (bvule **value_0_0x0_0x0_little (_ bv64 8)))))\n (let (($x31 (and (bvuge **value_0_0x0_0x0_little (_ bv33 8)) (bvule **value_0_0x0_0x0_little (_ bv47 8)))))\n (let ((?x54 ((_ zero_extend 16) (ite (or (or (or (or false $x31) $x37) $x43) $x49) (_ bv4 16) (_ bv0 16)))))\n (let ((?x61 (bvmul ((_ sign_extend 32) (bvadd ?x54 (_ bv2 32))) (_ bv1 64))))\n (= __dfsan_top_level ?x61))))))))\n(check-sat)\n",
+      "transfer_size": 2
+    }
+  ],
+  "string_metadata": {}
+}

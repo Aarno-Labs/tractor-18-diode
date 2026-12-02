@@ -1,0 +1,41 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "access_expr": "node_42",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140723857388256,
+      "col": 37,
+      "constraints": [],
+      "id": 1832666570929733643,
+      "is_write": false,
+      "line": 18,
+      "loop_max_exprs": {
+        "**loop_0**": "node_29"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/decreasing_loop.c",
+      "sink_type": "loop_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_18 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x10_0x10_little))",
+    "(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))",
+    "(define-fun node_20 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x11_0x11_little))",
+    "(define-fun node_22 () (_ BitVec 64) (bvadd node_20 (_ bv9 64)))",
+    "(define-fun node_24 () (_ BitVec 64) (bvadd (_ bv18446744073709551615 64) node_22))",
+    "(define-fun node_25 () (_ BitVec 64) (bvsub node_18 node_24))",
+    "(define-fun node_26 () (_ BitVec 64) (bvsdiv node_25 (_ bv18446744073709551615 64)))",
+    "(define-fun node_27 () (_ BitVec 64) (bvadd node_26 (_ bv1 64)))",
+    "(define-fun node_28 () Bool (bvsgt node_27 (_ bv0 64)))",
+    "(define-fun node_29 () (_ BitVec 64) (ite node_28 node_27 (_ bv0 64)))",
+    "(define-fun node_37 () (_ BitVec 64) (bvmul (_ bv4 64) node_22))",
+    "(define-fun node_38 () (_ BitVec 64) (bvadd (_ bv18446744073709551612 64) node_37))",
+    "(define-fun node_39 () (_ BitVec 64) (bvadd node_38 (_ bv140723857388256 64)))",
+    "(declare-fun **loop_0** () (_ BitVec 64))",
+    "(define-fun node_41 () (_ BitVec 64) (bvmul **loop_0** (_ bv18446744073709551612 64)))",
+    "(define-fun node_42 () (_ BitVec 64) (bvadd node_39 node_41))"
+  ]
+}

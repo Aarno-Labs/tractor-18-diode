@@ -1,0 +1,1299 @@
+{
+  "extra": [
+    {
+      "col": 17,
+      "expression": "node_401",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_406",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_413",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_421",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_426",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_430",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_436",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_442",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_447",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_452",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_457",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_462",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_466",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_471",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_477",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_482",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_487",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_492",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_497",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_502",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_507",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_512",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_516",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_521",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_526",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_531",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_536",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_540",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_545",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_551",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_556",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 17,
+      "expression": "node_560",
+      "id": 2137780175490777157,
+      "line": 61,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 13,
+          "expression": "node_38",
+          "id": 2137780175490777137,
+          "line": 37,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 22,
+          "expression": "node_55",
+          "id": 2137780175490777140,
+          "line": 46,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        },
+        {
+          "col": 30,
+          "expression": "node_56",
+          "id": 2137780175490777142,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967696,
+      "index_expr": "(_ bv140721164967696 64)",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_74",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967728,
+      "index_expr": "node_75",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_85",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967760,
+      "index_expr": "node_86",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_96",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967792,
+      "index_expr": "node_83",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_106",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967824,
+      "index_expr": "node_94",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_116",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967856,
+      "index_expr": "node_104",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_126",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967888,
+      "index_expr": "node_114",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_136",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967920,
+      "index_expr": "node_124",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_145",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967952,
+      "index_expr": "node_134",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_155",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164967984,
+      "index_expr": "node_144",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_165",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968016,
+      "index_expr": "node_153",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_175",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968048,
+      "index_expr": "node_163",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_185",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968080,
+      "index_expr": "node_173",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_195",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968112,
+      "index_expr": "node_183",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_205",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968144,
+      "index_expr": "node_193",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_215",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968176,
+      "index_expr": "node_203",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_224",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968208,
+      "index_expr": "node_213",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_234",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968240,
+      "index_expr": "node_223",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_244",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968272,
+      "index_expr": "node_232",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_254",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968304,
+      "index_expr": "node_242",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_264",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968336,
+      "index_expr": "node_252",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_274",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968368,
+      "index_expr": "node_262",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_284",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968400,
+      "index_expr": "node_272",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_294",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968432,
+      "index_expr": "node_282",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_303",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968464,
+      "index_expr": "node_292",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_313",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968496,
+      "index_expr": "node_302",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_323",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968528,
+      "index_expr": "node_311",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_333",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968560,
+      "index_expr": "node_321",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_343",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968592,
+      "index_expr": "node_331",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_353",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968624,
+      "index_expr": "node_341",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_363",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968656,
+      "index_expr": "node_351",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_373",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777089,
+      "index_addr": 140721164968688,
+      "index_expr": "node_361",
+      "line": 5,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_73",
+      "transfer_size": 32
+    },
+    {
+      "access_expr": "node_400",
+      "alloc_expr": "(_ bv1024 64)",
+      "alloc_size": 1024,
+      "base_addr": 140721164967696,
+      "col": 12,
+      "constraints": [
+        {
+          "col": 30,
+          "expression": "node_382",
+          "id": 2137780175490777168,
+          "line": 53,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": true,
+          "type": "bool"
+        },
+        {
+          "col": 17,
+          "expression": "node_383",
+          "id": 2137780175490777144,
+          "line": 61,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2137780175490777150,
+      "is_write": false,
+      "line": 62,
+      "loop_max_exprs": {
+        "**loop_1**": "node_386"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/multiple_sinks.c",
+      "sink_type": "loop_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))",
+    "(define-fun node_21 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x11_0x11_little))",
+    "(define-fun node_23 () (_ BitVec 32) (bvshl node_21 (_ bv16 32)))",
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_25 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x10_0x10_little))",
+    "(define-fun node_27 () (_ BitVec 32) (bvshl node_25 (_ bv24 32)))",
+    "(define-fun node_28 () (_ BitVec 32) (bvor node_23 node_27))",
+    "(declare-fun **value_0_0x12_0x12_little () (_ BitVec 8))",
+    "(define-fun node_30 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x12_0x12_little))",
+    "(define-fun node_32 () (_ BitVec 32) (bvshl node_30 (_ bv8 32)))",
+    "(define-fun node_33 () (_ BitVec 32) (bvor node_28 node_32))",
+    "(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))",
+    "(define-fun node_35 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x13_0x13_little))",
+    "(define-fun node_36 () (_ BitVec 32) (bvor node_33 node_35))",
+    "(define-fun node_72 () (_ BitVec 64) ((_ zero_extend 32) node_36))",
+    "(define-fun node_73 () (_ BitVec 64) (bvmul node_72 (_ bv1 64)))",
+    "(define-fun node_38 () Bool (bvugt node_36 (_ bv128 32)))",
+    "(declare-fun **value_0_0x15_0x15_little () (_ BitVec 8))",
+    "(define-fun node_40 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x15_0x15_little))",
+    "(define-fun node_41 () (_ BitVec 32) (bvshl node_40 (_ bv16 32)))",
+    "(declare-fun **value_0_0x14_0x14_little () (_ BitVec 8))",
+    "(define-fun node_43 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x14_0x14_little))",
+    "(define-fun node_44 () (_ BitVec 32) (bvshl node_43 (_ bv24 32)))",
+    "(define-fun node_45 () (_ BitVec 32) (bvor node_41 node_44))",
+    "(declare-fun **value_0_0x16_0x16_little () (_ BitVec 8))",
+    "(define-fun node_47 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x16_0x16_little))",
+    "(define-fun node_48 () (_ BitVec 32) (bvshl node_47 (_ bv8 32)))",
+    "(define-fun node_49 () (_ BitVec 32) (bvor node_45 node_48))",
+    "(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))",
+    "(define-fun node_51 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x17_0x17_little))",
+    "(define-fun node_52 () (_ BitVec 32) (bvor node_49 node_51))",
+    "(define-fun node_53 () (_ BitVec 32) (bvmul node_52 node_36))",
+    "(define-fun node_55 () Bool (bvugt node_53 (_ bv1024 32)))",
+    "(define-fun node_56 () Bool (= node_52 (_ bv0 32)))",
+    "(define-fun node_75 () (_ BitVec 64) (bvadd (_ bv140721164967696 64) node_73))",
+    "(define-fun node_58 () (_ BitVec 32) (bvor node_44 node_41))",
+    "(define-fun node_59 () (_ BitVec 32) (bvor node_58 node_48))",
+    "(define-fun node_60 () (_ BitVec 32) (bvor node_59 node_51))",
+    "(define-fun node_74 () Bool (= (_ bv1 32) node_60))",
+    "(define-fun node_86 () (_ BitVec 64) (bvadd node_75 node_73))",
+    "(define-fun node_85 () Bool (= (_ bv2 32) node_60))",
+    "(define-fun node_83 () (_ BitVec 64) (bvadd node_86 node_73))",
+    "(define-fun node_96 () Bool (= (_ bv3 32) node_60))",
+    "(define-fun node_94 () (_ BitVec 64) (bvadd node_83 node_73))",
+    "(define-fun node_106 () Bool (= (_ bv4 32) node_60))",
+    "(define-fun node_104 () (_ BitVec 64) (bvadd node_94 node_73))",
+    "(define-fun node_116 () Bool (= (_ bv5 32) node_60))",
+    "(define-fun node_114 () (_ BitVec 64) (bvadd node_104 node_73))",
+    "(define-fun node_126 () Bool (= (_ bv6 32) node_60))",
+    "(define-fun node_124 () (_ BitVec 64) (bvadd node_114 node_73))",
+    "(define-fun node_136 () Bool (= (_ bv7 32) node_60))",
+    "(define-fun node_134 () (_ BitVec 64) (bvadd node_124 node_73))",
+    "(define-fun node_145 () Bool (= (_ bv8 32) node_60))",
+    "(define-fun node_144 () (_ BitVec 64) (bvadd node_134 node_73))",
+    "(define-fun node_155 () Bool (= (_ bv9 32) node_60))",
+    "(define-fun node_153 () (_ BitVec 64) (bvadd node_144 node_73))",
+    "(define-fun node_165 () Bool (= (_ bv10 32) node_60))",
+    "(define-fun node_163 () (_ BitVec 64) (bvadd node_153 node_73))",
+    "(define-fun node_175 () Bool (= (_ bv11 32) node_60))",
+    "(define-fun node_173 () (_ BitVec 64) (bvadd node_163 node_73))",
+    "(define-fun node_185 () Bool (= (_ bv12 32) node_60))",
+    "(define-fun node_183 () (_ BitVec 64) (bvadd node_173 node_73))",
+    "(define-fun node_195 () Bool (= (_ bv13 32) node_60))",
+    "(define-fun node_193 () (_ BitVec 64) (bvadd node_183 node_73))",
+    "(define-fun node_205 () Bool (= (_ bv14 32) node_60))",
+    "(define-fun node_203 () (_ BitVec 64) (bvadd node_193 node_73))",
+    "(define-fun node_215 () Bool (= (_ bv15 32) node_60))",
+    "(define-fun node_213 () (_ BitVec 64) (bvadd node_203 node_73))",
+    "(define-fun node_224 () Bool (= (_ bv16 32) node_60))",
+    "(define-fun node_223 () (_ BitVec 64) (bvadd node_213 node_73))",
+    "(define-fun node_234 () Bool (= (_ bv17 32) node_60))",
+    "(define-fun node_232 () (_ BitVec 64) (bvadd node_223 node_73))",
+    "(define-fun node_244 () Bool (= (_ bv18 32) node_60))",
+    "(define-fun node_242 () (_ BitVec 64) (bvadd node_232 node_73))",
+    "(define-fun node_254 () Bool (= (_ bv19 32) node_60))",
+    "(define-fun node_252 () (_ BitVec 64) (bvadd node_242 node_73))",
+    "(define-fun node_264 () Bool (= (_ bv20 32) node_60))",
+    "(define-fun node_262 () (_ BitVec 64) (bvadd node_252 node_73))",
+    "(define-fun node_274 () Bool (= (_ bv21 32) node_60))",
+    "(define-fun node_272 () (_ BitVec 64) (bvadd node_262 node_73))",
+    "(define-fun node_284 () Bool (= (_ bv22 32) node_60))",
+    "(define-fun node_282 () (_ BitVec 64) (bvadd node_272 node_73))",
+    "(define-fun node_294 () Bool (= (_ bv23 32) node_60))",
+    "(define-fun node_292 () (_ BitVec 64) (bvadd node_282 node_73))",
+    "(define-fun node_303 () Bool (= (_ bv24 32) node_60))",
+    "(define-fun node_302 () (_ BitVec 64) (bvadd node_292 node_73))",
+    "(define-fun node_313 () Bool (= (_ bv25 32) node_60))",
+    "(define-fun node_311 () (_ BitVec 64) (bvadd node_302 node_73))",
+    "(define-fun node_323 () Bool (= (_ bv26 32) node_60))",
+    "(define-fun node_321 () (_ BitVec 64) (bvadd node_311 node_73))",
+    "(define-fun node_333 () Bool (= (_ bv27 32) node_60))",
+    "(define-fun node_331 () (_ BitVec 64) (bvadd node_321 node_73))",
+    "(define-fun node_343 () Bool (= (_ bv28 32) node_60))",
+    "(define-fun node_341 () (_ BitVec 64) (bvadd node_331 node_73))",
+    "(define-fun node_353 () Bool (= (_ bv29 32) node_60))",
+    "(define-fun node_351 () (_ BitVec 64) (bvadd node_341 node_73))",
+    "(define-fun node_363 () Bool (= (_ bv30 32) node_60))",
+    "(define-fun node_361 () (_ BitVec 64) (bvadd node_351 node_73))",
+    "(define-fun node_373 () Bool (= (_ bv31 32) node_60))",
+    "(define-fun node_371 () (_ BitVec 64) (bvsub node_72 (_ bv1 64)))",
+    "(define-fun node_384 () (_ BitVec 64) (bvadd node_371 (_ bv1 64)))",
+    "(define-fun node_385 () Bool (bvsgt node_384 (_ bv0 64)))",
+    "(define-fun node_386 () (_ BitVec 64) (ite node_385 node_384 (_ bv0 64)))",
+    "(declare-fun **loop_1** () (_ BitVec 32))",
+    "(define-fun node_388 () (_ BitVec 32) (bvmul (_ bv256 32) node_47))",
+    "(define-fun node_389 () (_ BitVec 32) (bvadd node_51 node_388))",
+    "(define-fun node_391 () (_ BitVec 32) (bvmul (_ bv65536 32) node_40))",
+    "(define-fun node_392 () (_ BitVec 32) (bvadd node_389 node_391))",
+    "(define-fun node_394 () (_ BitVec 32) (bvmul (_ bv16777216 32) node_43))",
+    "(define-fun node_395 () (_ BitVec 32) (bvadd node_392 node_394))",
+    "(define-fun node_397 () (_ BitVec 32) (bvmul **loop_1** node_395))",
+    "(define-fun node_398 () (_ BitVec 32) (bvadd (_ bv0 32) node_397))",
+    "(define-fun node_399 () (_ BitVec 64) ((_ zero_extend 32) node_398))",
+    "(define-fun node_400 () (_ BitVec 64) (bvadd node_399 (_ bv140721164967696 64)))",
+    "(define-fun node_382 () Bool (= (_ bv32 32) node_60))",
+    "(define-fun node_383 () Bool (= node_36 (_ bv0 32)))",
+    "(define-fun node_401 () Bool (= (_ bv1 64) node_72))",
+    "(define-fun node_406 () Bool (= (_ bv2 64) node_72))",
+    "(define-fun node_413 () Bool (= (_ bv3 64) node_72))",
+    "(define-fun node_421 () Bool (= (_ bv4 64) node_72))",
+    "(define-fun node_426 () Bool (= (_ bv5 64) node_72))",
+    "(define-fun node_430 () Bool (= (_ bv6 64) node_72))",
+    "(define-fun node_436 () Bool (= (_ bv7 64) node_72))",
+    "(define-fun node_442 () Bool (= (_ bv8 64) node_72))",
+    "(define-fun node_447 () Bool (= (_ bv9 64) node_72))",
+    "(define-fun node_452 () Bool (= (_ bv10 64) node_72))",
+    "(define-fun node_457 () Bool (= (_ bv11 64) node_72))",
+    "(define-fun node_462 () Bool (= (_ bv12 64) node_72))",
+    "(define-fun node_466 () Bool (= (_ bv13 64) node_72))",
+    "(define-fun node_471 () Bool (= (_ bv14 64) node_72))",
+    "(define-fun node_477 () Bool (= (_ bv15 64) node_72))",
+    "(define-fun node_482 () Bool (= (_ bv16 64) node_72))",
+    "(define-fun node_487 () Bool (= (_ bv17 64) node_72))",
+    "(define-fun node_492 () Bool (= (_ bv18 64) node_72))",
+    "(define-fun node_497 () Bool (= (_ bv19 64) node_72))",
+    "(define-fun node_502 () Bool (= (_ bv20 64) node_72))",
+    "(define-fun node_507 () Bool (= (_ bv21 64) node_72))",
+    "(define-fun node_512 () Bool (= (_ bv22 64) node_72))",
+    "(define-fun node_516 () Bool (= (_ bv23 64) node_72))",
+    "(define-fun node_521 () Bool (= (_ bv24 64) node_72))",
+    "(define-fun node_526 () Bool (= (_ bv25 64) node_72))",
+    "(define-fun node_531 () Bool (= (_ bv26 64) node_72))",
+    "(define-fun node_536 () Bool (= (_ bv27 64) node_72))",
+    "(define-fun node_540 () Bool (= (_ bv28 64) node_72))",
+    "(define-fun node_545 () Bool (= (_ bv29 64) node_72))",
+    "(define-fun node_551 () Bool (= (_ bv30 64) node_72))",
+    "(define-fun node_556 () Bool (= (_ bv31 64) node_72))",
+    "(define-fun node_560 () Bool (= (_ bv32 64) node_72))"
+  ]
+}

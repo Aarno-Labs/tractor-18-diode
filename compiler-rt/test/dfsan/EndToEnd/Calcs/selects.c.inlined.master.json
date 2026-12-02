@@ -1,0 +1,50 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 123282741264384,
+      "constraints": [
+        {
+          "col": 13,
+          "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))\n(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))\n(assert\n (bvugt **value_0_0x13_0x13_little **value_0_0x17_0x17_little))\n(check-sat)\n",
+          "id": 2114196527248310292,
+          "line": 54,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/selects.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x20 ((_ zero_extend 56) **value_0_0x17_0x17_little)))\n (= __dfsan_top_level ?x20)))\n(check-sat)\n",
+      "id": 2114196527248310298,
+      "sink_type": "malloc",
+      "size": 32,
+      "stacktrace": [
+        "selects.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_malloc+398511",
+        "selects.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/selects.c@0:main+461435",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "selects.c.exe;<invalid>@0:_start+147300"
+      ]
+    },
+    {
+      "base_addr": 123282741264384,
+      "buffer_size": 32,
+      "buffer_size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x20 ((_ zero_extend 56) **value_0_0x17_0x17_little)))\n (= __dfsan_top_level ?x20)))\n(check-sat)\n",
+      "constraints": [],
+      "dest_addr": 123282741264384,
+      "dest_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv123282741264384 64)))\n(check-sat)\n",
+      "id": 2114196527248310302,
+      "input_size": 32,
+      "input_size_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x17_0x17_little () (_ BitVec 8))\n(declare-fun **value_0_0x13_0x13_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x21 (ite (bvugt **value_0_0x13_0x13_little **value_0_0x17_0x17_little) **value_0_0x13_0x13_little **value_0_0x17_0x17_little)))\n (let ((?x22 ((_ zero_extend 56) ?x21)))\n (= __dfsan_top_level ?x22))))\n(check-sat)\n",
+      "sink_type": "input",
+      "stacktrace": [
+        "selects.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@1112:__dfsw_read+381127",
+        "selects.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/selects.c@64:main+461611",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "selects.c.exe;<invalid>@0:_start+147300"
+      ]
+    }
+  ],
+  "string_metadata": {}
+}

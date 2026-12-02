@@ -1,0 +1,42 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 99664337897616,
+      "col": 18,
+      "constraints": [],
+      "id": 1474747660945588245,
+      "in_loop": false,
+      "index_expr": "node_56",
+      "is_write": false,
+      "line": 37,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Intrinsics/bswap_basic_64bit.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(define-fun node_53 () (_ BitVec 64) (bvmul (_ bv0 64) (_ bv100 64)))",
+    "(define-fun node_54 () (_ BitVec 64) (bvadd (_ bv99664337897616 64) node_53))",
+    "(declare-fun **value_0_0x2_0x9_little () (_ BitVec 64))",
+    "(define-fun node_38 () (_ BitVec 8) ((_ extract 7 0) **value_0_0x2_0x9_little))",
+    "(define-fun node_39 () (_ BitVec 8) ((_ extract 15 8) **value_0_0x2_0x9_little))",
+    "(define-fun node_46 () (_ BitVec 16) (concat node_38 node_39))",
+    "(define-fun node_40 () (_ BitVec 8) ((_ extract 23 16) **value_0_0x2_0x9_little))",
+    "(define-fun node_47 () (_ BitVec 24) (concat node_46 node_40))",
+    "(define-fun node_41 () (_ BitVec 8) ((_ extract 31 24) **value_0_0x2_0x9_little))",
+    "(define-fun node_48 () (_ BitVec 32) (concat node_47 node_41))",
+    "(define-fun node_42 () (_ BitVec 8) ((_ extract 39 32) **value_0_0x2_0x9_little))",
+    "(define-fun node_49 () (_ BitVec 40) (concat node_48 node_42))",
+    "(define-fun node_43 () (_ BitVec 8) ((_ extract 47 40) **value_0_0x2_0x9_little))",
+    "(define-fun node_50 () (_ BitVec 48) (concat node_49 node_43))",
+    "(define-fun node_44 () (_ BitVec 8) ((_ extract 55 48) **value_0_0x2_0x9_little))",
+    "(define-fun node_51 () (_ BitVec 56) (concat node_50 node_44))",
+    "(define-fun node_45 () (_ BitVec 8) ((_ extract 63 56) **value_0_0x2_0x9_little))",
+    "(define-fun node_52 () (_ BitVec 64) (concat node_51 node_45))",
+    "(define-fun node_55 () (_ BitVec 64) (bvmul node_52 (_ bv1 64)))",
+    "(define-fun node_56 () (_ BitVec 64) (bvadd node_54 node_55))"
+  ]
+}

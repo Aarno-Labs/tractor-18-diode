@@ -1,0 +1,23 @@
+{
+  "extra": [
+    {
+      "col": 9,
+      "expression": "node_19",
+      "id": 2265746701266452489,
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/GlobalValue/const_global_gep.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x7_little () (_ BitVec 64))",
+    "(declare-fun GVVar_TABLE () (_ BitVec 64))",
+    "(define-fun node_17 () (_ BitVec 64) (bvmul (_ bv8 64) (_ bv1 64)))",
+    "(define-fun node_18 () (_ BitVec 64) (bvadd GVVar_TABLE node_17))",
+    "(define-fun node_19 () Bool (= **value_0_0x0_0x7_little node_18))"
+  ]
+}

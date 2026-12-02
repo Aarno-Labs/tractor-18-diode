@@ -1,0 +1,28 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "address": 126031520333824,
+      "constraints": [],
+      "expression": "node_19",
+      "id": 1916001561796935681,
+      "sink_type": "malloc",
+      "size": 20617,
+      "stacktrace": [
+        "realloc_as_malloc.c.exe;/src/llvm/compiler-rt/lib/dfsan/dfsan_custom.cpp@2893:__dfsw_realloc+398017",
+        "realloc_as_malloc.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdlib/memory_ops/realloc_as_malloc.c@10:alloc_via_realloc.dfsan+459846",
+        "realloc_as_malloc.c.exe;/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdlib/memory_ops/realloc_as_malloc.c@34:main+460276",
+        "libc.so.6;<invalid>@0:<invalid>+172489",
+        "libc.so.6;<invalid>@0:__libc_start_main+172682",
+        "realloc_as_malloc.c.exe;<invalid>@0:_start+146932"
+      ]
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x1_little () (_ BitVec 16))",
+    "(define-fun node_17 () Bool (bvugt **value_0_0x0_0x1_little (_ bv1 16)))",
+    "(define-fun node_18 () (_ BitVec 16) (ite node_17 **value_0_0x0_0x1_little (_ bv1 16)))",
+    "(define-fun node_19 () (_ BitVec 64) ((_ zero_extend 48) node_18))"
+  ]
+}

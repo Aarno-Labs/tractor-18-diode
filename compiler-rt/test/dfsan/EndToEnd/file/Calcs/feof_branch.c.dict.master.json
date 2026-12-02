@@ -1,0 +1,22 @@
+{
+  "extra": [
+    {
+      "col": 7,
+      "expression": "node_20",
+      "id": 1371958553165692940,
+      "line": 20,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/file/feof_branch.c",
+      "result": false,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun file_size_0x714000000000 () (_ BitVec 64))",
+    "(define-fun node_18 () Bool (bvuge (_ bv8 64) file_size_0x714000000000))",
+    "(define-fun node_19 () (_ BitVec 32) (ite node_18 (_ bv1 32) (_ bv0 32)))",
+    "(define-fun node_20 () Bool (= node_19 (_ bv0 32)))"
+  ]
+}

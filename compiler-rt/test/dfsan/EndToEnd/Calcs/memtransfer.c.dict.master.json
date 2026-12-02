@@ -1,0 +1,368 @@
+{
+  "extra": [
+    {
+      "col": 26,
+      "expression": "node_29",
+      "id": 2060631275143692296,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_37",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_42",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_48",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_54",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_59",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_64",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_69",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_74",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_79",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_84",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_89",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_94",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_99",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_104",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_108",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_113",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_116",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_119",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_122",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_125",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_128",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_131",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_134",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_137",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_140",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_143",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_146",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_149",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_152",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 26,
+      "expression": "node_154",
+      "id": 2060631275143692308,
+      "line": 24,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv40 64)",
+      "alloc_size": 40,
+      "base_addr": 140737488315536,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 17,
+          "expression": "node_21",
+          "id": 2060631275143692313,
+          "line": 36,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+          "result": false,
+          "type": "bool"
+        }
+      ],
+      "id": 2060631275143692315,
+      "index_addr": 140737488315536,
+      "index_expr": "(_ bv140737488315536 64)",
+      "line": 40,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_25",
+      "transfer_size": 15
+    },
+    {
+      "alloc_expr": "(_ bv40 64)",
+      "alloc_size": 40,
+      "base_addr": 140737488315536,
+      "col": 3,
+      "constraints": [],
+      "id": 2060631275143692318,
+      "index_addr": 140737488315551,
+      "index_expr": "node_27",
+      "line": 41,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/memtransfer.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_25",
+      "transfer_size": 15
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_16 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_24 () (_ BitVec 64) ((_ zero_extend 32) node_16))",
+    "(define-fun node_25 () (_ BitVec 64) (bvmul node_24 (_ bv1 64)))",
+    "(define-fun node_19 () (_ BitVec 32) (bvadd node_16 node_16))",
+    "(define-fun node_21 () Bool (bvugt node_19 (_ bv40 32)))",
+    "(define-fun node_27 () (_ BitVec 64) (bvadd (_ bv140737488315536 64) node_25))",
+    "(define-fun node_29 () Bool (= node_19 (_ bv0 32)))",
+    "(define-fun node_30 () (_ BitVec 64) ((_ zero_extend 32) node_19))",
+    "(define-fun node_37 () Bool (= (_ bv1 64) node_30))",
+    "(define-fun node_42 () Bool (= (_ bv2 64) node_30))",
+    "(define-fun node_48 () Bool (= (_ bv3 64) node_30))",
+    "(define-fun node_54 () Bool (= (_ bv4 64) node_30))",
+    "(define-fun node_59 () Bool (= (_ bv5 64) node_30))",
+    "(define-fun node_64 () Bool (= (_ bv6 64) node_30))",
+    "(define-fun node_69 () Bool (= (_ bv7 64) node_30))",
+    "(define-fun node_74 () Bool (= (_ bv8 64) node_30))",
+    "(define-fun node_79 () Bool (= (_ bv9 64) node_30))",
+    "(define-fun node_84 () Bool (= (_ bv10 64) node_30))",
+    "(define-fun node_89 () Bool (= (_ bv11 64) node_30))",
+    "(define-fun node_94 () Bool (= (_ bv12 64) node_30))",
+    "(define-fun node_99 () Bool (= (_ bv13 64) node_30))",
+    "(define-fun node_104 () Bool (= (_ bv14 64) node_30))",
+    "(define-fun node_108 () Bool (= (_ bv15 64) node_30))",
+    "(define-fun node_113 () Bool (= (_ bv16 64) node_30))",
+    "(define-fun node_116 () Bool (= (_ bv17 64) node_30))",
+    "(define-fun node_119 () Bool (= (_ bv18 64) node_30))",
+    "(define-fun node_122 () Bool (= (_ bv19 64) node_30))",
+    "(define-fun node_125 () Bool (= (_ bv20 64) node_30))",
+    "(define-fun node_128 () Bool (= (_ bv21 64) node_30))",
+    "(define-fun node_131 () Bool (= (_ bv22 64) node_30))",
+    "(define-fun node_134 () Bool (= (_ bv23 64) node_30))",
+    "(define-fun node_137 () Bool (= (_ bv24 64) node_30))",
+    "(define-fun node_140 () Bool (= (_ bv25 64) node_30))",
+    "(define-fun node_143 () Bool (= (_ bv26 64) node_30))",
+    "(define-fun node_146 () Bool (= (_ bv27 64) node_30))",
+    "(define-fun node_149 () Bool (= (_ bv28 64) node_30))",
+    "(define-fun node_152 () Bool (= (_ bv29 64) node_30))",
+    "(define-fun node_154 () Bool (= (_ bv30 64) node_30))"
+  ]
+}

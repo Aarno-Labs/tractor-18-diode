@@ -1,0 +1,79 @@
+{
+  "extra": [
+    {
+      "col": 15,
+      "expression": "node_53",
+      "id": 1726759018661150735,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sprintf_hex_padded.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 15,
+      "expression": "node_54",
+      "id": 1726759018661150739,
+      "line": 27,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sprintf_hex_padded.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 15,
+      "expression": "node_56",
+      "id": 1726759018661150743,
+      "line": 35,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sprintf_hex_padded.c",
+      "result": true,
+      "type": "bool"
+    },
+    {
+      "col": 15,
+      "expression": "node_58",
+      "id": 1726759018661150747,
+      "line": 43,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/stdio/sprintf_hex_padded.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_16 () (_ BitVec 32) ((_ zero_extend 24) **value_0_0x0_0x0_little))",
+    "(define-fun node_22 () (_ BitVec 32) (bvudiv node_16 (_ bv4096 32)))",
+    "(define-fun node_23 () (_ BitVec 32) (bvurem node_22 (_ bv16 32)))",
+    "(define-fun node_24 () Bool (bvult node_23 (_ bv10 32)))",
+    "(define-fun node_25 () (_ BitVec 8) ((_ extract 7 0) node_23))",
+    "(define-fun node_26 () (_ BitVec 8) (bvadd (_ bv48 8) node_25))",
+    "(define-fun node_27 () (_ BitVec 8) (bvadd (_ bv87 8) node_25))",
+    "(define-fun node_28 () (_ BitVec 8) (ite node_24 node_26 node_27))",
+    "(define-fun node_53 () Bool (= node_28 (_ bv48 8)))",
+    "(define-fun node_30 () (_ BitVec 32) (bvudiv node_16 (_ bv256 32)))",
+    "(define-fun node_31 () (_ BitVec 32) (bvurem node_30 (_ bv16 32)))",
+    "(define-fun node_32 () Bool (bvult node_31 (_ bv10 32)))",
+    "(define-fun node_33 () (_ BitVec 8) ((_ extract 7 0) node_31))",
+    "(define-fun node_34 () (_ BitVec 8) (bvadd (_ bv48 8) node_33))",
+    "(define-fun node_35 () (_ BitVec 8) (bvadd (_ bv87 8) node_33))",
+    "(define-fun node_36 () (_ BitVec 8) (ite node_32 node_34 node_35))",
+    "(define-fun node_54 () Bool (= node_36 (_ bv48 8)))",
+    "(define-fun node_37 () (_ BitVec 32) (bvudiv node_16 (_ bv16 32)))",
+    "(define-fun node_38 () (_ BitVec 32) (bvurem node_37 (_ bv16 32)))",
+    "(define-fun node_39 () Bool (bvult node_38 (_ bv10 32)))",
+    "(define-fun node_40 () (_ BitVec 8) ((_ extract 7 0) node_38))",
+    "(define-fun node_41 () (_ BitVec 8) (bvadd (_ bv48 8) node_40))",
+    "(define-fun node_42 () (_ BitVec 8) (bvadd (_ bv87 8) node_40))",
+    "(define-fun node_43 () (_ BitVec 8) (ite node_39 node_41 node_42))",
+    "(define-fun node_56 () Bool (= node_43 (_ bv52 8)))",
+    "(define-fun node_45 () (_ BitVec 32) (bvudiv node_16 (_ bv1 32)))",
+    "(define-fun node_46 () (_ BitVec 32) (bvurem node_45 (_ bv16 32)))",
+    "(define-fun node_47 () Bool (bvult node_46 (_ bv10 32)))",
+    "(define-fun node_48 () (_ BitVec 8) ((_ extract 7 0) node_46))",
+    "(define-fun node_49 () (_ BitVec 8) (bvadd (_ bv48 8) node_48))",
+    "(define-fun node_50 () (_ BitVec 8) (bvadd (_ bv87 8) node_48))",
+    "(define-fun node_51 () (_ BitVec 8) (ite node_47 node_49 node_50))",
+    "(define-fun node_58 () Bool (= node_51 (_ bv49 8)))"
+  ]
+}

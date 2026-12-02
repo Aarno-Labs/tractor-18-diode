@@ -1,0 +1,20 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv100 64)))\n(check-sat)\n",
+      "alloc_size": 100,
+      "base_addr": 99372233463952,
+      "col": 18,
+      "constraints": [],
+      "id": 1282640527094710291,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x1_0x1_little () (_ BitVec 8))\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let ((?x32 (ite (bvugt **value_0_0x0_0x0_little **value_0_0x1_0x1_little) **value_0_0x0_0x0_little **value_0_0x1_0x1_little)))\n (let ((?x37 (bvadd (bvadd (_ bv99372233463952 64) (bvmul (_ bv0 64) (_ bv100 64))) (bvmul ((_ zero_extend 56) ?x32) (_ bv1 64)))))\n (= __dfsan_top_level ?x37))))\n(check-sat)\n",
+      "is_write": false,
+      "line": 26,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Intrinsics/umax_basic.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

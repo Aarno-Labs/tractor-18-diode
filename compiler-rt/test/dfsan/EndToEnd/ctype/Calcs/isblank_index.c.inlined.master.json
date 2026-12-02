@@ -1,0 +1,20 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "; \n(set-info :status unknown)\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (= __dfsan_top_level (_ bv25 64)))\n(check-sat)\n",
+      "alloc_size": 25,
+      "base_addr": 103666513996432,
+      "col": 12,
+      "constraints": [],
+      "id": 1858571387002683404,
+      "in_loop": false,
+      "index_expr": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(declare-fun __dfsan_top_level () (_ BitVec 64))\n(assert\n (let (($x30 (or (or false (= **value_0_0x0_0x0_little (_ bv32 8))) (= **value_0_0x0_0x0_little (_ bv9 8)))))\n (let ((?x36 (bvadd (_ bv103666513996432 64) (bvmul ((_ zero_extend 48) (ite $x30 (_ bv1 16) (_ bv0 16))) (_ bv1 64)))))\n (= __dfsan_top_level ?x36))))\n(check-sat)\n",
+      "is_write": true,
+      "line": 17,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isblank_index.c",
+      "sink_type": "alloc_access"
+    }
+  ],
+  "string_metadata": {}
+}

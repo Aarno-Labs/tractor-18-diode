@@ -1,0 +1,16 @@
+{
+  "extra": [
+    {
+      "col": 10,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let (($x41 (and (bvuge **value_0_0x0_0x0_little (_ bv97 8)) (bvule **value_0_0x0_0x0_little (_ bv122 8)))))\n (let (($x35 (and (bvuge **value_0_0x0_0x0_little (_ bv65 8)) (bvule **value_0_0x0_0x0_little (_ bv90 8)))))\n (let (($x29 (and (bvuge **value_0_0x0_0x0_little (_ bv48 8)) (bvule **value_0_0x0_0x0_little (_ bv57 8)))))\n (let ((?x45 (ite (or (or (or false $x29) $x35) $x41) (_ bv8 32) (_ bv0 32))))\n (bvslt ?x45 (_ bv1 32)))))))\n(check-sat)\n",
+      "id": 2037842495424954375,
+      "line": 19,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/Cpp/cctype/isalnum_branch.cpp",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

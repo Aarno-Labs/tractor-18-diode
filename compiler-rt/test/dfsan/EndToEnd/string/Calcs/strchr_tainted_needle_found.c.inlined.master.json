@@ -1,0 +1,25 @@
+{
+  "extra": [
+    {
+      "col": 9,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x24 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv0 8)) (bvadd (_ bv96504055814601 64) (_ bv4 64)) (_ bv0 64))))\n (let ((?x29 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv72 8)) (bvadd (_ bv96504055814601 64) (_ bv3 64)) ?x24)))\n (let ((?x34 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv104 8)) (bvadd (_ bv96504055814601 64) (_ bv2 64)) ?x29)))\n (let ((?x38 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv87 8)) (bvadd (_ bv96504055814601 64) (_ bv1 64)) ?x34)))\n (let ((?x42 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv119 8)) (bvadd (_ bv96504055814601 64) (_ bv0 64)) ?x38)))\n (= ?x42 (_ bv0 64))))))))\n(check-sat)\n",
+      "id": 1504021238643687428,
+      "line": 11,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/strchr_tainted_needle_found.c",
+      "result": false,
+      "type": "bool"
+    },
+    {
+      "col": 13,
+      "expression": "; \n(set-info :status unknown)\n(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))\n(assert\n (let ((?x45 ((_ extract 31 0) (_ bv96504055814601 64))))\n (let ((?x24 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv0 8)) (bvadd (_ bv96504055814601 64) (_ bv4 64)) (_ bv0 64))))\n (let ((?x29 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv72 8)) (bvadd (_ bv96504055814601 64) (_ bv3 64)) ?x24)))\n (let ((?x34 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv104 8)) (bvadd (_ bv96504055814601 64) (_ bv2 64)) ?x29)))\n (let ((?x38 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv87 8)) (bvadd (_ bv96504055814601 64) (_ bv1 64)) ?x34)))\n (let ((?x42 (ite (= ((_ extract 7 0) ((_ sign_extend 24) **value_0_0x0_0x0_little)) (_ bv119 8)) (bvadd (_ bv96504055814601 64) (_ bv0 64)) ?x38)))\n (let ((?x44 ((_ extract 31 0) ?x42)))\n (let ((?x46 (bvsub ?x44 ?x45)))\n (= ?x46 (_ bv3 32)))))))))))\n(check-sat)\n",
+      "id": 1504021238643687437,
+      "line": 13,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/string/strchr_tainted_needle_found.c",
+      "result": true,
+      "type": "bool"
+    }
+  ],
+  "index_of_metadata": {},
+  "sinks": null,
+  "string_metadata": {}
+}

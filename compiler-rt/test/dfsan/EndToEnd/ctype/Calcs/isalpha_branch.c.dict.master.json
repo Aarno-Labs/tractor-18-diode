@@ -1,0 +1,48 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "alloc_expr": "(_ bv100 64)",
+      "alloc_size": 100,
+      "base_addr": 100533351373712,
+      "col": 3,
+      "constraints": [
+        {
+          "col": 10,
+          "expression": "node_44",
+          "id": 2086285672343142412,
+          "line": 19,
+          "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isalpha_branch.c",
+          "result": true,
+          "type": "bool"
+        }
+      ],
+      "id": 2086285672343142418,
+      "index_addr": 100533351373712,
+      "index_expr": "(_ bv100533351373712 64)",
+      "line": 25,
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/ctype/isalpha_branch.c",
+      "sink_type": "memtransfer",
+      "size_expr": "node_49",
+      "transfer_size": 2
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x0_0x0_little () (_ BitVec 8))",
+    "(define-fun node_28 () Bool (bvuge **value_0_0x0_0x0_little (_ bv65 8)))",
+    "(define-fun node_30 () Bool (bvule **value_0_0x0_0x0_little (_ bv90 8)))",
+    "(define-fun node_31 () Bool (and node_28 node_30))",
+    "(define-fun node_32 () Bool (or false node_31))",
+    "(define-fun node_34 () Bool (bvuge **value_0_0x0_0x0_little (_ bv97 8)))",
+    "(define-fun node_36 () Bool (bvule **value_0_0x0_0x0_little (_ bv122 8)))",
+    "(define-fun node_37 () Bool (and node_34 node_36))",
+    "(define-fun node_38 () Bool (or node_32 node_37))",
+    "(define-fun node_41 () (_ BitVec 16) (ite node_38 (_ bv1024 16) (_ bv0 16)))",
+    "(define-fun node_42 () (_ BitVec 32) ((_ zero_extend 16) node_41))",
+    "(define-fun node_46 () (_ BitVec 32) (bvadd node_42 (_ bv2 32)))",
+    "(define-fun node_48 () (_ BitVec 64) ((_ sign_extend 32) node_46))",
+    "(define-fun node_49 () (_ BitVec 64) (bvmul node_48 (_ bv1 64)))",
+    "(define-fun node_44 () Bool (bvslt node_42 (_ bv1 32)))"
+  ]
+}

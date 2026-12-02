@@ -1,0 +1,166 @@
+{
+  "index_of_metadata": {},
+  "sinks": [
+    {
+      "access_expr": "node_40",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140727477612112,
+      "col": 36,
+      "constraints": [],
+      "id": 2042724068548935700,
+      "is_write": false,
+      "line": 25,
+      "loop_max_exprs": {
+        "**loop_1**": "node_34"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_tripcount_change_unpredictable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "node_40",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140727477612112,
+      "col": 36,
+      "constraints": [],
+      "id": 2042724068548935700,
+      "is_write": false,
+      "line": 25,
+      "loop_max_exprs": {
+        "**loop_1**": "node_55"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_tripcount_change_unpredictable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "node_40",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140727477612112,
+      "col": 36,
+      "constraints": [],
+      "id": 2042724068548935700,
+      "is_write": false,
+      "line": 25,
+      "loop_max_exprs": {
+        "**loop_1**": "node_61"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_tripcount_change_unpredictable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "node_40",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140727477612112,
+      "col": 36,
+      "constraints": [],
+      "id": 2042724068548935700,
+      "is_write": false,
+      "line": 25,
+      "loop_max_exprs": {
+        "**loop_1**": "node_67"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_tripcount_change_unpredictable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "node_40",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140727477612112,
+      "col": 36,
+      "constraints": [],
+      "id": 2042724068548935700,
+      "is_write": false,
+      "line": 25,
+      "loop_max_exprs": {
+        "**loop_1**": "node_73"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_tripcount_change_unpredictable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "node_40",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140727477612112,
+      "col": 36,
+      "constraints": [],
+      "id": 2042724068548935700,
+      "is_write": false,
+      "line": 25,
+      "loop_max_exprs": {
+        "**loop_1**": "node_77"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_tripcount_change_unpredictable.c",
+      "sink_type": "loop_access"
+    },
+    {
+      "access_expr": "node_40",
+      "alloc_expr": "(_ bv20 64)",
+      "alloc_size": 20,
+      "base_addr": 140727477612112,
+      "col": 36,
+      "constraints": [],
+      "id": 2042724068548935700,
+      "is_write": false,
+      "line": 25,
+      "loop_max_exprs": {
+        "**loop_1**": "node_83"
+      },
+      "path": "/src/llvm/compiler-rt/test/dfsan/EndToEnd/loops/nested_loops_inner_loop_tripcount_change_unpredictable.c",
+      "sink_type": "loop_access"
+    }
+  ],
+  "string_metadata": {},
+  "z3_dictionary": [
+    "(declare-fun **value_0_0x11_0x11_little () (_ BitVec 8))",
+    "(define-fun node_20 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x11_0x11_little))",
+    "(define-fun node_22 () (_ BitVec 64) (bvadd node_20 (_ bv9 64)))",
+    "(declare-fun **value_0_0x10_0x10_little () (_ BitVec 8))",
+    "(define-fun node_18 () (_ BitVec 64) ((_ zero_extend 56) **value_0_0x10_0x10_little))",
+    "(define-fun node_29 () (_ BitVec 64) (bvadd (_ bv1 64) node_18))",
+    "(define-fun node_30 () (_ BitVec 64) (bvadd node_29 (_ bv0 64)))",
+    "(define-fun node_31 () (_ BitVec 64) (bvsub node_22 node_30))",
+    "(define-fun node_32 () (_ BitVec 64) (bvadd node_31 (_ bv1 64)))",
+    "(define-fun node_33 () Bool (bvsgt node_32 (_ bv0 64)))",
+    "(define-fun node_34 () (_ BitVec 64) (ite node_33 node_32 (_ bv0 64)))",
+    "(define-fun node_36 () (_ BitVec 64) (bvmul (_ bv4 64) node_18))",
+    "(define-fun node_37 () (_ BitVec 64) (bvadd node_36 (_ bv140727477612112 64)))",
+    "(declare-fun **loop_1** () (_ BitVec 64))",
+    "(define-fun node_39 () (_ BitVec 64) (bvmul **loop_1** (_ bv4 64)))",
+    "(define-fun node_40 () (_ BitVec 64) (bvadd node_37 node_39))",
+    "(define-fun node_51 () (_ BitVec 64) (bvadd node_29 (_ bv1 64)))",
+    "(define-fun node_52 () (_ BitVec 64) (bvsub node_22 node_51))",
+    "(define-fun node_53 () (_ BitVec 64) (bvadd node_52 (_ bv1 64)))",
+    "(define-fun node_54 () Bool (bvsgt node_53 (_ bv0 64)))",
+    "(define-fun node_55 () (_ BitVec 64) (ite node_54 node_53 (_ bv0 64)))",
+    "(define-fun node_56 () (_ BitVec 64) (bvadd node_29 (_ bv2 64)))",
+    "(define-fun node_57 () (_ BitVec 64) (bvsub node_22 node_56))",
+    "(define-fun node_59 () (_ BitVec 64) (bvadd node_57 (_ bv1 64)))",
+    "(define-fun node_60 () Bool (bvsgt node_59 (_ bv0 64)))",
+    "(define-fun node_61 () (_ BitVec 64) (ite node_60 node_59 (_ bv0 64)))",
+    "(define-fun node_50 () (_ BitVec 64) (bvadd node_29 (_ bv3 64)))",
+    "(define-fun node_63 () (_ BitVec 64) (bvsub node_22 node_50))",
+    "(define-fun node_65 () (_ BitVec 64) (bvadd node_63 (_ bv1 64)))",
+    "(define-fun node_66 () Bool (bvsgt node_65 (_ bv0 64)))",
+    "(define-fun node_67 () (_ BitVec 64) (ite node_66 node_65 (_ bv0 64)))",
+    "(define-fun node_69 () (_ BitVec 64) (bvadd node_29 (_ bv4 64)))",
+    "(define-fun node_70 () (_ BitVec 64) (bvsub node_22 node_69))",
+    "(define-fun node_71 () (_ BitVec 64) (bvadd node_70 (_ bv1 64)))",
+    "(define-fun node_72 () Bool (bvsgt node_71 (_ bv0 64)))",
+    "(define-fun node_73 () (_ BitVec 64) (ite node_72 node_71 (_ bv0 64)))",
+    "(define-fun node_74 () (_ BitVec 64) (bvadd node_29 (_ bv5 64)))",
+    "(define-fun node_64 () (_ BitVec 64) (bvsub node_22 node_74))",
+    "(define-fun node_75 () (_ BitVec 64) (bvadd node_64 (_ bv1 64)))",
+    "(define-fun node_76 () Bool (bvsgt node_75 (_ bv0 64)))",
+    "(define-fun node_77 () (_ BitVec 64) (ite node_76 node_75 (_ bv0 64)))",
+    "(define-fun node_78 () (_ BitVec 64) (bvadd node_29 (_ bv6 64)))",
+    "(define-fun node_80 () (_ BitVec 64) (bvsub node_22 node_78))",
+    "(define-fun node_81 () (_ BitVec 64) (bvadd node_80 (_ bv1 64)))",
+    "(define-fun node_82 () Bool (bvsgt node_81 (_ bv0 64)))",
+    "(define-fun node_83 () (_ BitVec 64) (ite node_82 node_81 (_ bv0 64)))"
+  ]
+}
